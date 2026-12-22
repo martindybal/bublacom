@@ -1,0 +1,114 @@
+---
+import Photo from '@/components/Photo.astro';
+import { url } from '@/lib/url';
+---
+
+<footer class="footer com">
+  <div class="footer-top-box">
+    <div class="container">
+      <div class="footer-links">
+        <div class="footer-links__column">
+          <div class="col-inner">
+            <h6>Mapa webu</h6>
+            <ul>
+              <li>
+                <a href={url('/')}>Homepage</a>
+              </li>
+              <li>
+                <a href={url('/domy-a-domacnosti/')}>Domácnosti</a>
+              </li>
+              <li>
+                <a href={url('/firmy/')}>Firmy a&nbsp;společnosti</a>
+              </li>
+              <li>
+                <a href={url('/obce-a-mesta/')}>Obce a&nbsp;školy</a>
+              </li>
+              <li>
+                <a href={url('/svj-a-development/')}>SVJ a&nbsp;družstva</a>
+              </li>
+              <li>
+                <a href={url('/reference/')}>Reference</a>
+              </li>
+              <li>
+                <a href={url('/o-spolecnosti/')}>O nás</a>
+              </li>
+              <li>
+                <a href={url('/kariera/')}>Kariéra</a>
+              </li>
+              <li>
+                <a href={url('/kontakt/')}>Kontakt</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-links__column">
+          <div class="col-inner">
+            <h6>Pro zákazníky</h6>
+            <ul>
+              <li>
+                <a href={url('/gdpr/')}>GDPR</a>
+              </li>
+              <li>
+                <a href={url('/cookies/')}>Informace o&nbsp;cookies</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-links__column">
+          <div class="col-inner">
+            <h6>Fakturační adresa</h6>
+            <ul>
+              <li style="list-style-type: none;">
+                <ul>
+                  <li>
+                    Bublacom s.r.o.
+                    <br />
+                    Bystřice pod&nbsp;Lopeníkem 45
+                    <br />
+                    687 55
+                    <br />
+                    IČ: 07944829
+                    <br />
+                    DIČ: CZ07944829
+                    <br />C 111061/KSBR Krajský soud v&nbsp;Brně
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-links__column">
+          <div class="col-inner">
+            <h6>kontakt</h6>
+            <ul>
+              <li>
+                tel. <a href="tel:+420%20608%20708%20387">+420 608 708 387</a>
+                <br />
+                mail: <a href="mailto:info@bublacom.cz">fakturace@bublacom.cz</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center flex-column flex-sm-row">
+        <p class="mb-0">2026 © Bublacom s.r.o.</p>
+        <p class="made-by">
+          <a href="https://www.orwin.cz/weby" rel="noopener" target="_blank">
+            Webdesign
+          </a>
+          :{' '}
+          <a href="https://www.orwin.cz/" rel="noopener" target="_blank">
+            Orwin
+          </a>
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bg-logo">
+    <Photo src="/img/svg/footer-logo.svg" width="100%" height="auto" alt="Bublacom" class="img-fluid logo" eager />
+  </div>
+</footer>

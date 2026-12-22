@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/IT-sluby-obce-a-mesta#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jak chránit servery a data před hackerskými útoky?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Šifrování, pravidelné aktualizace a bezpečnostní audity minimalizují rizika. Kritické systémy by měly být odděleny v rámci zabezpečené sítě."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak správně nastavit přístupová práva k důležitým dokumentům?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Omezený přístup jen pro oprávněné osoby, pravidelná revize oprávnění a vícefaktorová autentizace zabrání neoprávněnému přístupu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zajistit pravidelnou údržbu IT systémů?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pravidelné aktualizace, monitoring a smluvní správa IT zajistí plynulý provoz bez nečekaných výpadků."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou možnosti financování IT vybavení pro školy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Školy mohou získat mimořádné prostředky na pořízení technického vybavení prostřednictvím programů Ministerstva školství, mládeže a tělovýchovy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak spravovat školní Wi-Fi a síťové připojení?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oddělte sítě pro zaměstnance, studenty a veřejnost, zajistěte dostatečnou kapacitu připojení a pravidelně monitorujte přetížení pro stabilní provoz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak efektivně digitalizovat školy a úřady?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zaveďte elektronickou správu dokumentů, cloudové služby a online komunikační platformy pro zjednodušení administrativy a zlepšení dostupnosti dat."
+      }
+    }
+  ]
+}

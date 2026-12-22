@@ -1,0 +1,390 @@
+---
+import ContactSection from '@/components/ContactSection.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import { url } from '@/lib/url';
+---
+
+<Site
+  title="Služby — Elektroinstalace, IT a zabezpečení"
+  description="Moderní technologie pro bezpečnost a pohodlí v domácnostech, bytových domech, firmách i veřejných budovách. Návrh, realizace a servis."
+>
+  <section class="teaser-text com type2">
+    <div class="teaser-text__inner">
+      <h2 class="h1">Nabídka služeb Bublacom</h2>
+      <p class="">
+        Kompletní elektroinstalace, chytré řízení budov a&nbsp;zabezpečení pro široké spektrum klientů.&nbsp; Návrh,
+        projektování, cenové nabídky zdarma, realizace a&nbsp;montáž. Kvalitní servis vašich systémů a&nbsp;další
+        doprovodné služby.&nbsp;
+        <br />
+        <br />
+        <br />
+      </p>
+    </div>
+  </section>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/zaberzpeceni-2.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">(EZS) Elektronické zabezpečovací systémy</h3>
+              <div class="service-box__list">
+                <span>
+                  EZS to jsou pohybové, požární a záplavové čidla. Detekce rozbití skla, náklonu či manipulace. Ovládání
+                  garážových vrat, bran nebo zavlažování. Vše pohodlně z mobilu.&nbsp;
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/sluzby/elektronicke-zabezpecovaci-systemy/')}>
+              Vice informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/cctv.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">(CCTV) IP Kamerové systémy</h3>
+              <div class="service-box__list">
+                <span>
+                  CCTV jsou kamery s nočním viděním, snadná detekce osob, aut, zvířat. Chytré funkce jako překročení
+                  čáry, zjevení v oblasti, detekce SPZ, atd. Snadné přehrávání z mobilu či PC.&nbsp;&nbsp;
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/sluzby/kamerove-systemy/')}>
+              Více informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/videotelefony.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">(EVS) Videotelefony</h3>
+              <div class="service-box__list">
+                <span>
+                  Vizuální přehled o vstupu do budov. Jednoduché ovládání pomocí vnitřního dotykového LCD. Řízení vstupu
+                  do objektů pomocí kódů, čipů, face ID nebo otisků prstů.
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/sluzby/videotelefony/')}>
+              Vice informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/lan-wifi.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">&nbsp;LAN, Wi-Fi, optika</h3>
+              <div class="service-box__list">
+                <span>
+                  Propojení budov optikou, Wi-Fi pokrytí veřejných i soukromých míst. Moderní strukturované kabeláže.
+                  Pokročilá správa stabilních počítačových sítí. Serverovny na klíč.
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/sluzby/wifi-lan-optika/')}>
+              Vice informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/tv-a-satelit-2.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">TV a SAT rozvody</h3>
+              <div class="service-box__list">
+                <span>
+                  Řešení pro každého, kdo potřebuje spolehlivý televizní a satelitní příjem. Anténní systémy a stožáry
+                  na střechy budov. Kompletní měření kvality signálů a rozvodů koaxiálních kabelů.
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/sluzby/tv-satelitni-rozvody/')}>
+              Vice informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/elektroinstalace-2-1.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">Elektroinstalace a montáže</h3>
+              <div class="service-box__list">
+                <span>
+                  Kvalitní a vymazlené elektroinstalace. Návrhy řešení, projekty, profesionální realizace. Detaily jako
+                  rezervní chráničky i kabely. Popsaný a přehledný rozvaděč, veškeré revizní zprávy.&nbsp;
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/sluzby/elektroinstalace/')}>
+              Vice informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/smarthome-2.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">Chytré elektoinstalace</h3>
+              <div class="service-box__list">
+                <span>
+                  Chytré řízení budov, domácností, kanceláří, hotelů, výrobních a skladovacích prostor. Automatizace
+                  budov pomáhá šetřit energie i lidské zdroje. Usnadní každodenní život doma i ve firmě.&nbsp;
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/sluzby/smarthome/')}>
+              Vice informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/it-sluzby.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">IT a PC služby</h3>
+              <div class="service-box__list">
+                <span>
+                  Spolehlivá správa IT a počítačové sítě pro domácnosti, firmy, obce, školy i bytové domy. Dodávka a
+                  servis&nbsp; počítačů, tiskáren, serverů, NAS. Pomáháme s digitalizací a modernizací IT.
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/sluzby/it-sluzby/')}>
+              Vice informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/fotovoltaika.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">Fotovoltaika a nabíjecí stanice</h3>
+              <div class="service-box__list">
+                <span>
+                  Úspora nákladů za elektřinu a menší závislost na dodavatelích energie. Možnost rozšíření o bateriové
+                  úložiště pro provoz při výpadcích. Efektivní nabíjení pro elektromobily doma i ve firmě.
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/sluzby/fotovoltaika-wallbox/')}>
+              Vice informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/el-pozar-systemy.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">(EPS) Elektrická požární signalizace</h3>
+              <div class="service-box__list">
+                <span>
+                  Rychlá a spolehlivá detekce požáru s okamžitým varováním osob a automatickým přivoláním pomoci. Lze
+                  propojit se sprinklery, únikovými cestami, klíčovým trezorem či systémy odvodu kouře a tepla.
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/sluzby/elektricka-pozarni-signalizace/')}>
+              Vice informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/hromosvody.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">Hromosvody</h3>
+              <div class="service-box__list">
+                <span>
+                  Ochrana budov a jejich elektrických zařízení před úderem blesku. Kompletní dodávka, montáž a revize.
+                  Pro všechy typy budov a střech.&nbsp;
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/sluzby/hromosvody/')}>
+              Vice informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo
+                  src="/img/ikony-sluzby/rezervacni-system-fitcentra-a-sportoviste-56.svg"
+                  width="339"
+                  height="339"
+                />
+              </div>
+              <h3 class="h3">Rezervační bezobslužné systémy&nbsp;&nbsp;</h3>
+              <div class="service-box__list">
+                <span>
+                  Moderní bezobslužný rezervační systém zjednoduší správu sportovišť, saun, fitness center. Online
+                  rezervace i platby, automatický přístup bez obsluhy. Zvýší komfort zákazníků a ušetří váš čas i
+                  náklady.
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <h6 class="subtitle color--primary">Benefity</h6>
+    <div class="title-icon com mb--20">
+      <h2 class="h3 m--0">Proč si vybrat Bublacom</h2>
+      <div class="title-icon__icon" style="background-color: #E3C6DA;">
+        <Photo src="/img/ikony/icon-love.svg" width="20" height="20" />
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-calendar2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme flexibilní a dodržujeme termíny</h6>
+            <p class="">
+              Vyžaduje váš plán stavby abychom se&nbsp;přizpůsobili? Žádný problém. Jsme mladá firma, takže jsme
+              pracovití, ochotní a&nbsp;skutečně flexibilní. Termín montáže upravíme podle vašich potřeb.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-team2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Pomůžeme navazujícím řemeslům</h6>
+            <p class="">
+              Víme, jak důležitá je&nbsp;pro vás součinnost navazujících řemesel. Rádi uděláme kus práce navíc, abychom
+              zachovali hladký průběh stavby. Rozumíme tomu, co&nbsp;potřebujetí i&nbsp;jiné technologie.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-optimization.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Zakládáme si na exklusivním servisu</h6>
+            <p class="">
+              Kvalitní a&nbsp;rychlý servis je&nbsp;základ! Pokud nemá daný systém servis, je&nbsp;to&nbsp;chyba. Proto,
+              jak precizně instalujeme, stejně poctivě servisujeme. Vše s&nbsp;garancí dle vaší servisní smlouvy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0029-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0029-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0049-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0049-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0055-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0055-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0014-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0014-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/elektro-porada-4-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/elektro-porada-4-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/lan-wi-fi-optika/evs-a-lan-dav-1200x800.jpg"
+      src="/img/realizace/lan-wi-fi-optika/evs-a-lan-dav-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/elektroinstalace-kabely-1600x800.jpg"
+      src="/img/realizace/elektroinstalace/elektroinstalace-kabely-862x640.webp"
+      width="431"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

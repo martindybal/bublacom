@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/elektronicke-zabezpecovaci-systemy-domacnosti#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaký typ zabezpečení je pro můj dům nejlepší?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Záleží na velikosti objektu a míře rizika. Doporučujeme kombinaci alarmu, kamerového systému a chytré domácnosti pro maximální bezpečnost. Rádi vám poradíme s výběrem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kolik mě bude zabezpečení stát?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cena se odvíjí od velikosti objektu a vybraných prvků. Komplexní řešení stojí desítky tisíc. V sekci případové studie na této stránce je několik příkladů. Připravíme Vám nabídku na míru."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mohu svůj zabezpečovací systém ovládat přes mobil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano! Moderní systémy umožňují pohodlné ovládání a monitoring přes mobilní aplikaci odkudkoliv."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co se stane při výpadku elektřiny?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Všechny naše systémy mají záložní baterie, dle normy je nutné zálohovat systém plně funkční po domu minimálně 12 hodin od výpadku proudu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak rychle lze systém nainstalovat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jednodušší systémy zvládneme během jednoho dne, složitější instalace mohou trvat několik dnů. Domluvíme se podle vašich potřeb."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Může systém fungovat i bez internetu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, ale s omezenými funkcemi. Vzdálený přístup vyžaduje připojení k internetu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze napojit systém na bezpečnostní službu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, můžeme jej propojit s pultem centrální ochrany (PCO), což zajistí rychlou reakci při poplachu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak často je potřeba systém servisovat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Doporučujeme pravidelnou kontrolu jednou ročně. Baterie se obvykle mění každé 2–3 roky. Toto prosím nepodceňujte - baterie mají svou životnost a systém bez servisu není bezpečný!"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kde působí firma Bublacom?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Naše firma působí převážně na Moravě, nejčastěji v okolí Zlína a Uh.Hradiště."
+      }
+    }
+  ]
+}

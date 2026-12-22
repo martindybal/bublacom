@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/elektroinstalace-obce-mesta#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Co když nemáme projektovou dokumentaci elektroinstalace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nemusíte se starat – připravíme kompletní projektovou dokumentaci, včetně podrobného návrhu rozmístění zásuvek, osvětlení a technologií, přizpůsobeného potřebám školy či úřadu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zajistíte, aby elektroinstalace splňovala všechny normy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Naše řešení odpovídají aktuálním legislativním požadavkům na veřejné budovy, včetně požární bezpečnosti, nouzového osvětlení a revizí."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké moderní technologie lze do elektroinstalace zahrnout?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Projektujeme elektroinstalace s možností integrace IT sítí, kamerových systémů, přístupových systémů, chytrého řízení spotřeby a záložních napájecích zdrojů."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak probíhá plánování elektroinstalace ve škole nebo obecním objektu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Důkladně analyzujeme potřeby budovy, optimalizujeme rozmístění elektrických prvků a navrhujeme řešení pro efektivní a bezpečný provoz s dlouhodobou úsporou energií."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak dlouho trvá realizace elektroinstalace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Díky precizní projektové přípravě minimalizujeme chyby a urychlujeme montáž. Harmonogram přizpůsobíme tak, aby nenarušil provoz školy nebo úřadu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Postaráte se o celou realizaci?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, Bublacom zajistí vše od projektu po finální montáž a revizi – garantujeme kvalitní provedení i dlouhodobou spolehlivost instalace. Doporučení - sepsat si co od projektu a spolupráce s námi očekáváte:)"
+      }
+    }
+  ]
+}

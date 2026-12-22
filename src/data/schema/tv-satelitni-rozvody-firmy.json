@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/tv-satelitni-rozvody-firmy#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaké výhody má IPTV pro hotely, restaurace nebo wellness centra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Možnost vlastního obsahu, tematických kanálů, reklamy nebo interaktivního menu pro hosty. IPTV umožňuje centrální správu obsahu a blokování nevhodných kanálů."
+      }
+    }
+  ]
+}

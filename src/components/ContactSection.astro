@@ -1,0 +1,63 @@
+---
+import Icon from '@/components/Icon.astro';
+import Photo from '@/components/Photo.astro';
+interface Props {
+  rounded?: boolean;
+}
+const { rounded } = Astro.props;
+---
+
+<section class:list={['bg-color--dark-purple2', rounded && 'rounded-element pt--120 overflow-hidden']}>
+  <div class="container">
+    <div class="contact-block com">
+      <div class="contact-block__inner">
+        <div class="contact-block__image">
+          <div class="content-block__image-wrap">
+            <Photo
+              src="/img/tym/dsc7310-1-284x412.webp"
+              retina="/img/tym/dsc7310-1-568x824.webp"
+              width="284"
+              height="412"
+              class="img-fluid rounded--30"
+            />
+            <div class="image-shadow">
+              <Photo src="/img/svg/contact-block--bg-shadow.svg" width="284" height="412" alt="Title" />
+            </div>
+            <div class="image-chat-icon">
+              <Icon name="chat" />
+            </div>
+          </div>
+        </div>
+        <div class="contact-block__text">
+          <h2 class="contact-block__title">
+            Zanechte nám kontakt,
+            <br /> ozveme se co nejdříve
+          </h2>
+          <div class="d-flex flex-wrap gap--4">
+            <a class="contact-link com tel" href="tel:+420 608 708 387">
+              <div class="icon">
+                <Icon name="phone" />
+              </div>
+              <strong>+420 608 708 387</strong>
+            </a>
+            <a class="contact-link com mail" href="mailto:jarda@bublacom.cz">
+              <div class="icon">
+                <Icon name="mail" />
+              </div>
+              <strong>jarda@bublacom.cz</strong>
+            </a>
+          </div>
+          <a
+            class="btn btn-outline-dark btn-icon px--16 mt--24"
+            data-bs-target="#kontaktni-formular"
+            data-bs-toggle="modal"
+            role="button"
+            tabindex="0"
+          >
+            <Icon name="hand" class="svg-icon h--24" /> Kontaktní formulář{' '}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

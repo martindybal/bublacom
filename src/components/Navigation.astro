@@ -1,0 +1,157 @@
+---
+import Icon from './Icon.astro';
+import Photo from './Photo.astro';
+import { groups, links } from '@/data/navigation.json';
+import { url } from '@/lib/url';
+const active = (href: string) => Astro.url.pathname === url(href);
+---
+
+<header class="header com">
+  <div class="offcanvas offcanvas-menu" data-bs-backdrop="false" data-bs-scroll="false" id="mobileMenu" tabindex="-1">
+    <div class="offcanvas-header"></div>
+    <div class="offcanvas-body">
+      <div class="container-outer">
+        <nav class="navbar">
+          <ol class="navbar-nav">
+            {groups.map(({ id, name, href, items }) => (
+              <li class="nav-item">
+                <div class="nav-link">
+                  <a href={url(href)}>{name}</a>
+                  <span
+                    aria-label={name}
+                    aria-controls={'mobile-menu-' + id}
+                    aria-expanded="false"
+                    data-bs-toggle="collapse"
+                    data-bs-target={'#mobile-menu-' + id}
+                    role="button"
+                    tabindex="0"
+                  ></span>
+                </div>
+                <div class="mobile-dropdown collapse" id={'mobile-menu-' + id}>
+                  <ul class="dd-mobile-menu">
+                    {items.map((item) => (
+                      <li>
+                        <a class="dropdown-item" href={url(item.href)}>
+                          {item.name}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </li>
+            ))}
+            {links.map(({ href, name }) => (
+              <li class="nav-item">
+                <a class="nav-link" href={url(href)}>
+                  {name}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <nav class="navbar" id="navbar-container">
+      <a class="navbar-brand" href={url('/')}>
+        <Photo src="/img/logo.svg" class="img-fluid logo" alt="Bublacom" width="212" height="48" eager />
+      </a>
+      <div class="menu-box">
+        <div class="menu-box__menu">
+          <ul class="navbar-nav">
+            {groups.map(({ id, name, href, items }) => (
+              <li class="nav-item">
+                <a
+                  class:list={[
+                    'nav-link offcanvas-outerClickClose',
+                    { active: active(href) || items.some((item) => active(item.href)) },
+                  ]}
+                  aria-controls={'megamenu-' + id}
+                  data-bs-delay="300"
+                  data-bs-target={'#megamenu-' + id}
+                  data-bs-toggle="offcanvas"
+                  tabindex="0"
+                  role="button"
+                >
+                  {name}
+                </a>
+              </li>
+            ))}
+            {links.map(({ name, href }) => (
+              <li class="nav-item">
+                <a class:list={['nav-link', { active: active(href) }]} href={url(href)}>
+                  {name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <a
+          role="button"
+          tabindex="0"
+          class="btn btn-primary rounded--100"
+          data-bs-target="#kontaktni-formular"
+          data-bs-toggle="modal"
+        >
+          Poslat poptávku
+        </a>
+        <button
+          aria-label="Menu"
+          class="navbar-item navbar-toggler js-mobileMenu"
+          data-bs-target="#mobileMenu"
+          data-bs-toggle="offcanvas"
+          type="button"
+        >
+          <span class="navbar-toggler-icon">
+            <span class="icon-line icon-line-T"></span>
+            <span class="icon-line icon-line-C1"></span>
+            <span class="icon-line icon-line-C2"></span>
+            <span class="icon-line icon-line-B"></span>
+          </span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+<div id="megamenus">
+  {groups.map(({ id, title, href, items, photo }) => (
+    <div
+      class="container offcanvas offcanvas-mega-menu"
+      data-bs-backdrop="true"
+      data-bs-scroll="true"
+      id={'megamenu-' + id}
+      tabindex="-1"
+    >
+      <div class="offcanvas-body">
+        <div>
+          <div class="mm-title">
+            <a href={url(href)}>
+              <h3>{title}</h3>
+            </a>
+          </div>
+          <div class="mm-wrapper">
+            <div class="mm-menu-box">
+              <ul>
+                {items.map((item) => (
+                  <li>
+                    <a class:list={['mm-link', { active: active(item.href) }]} href={url(item.href)}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span>
+                        {item.name}&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div class="mm-img-box-wrapper">
+              <Photo {...photo} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  ))}
+</div>

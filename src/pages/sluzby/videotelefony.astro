@@ -1,0 +1,233 @@
+---
+import ContactSection from '@/components/ContactSection.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import { url } from '@/lib/url';
+---
+
+<Site
+  title="IP videotelefony a vstupní systémy"
+  description="Videotelefony pro rodinné domy, bytové domy i firmy. Moderní řešení vstupu pro komfort i bezpečnost. Návrh, montáž a servis."
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Videotelefony (EVS) </strong>od Bublacomu
+            </h1>
+            <p>
+              Otevřete dveře budoucnosti s&nbsp;našimi IP videotelefony. Moderní a&nbsp;intuitivní řešení pro bezpečný
+              přístup do&nbsp;všech objektů. Užijte si kontrolu a&nbsp;komfort, ať už jde o&nbsp;dům, kancelář nebo
+              komerční prostor!
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/videotelefony-343x343.webp"
+              retina="/img/erby/videotelefony-680x680.webp"
+              width="343"
+              height="343"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/ostatni/teaser-sample-3-430x417.webp"
+            retina="/img/ostatni/teaser-sample-3-860x834.webp"
+            width="430"
+            height="417"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--56"></div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-yellow type3">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-briefcase-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Firmy, podniky
+              <br /> a podnikatelé
+            </h3>
+            <div class="service-box__list"></div>
+            <a class="btn btn-outline-dark" href={url('/videotelefony-firmy/')}>
+              Více zde
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-light-green type3">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-bank-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Obce, města,
+              <br /> školy a školky
+            </h3>
+            <div class="service-box__list"></div>
+            <a class="btn btn-outline-dark" href={url('/videotelefony-mesta/')}>
+              Více zde
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-dark-green type3">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-apartment-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Bytové domy&nbsp;
+              <br /> a developeři
+            </h3>
+            <div class="service-box__list"></div>
+            <a class="btn btn-outline-dark" href={url('/videotelefony-svj-druzstva/')}>
+              Více zde
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com type3">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-smarthome-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Domácnosti
+              <br />a domy
+            </h3>
+            <div class="service-box__list"></div>
+            <a class="btn btn-outline-dark" href={url('/videotelefony-domacnosti/')}>
+              Více zde
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <h6 class="subtitle color--primary">Benefity</h6>
+    <div class="title-icon com mb--20">
+      <h2 class="h3 m--0">Proč si vybrat Bublacom</h2>
+      <div class="title-icon__icon" style="background-color: #E3C6DA;">
+        <Photo src="/img/ikony/icon-love.svg" width="20" height="20" />
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-calendar2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme flexibilní a dodržujeme termíny</h6>
+            <p class="">
+              Vyžaduje plán stavby či&nbsp;rekonstrukce pružnost z&nbsp;naší strany? Není problém. Jsme mladá firma,
+              takže jsme pracovití, ochotní a&nbsp;flexibilní. Dodržené dohody jsou pro nás stejně důležité jako pro
+              vás.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-team2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Pomůžeme navazujícím řemeslům</h6>
+            <p class="">
+              Víme, jak důležitá je&nbsp;pro vás součinnost navazujících řemesel. Rádi uděláme kus práce navíc, abychom
+              zachovali hladký průběh stavby. Rozumíme tomu, co&nbsp;potřebují ostatní řemeslníci.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-optimization.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Zakládáme si na precizním servisu</h6>
+            <p class="">
+              Kvalitní a&nbsp;rychlý servis je&nbsp;základ! Pokud nemá daný systém servis, je&nbsp;to&nbsp;chyba. Proto,
+              jak precizně instalujeme, stejně poctivě servisujeme. Vše s&nbsp;garancí dle servisní smlouvy.&nbsp;&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/videotelefony/dahua-lcd-vt-1200x800.jpg"
+      src="/img/realizace/videotelefony/dahua-lcd-vt-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/hik-bille-lcd-on-1280x800.jpg"
+      src="/img/realizace/videotelefony/hik-bille-lcd-on-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/hik-jednotlacitko-827x800.jpg"
+      src="/img/realizace/videotelefony/hik-jednotlacitko-435x640.webp"
+      width="217"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/hik-tablo-s-klavesnici-1200x800.jpg"
+      src="/img/realizace/videotelefony/hik-tablo-s-klavesnici-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/vt-hik-tablo-1200x800.jpg"
+      src="/img/realizace/videotelefony/vt-hik-tablo-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/hik-ctecka-1200x800.jpg"
+      src="/img/realizace/videotelefony/hik-ctecka-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/lan-wi-fi-optika/evs-a-lan-dav-1200x800.jpg"
+      src="/img/realizace/lan-wi-fi-optika/evs-a-lan-dav-958x640.webp"
+      width="479"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

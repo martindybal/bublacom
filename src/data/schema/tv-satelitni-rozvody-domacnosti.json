@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/tv-satelitni-rozvody-domacnosti#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaký je rozdíl mezi satelitním a pozemním příjmem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Satelitní signál je placená služba, vyžaduje více komponent pro instalaci (parabola a set-top box), za to poskytuje více programů ve vyšší kvalitě (HD a 4K). Pozemní DVB-T2 je zdarma, je dostupná a má snadnou montáž (anténa a TV) ale s omezenou nabídkou to jsou ČT1, ČT2, NOVA, Prima cool,.."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co potřebuji pro příjem IP-TV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rozvod počítačové sítě nebo kvalitní Wi-Fi vysílač v domě. Stabilní připojení k internetu a dostatečnou rychlost připojení pro vyšší rozlišení. IP-TV set-top box nebo chytrou televizi s podporovanou aplikací poskytovatele."
+      }
+    }
+  ]
+}

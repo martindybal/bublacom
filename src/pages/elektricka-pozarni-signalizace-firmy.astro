@@ -1,0 +1,649 @@
+---
+import ContactModal from '@/components/ContactModal.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Offer from '@/components/Offer.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import schema from '@/data/schema/elektricka-pozarni-signalizace-firmy.json';
+---
+
+<Site
+  title="Elektrická požární signalizace EPS pro firmy"
+  description="EPS systémy pro včasnou detekci požáru a ochranu firemních budov. Návrh, montáž a servis požární signalizace pro bezpečnost osob i majetku."
+  schema={schema}
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Elektrická požární signalizace</strong>&nbsp;
+              <br />
+              pro firmy a&nbsp;podnikatele
+            </h1>
+            <p>
+              <strong>Chraňte své podnikání před&nbsp;požárem!</strong> Profesionální elektrická požární signalizace
+              (EPS) pro firmy zajistí včasné varování a&nbsp;ochranu majetku i&nbsp;zaměstnanců. Kontaktujte nás
+              a&nbsp;získejte bezpečné řešení na&nbsp;míru!
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/pozar-343x322.webp"
+              retina="/img/erby/pozar-682x642.webp"
+              width="343"
+              height="322"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/firmy-430x286.webp"
+            retina="/img/sluzby-uvod/firmy-816x544.webp"
+            width="430"
+            height="287"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ocekavejte-2/ocekavejte-eps-2-440x443.webp"
+                retina="/img/ocekavejte-2/ocekavejte-eps-2-880x886.webp"
+                width="440"
+                height="443"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/text-block-sample-2-359x480.webp"
+                retina="/img/ocekavejte-1/text-block-sample-2-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/el-pozar-systemy.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Kompletní realizaci od&nbsp;návrhu až po&nbsp;kompletní montáž a&nbsp;revize</li>
+                <li>Spolehlivost, kterou firemním zákazníkům dodáváme již řadu let</li>
+                <li>Úklid po&nbsp;montáži a&nbsp;zaškolení obsluhy</li>
+                <li>Prémiový záruční i&nbsp;pozáruční servis včetně funkčních zkoušek</li>
+                <li>Pravidelné kontroly na&nbsp;základě servisní smlouvy</li>
+                <li>Až 3 letou záruku&nbsp;&nbsp;</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p class="">
+          Profesionální instalace protipožárních systémů BOSCH, Lites pro firmy, výrobní haly a&nbsp;komerční objekty.
+          Chráníme životy i&nbsp;majetek.
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/bosh-bily-162x54.webp"
+                retina="/img/znacky/bosh-bily-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/lites-162x54.webp"
+                retina="/img/znacky/lites-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce elektrické požární signalizace</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">EPS je klíčový prvek ochrany firmy</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Systém okamžitě reaguje na&nbsp;kouř a&nbsp;teplotní změny, minimalizuje škody a&nbsp;chrání
+                zaměstnance. Detektory jsou umístěny strategicky pro maximální pokrytí a&nbsp;eliminaci falešných
+                poplachů.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Přímé napojení na HZS</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Po detekci požáru se&nbsp;ihned odešle signál na&nbsp;HZS, čímž se&nbsp;výrazně zkracuje reakční doba
+                a&nbsp;zvyšuje se&nbsp;šance na&nbsp;včasný zásah a&nbsp;minimalizaci škod.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Evakuační rozhlas</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Naviguje osoby k&nbsp;únikovým východům a&nbsp;zajišťuje hladký průběh evakuace. Systém umožňuje
+                přehrávání přednastavených zpráv i&nbsp;živé hlášení.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Integrace s ostatními systémy</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Napojení na&nbsp;CCTV a&nbsp;řízení budovy pro komplexní bezpečnost. Kombinace s&nbsp;kamerovým systémem
+                umožňuje vizuální kontrolu situace. Existují i&nbsp;kamery s&nbsp;přímou detekcí ohně
+                a&nbsp;kouře.&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Vzdálený monitoring</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Online dohled nad&nbsp;systémem, okamžité notifikace při&nbsp;problémech. Přístup k&nbsp;datům přes
+                mobilní aplikaci umožňuje sledování EPS odkudkoliv.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Požární automatizace a uzávěry</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Automatické zavření brání šíření požáru a&nbsp;zajišťuje únikové cesty. Speciální protipožární materiály
+                zpomalují postup ohně. Další funkcí je&nbsp;vypnutí vzduchotechniky.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Testovací a servisní režim</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Umožňuje provádět pravidelné kontroly a&nbsp;údržbu EPS bez narušení běžného provozu firmy,
+                což&nbsp;zajišťuje dlouhodobou spolehlivost systému.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Historie událostí pro přehled</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Přehledná evidence alarmů a&nbsp;poruch umožňuje zpětnou kontrolu a&nbsp;analýzu incidentů,
+                což&nbsp;přispívá k&nbsp;lepší prevenci a&nbsp;zvýšení celkové bezpečnosti objektu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme šetrní k zásahu do nemovitostí</h6>
+            <p class="">
+              Důkladná příprava tras. Každý kabel a&nbsp;komponenty pečlivě rozmístíme s&nbsp;ohledem na&nbsp;funkčnost
+              a&nbsp;design prostoru. Minimalistická a&nbsp;estetická instalace je&nbsp;standart. Zásah do&nbsp;vaší
+              budovy bude co&nbsp;nejmenší.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Každý systém je unikátní a šitý na míru</h6>
+            <p class="">
+              Každá firma má specifické potřeby, proto navrhujeme elektrické požární systémy s&nbsp;ohledem
+              na&nbsp;bezpečnost a&nbsp;trvalý beproblémový provoz. Máme unikátní řešení pro ochranu vašeho
+              podnikání.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>S námi od Alarmu po Žárovku</h6>
+            <p class="">
+              Víme jak náročné je&nbsp;řídit svůj byznys - proto nabízíme dlouhodobou spolupráci nejen v&nbsp;oblasti
+              zabezpečení objektů. S&nbsp;námi máte silnoproud, slaboproud a&nbsp;IT pod&nbsp;jednou střechou. Šetříte
+              váš čas i&nbsp;prostředky.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Pravidelné kontroly EPS hlídáme za vás</h6>
+            <p class="">
+              Provádíme důkladné roční a&nbsp;půlroční revize požárních systémů firem a&nbsp;podniků. Zajišťujeme
+              funkčnost všech prvků, včasnou detekci závad a&nbsp;plnění legislativních požadavků. Bezpečnost nesmí být
+              kompromisem!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Showcase offers>
+    <Offer duration="3 dny" offer="124">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/mala-firma-431x238.webp"
+        retina="/img/typove-realizace/mala-firma-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Malá firma</h3>
+        <p>Cena: od 150 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>Ústředna</li>
+        <li>Komunikátor (ZDP)</li>
+        <li>2x nouzová tlačítka</li>
+        <li>10x požární hlásič</li>
+        <li>3x&nbsp; siréna</li>
+        <li>Kabeláž pro EPS</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy</li>
+        <li>servisní smlouva</li>
+        <li>pravidelné kontroly</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>Včasná detekce požáru</li>
+        <li>Varování osob v objektu</li>
+        <li>Přivolání HZS</li>
+        <li>
+          <strong>Střežený prostor a druh detekce:</strong> Místnosti jako kanceláře, chodby a výroba. Detekce kouře,
+          tepla, plamene, nebo koncentrace plynů (CO, SO2, NH3, CH4)
+        </li>
+      </Fragment>
+    </Offer>
+    <Offer duration="6 dnů" offer="125">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/stedni-firma2-431x238.webp"
+        retina="/img/typove-realizace/stedni-firma2-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Střední firma se skladem</h3>
+        <p>Cena: od 330 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>Ústředna, komunikátor (ZDP)</li>
+        <li>OPPO (obslužné pole požární ochrany)</li>
+        <li>8x tlačítka</li>
+        <li>20x požární hlásič</li>
+        <li>8x siréna</li>
+        <li>Klíčový trezor</li>
+        <li>Kabeláž EPS</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy</li>
+        <li>servisní smlouva</li>
+        <li>pravidelné kontroly</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>Včasná detekce požáru</li>
+        <li>varování osob v objektu</li>
+        <li>přivolání HZS</li>
+        <li>
+          <strong>Střežený prostor a druh detekce: </strong>Místnosti kanceláří, chodby nebo sklad. Detekce kouře,
+          tepla, plamene, nebo koncentrace plynů (CO, SO2, NH3, CH4)
+        </li>
+      </Fragment>
+    </Offer>
+  </Showcase>
+  <ContactModal offer />
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli mít připraveno před realizací + FAQ</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question="Plány budovy a požární zóny (PBŘS)" open>
+              <p class="">
+                ✅ <strong>PBŘS</strong> -Požárně bezpečnostní řešení stavby je&nbsp;zákládní dokument z&nbsp;kterého
+                vychází projekt
+                <br />
+                ✅&nbsp;<strong>Projektová a&nbsp;prováděcí dokumentace -</strong> nezbytnou součástí
+                je&nbsp;autorizovaná dokumentace. Je&nbsp;určitě fajn připravit i&nbsp;dokumentaci stavby pro širší
+                kontext. Pokud projekt na&nbsp;EPS není zajistíme.&nbsp;
+              </p>
+            </FaqItem>
+            <FaqItem number="2" question={"Nejčastější otázky firemních zákazníků\u00a0"}>
+              <p>
+                ✅{' '}
+                <strong>
+                  Jaký typ EPS je&nbsp;vhodný pro výrobní areály nebo kancelářské prostory?
+                  <br />
+                </strong>
+                Výběr EPS závisí na&nbsp;specifikách objektu, jako jsou jeho velikost, typ provozu a&nbsp;požární
+                rizika. Pro rozsáhlé areály se&nbsp;doporučují komplexní systémy s&nbsp;připojením na&nbsp;dálkový
+                přenos, zatímco pro menší prostory mohou postačit jednodušší systémy.
+                <br />
+                ✅&nbsp;
+                <strong>
+                  Jaké jsou legislativní požadavky na&nbsp;instalaci EPS v&nbsp;podniku?
+                  <br />
+                </strong>
+                Instalace EPS musí splňovat požadavky vyhlášky č. 246/2001 Sb. o&nbsp;požární prevenci, včetně
+                pravidelných revizí a&nbsp;zkoušek činnosti. Dokumentace musí být součástí požárně bezpečnostního řešení
+                stavby.
+                <br />✅{' '}
+                <strong>
+                  Jaké jsou náklady na&nbsp;instalaci a&nbsp;provoz EPS?
+                  <br />
+                </strong>
+                Náklady závisí na&nbsp;rozsahu systému, kvalitě komponentů a&nbsp;požadavcích na&nbsp;údržbu. Pořízení
+                může být nákladné, ale efektivita systému při&nbsp;ochraně majetku a&nbsp;životů je&nbsp;nevyčíslitelná.
+                Náhledněte do&nbsp;našich případových studií pro základní představu.&nbsp;
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question={"Vedoucí a ředitelé se také ptají\u00a0"}>
+              <p>
+                ✅ <strong>Jak dlouho trvá instalace EPS v&nbsp;podniku?</strong>
+                <br />
+                Záleží na&nbsp;velikosti objektu a&nbsp;složitosti systému, obvykle několik dní až týdnů.
+                <br />
+                <strong>
+                  ✅ Jak EPS ovlivňuje provozní procesy firmy?
+                  <br />
+                </strong>
+                EPS může být integrován s&nbsp;dalšími systémy budovy, jako je&nbsp;klimatizace, výtahy nebo ozvučení,
+                což&nbsp;zvyšuje bezpečnost i&nbsp;efektivitu provozu
+                <br />
+                <strong>
+                  ✅ Jak zajistit pravidelnou kontrolu a&nbsp;údržbu EPS?
+                  <br />
+                </strong>
+                Je nutné smluvně zajistit pravidelné revize odbornou firmou, která&nbsp;provádí zkoušky činnosti dle
+                platných předpisů. My jsme připraveni vám v&nbsp;tomto pomoci. <br />✅{' '}
+                <strong>Co dělat, pokud dojde k&nbsp;poruše EPS?</strong>
+                <br />
+                Kontaktujte náš servisní tým, který&nbsp;zajistí okamžitou diagnostiku a&nbsp;opravu systému.
+              </p>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Až 40 % požárů
+              <br />
+              hal&nbsp;
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              <strong>Až 40 % požárů ve&nbsp;výrobních a&nbsp;skladových halách</strong> je&nbsp;způsobeno elektrickými
+              zkraty nebo přetížením sítě.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Bezpečnější <br />o 70-80%
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              Podle statistik a&nbsp;studií{' '}
+              <strong>
+                je provoz s&nbsp;kvalitně instalovaným a&nbsp;pravidelně servisovaným EPS až o&nbsp;70–80 % bezpečnější
+              </strong>{' '}
+              než provoz bez požární ochrany.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Ušetříte díky <br /> údržbě
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              Firmy, které&nbsp;pravidelně servisují EPS,<strong> ušetří až 30 % nákladů</strong> oproti těm,
+              které&nbsp;čekají na&nbsp;poruchu a&nbsp;následnou výměnu komponent.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váš systém budeme servisně pečovat</li>
+                    <li>Garance výjezdní doby dle sjednané servisní smlouvy</li>
+                    <li>Pravidelnými kontrolami odhalíme a&nbsp;vyřešíme případné potíže včas&nbsp;</li>
+                    <li>Nabízíme i&nbsp;službu okamžité “výměny kus za&nbsp;kus” = reklamace bez čekání 30dní</li>
+                    <li>Umíme servisovat i&nbsp;další značky na&nbsp;českém trhu</li>
+                    <li>Jsme vždy k&nbsp;dispozici na&nbsp;telefonu 24/7</li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps11-1200x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps11-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps16-1200x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps16-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps2-1200x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps2-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps6-1200x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps6-480x640.webp"
+      width="240"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/firmy/rezervacni-system-firmy#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaké jsou hlavní výhody použití QR kódů místo čipových karet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Díky použití QR kódů odpadají starosti s bezkontaktními kartami, čipy a jejich případnými ztrátami či poškozeními."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké možnosti správy nabízí administrativní rozhraní?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Webové a responzivní rozhraní umožňuje připojení téměř z jakéhokoli zařízení. Administrátor může spravovat tréninky, uživatele, slevové skupiny, kontrolovat a exportovat transakce."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou výhody online plateb?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Všechny platby probíhají online, což eliminuje potřebu pokladny a přítomnost personálu na recepci."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak může systém snížit provozní náklady?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Plná automatizace a bezobslužnost systému minimalizuje mzdové náklady, protože není nutná přítomnost recepčního personálu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak rychle se investice do systému vrátí?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "V závislosti na velikosti fitness centra může být návratnost investice kratší než 6 měsíců."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak může systém zvýšit zisk fitness centra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Možnost nepřetržitého provozu přináší zvýšení výnosů z fitness centra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kde najdu svůj unikátní QR kód",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unikátní osobní QR kód je k dispozici v mobilní aplikaci nebo v e-mailu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak mohu využít QR kód při nákupu občerstvení",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "QR kód umožňuje zakoupit občerstvení z automatů přímo v prostorách fitness centra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak probíhají rezervace na tréninky a cvičení",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rezervace probíhají online v přehledném kalendáři, kde si uživatelé mohou snadno vybrat dostupné termíny."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou možnosti dobití kreditu",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kredit lze dobíjet třemi způsoby: Hotovostí v automatu, Platebním terminálem ve fitness centru, Přes internetové bankovnictví."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou výhody uživatelského rozhraní",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uživatelské rozhraní je webové a responzivní, což umožňuje připojení téměř z jakéhokoli desktopu nebo mobilního zařízení."
+      }
+    }
+  ]
+}

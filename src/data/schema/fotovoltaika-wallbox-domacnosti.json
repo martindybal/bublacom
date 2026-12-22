@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/fotovoltaika-wallbox-domacnosti#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaká je návratnost investice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Obvykle 7–10 let v závislosti na velikosti systému a spotřebě energie."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mohu FVE kombinovat s baterií?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, baterie vám umožní využít přebytky energie i v noci."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je potřeba stavební povolení?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pro běžnou domácí FVE do 10 kWp není stavební povolení nutné."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak dlouho trvá instalace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Obvykle 1–3 dny podle složitosti projektu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaký nabíjecí výkon potřebuji?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zvažte výkon svého elektromobilu a dostupnou kapacitu vaší elektrické přípojky. Běžné wallboxy nabízejí výkon od 3,7 kW do 22 kW – čím vyšší výkon, tím rychlejší nabíjení."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mám dostatečnou kapacitu elektroinstalace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je váš hlavní jistič a elektroinstalace dimenzována na připojení wallboxu? V některých případech může být nutná úprava rozvodů nebo instalace přepěťové ochrany."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Chci propojit wallbox s fotovoltaikou?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pokud máte, nebo plánujete FVE, vyplatí se investovat do chytrého wallboxu, který umí využívat přebytky solární energie pro nabíjení elektromobilu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Plánuji v budoucnu další elektromobil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pokud do budoucna plánujete další elektromobil, zvažte duální wallbox nebo model, který umožňuje snadné rozšíření systému."
+      }
+    }
+  ]
+}

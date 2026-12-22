@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/elektroinstalace-svj-druzstva#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaké bezpečnostní prvky jsou povinné v elektroinstalaci bytových domů?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Každá instalace musí splňovat platné normy ČSN, zahrnovat proudové chrániče, přepěťové ochrany a požární signalizaci pro společné prostory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak se řeší nouzové osvětlení a evakuační systémy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Navrhujeme nouzové a směrové osvětlení dle platných předpisů, které zajistí bezpečný pohyb osob v případě výpadku proudu či požáru."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je nutné provádět pravidelné revize elektroinstalace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, elektroinstalace bytových domů podléhá pravidelným revizím, které zajišťují bezpečný provoz a splnění legislativních požadavků."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak optimalizovat elektroinstalaci pro úsporu energií?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Navrhujeme moderní LED osvětlení společných prostor, řízené spínání světel a inteligentní měření spotřeby energie, které přináší dlouhodobé úspory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zajistit spolehlivou elektroinstalaci pro výtahy a garáže?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Realizujeme samostatné napájecí okruhy s přepěťovou ochranou a záložním zdrojem pro výtahy a garážová vrata, aby byla zajištěna jejich funkčnost i při výpadku sítě."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze elektroinstalaci připravit na nabíjecí stanice pro elektromobily?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, součástí návrhu může být i předpříprava kabeláže a rozvaděčů pro budoucí instalaci wallboxů či rychlonabíjecích stanic v garážích bytových domů. Doporučení - vše si důkladně sepsat :)"
+      }
+    }
+  ]
+}

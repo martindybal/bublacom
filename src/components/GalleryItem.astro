@@ -1,0 +1,27 @@
+---
+import { url } from '@/lib/url';
+import Photo from './Photo.astro';
+
+interface Props {
+  full: string;
+  src: string;
+  retina?: string;
+  width: string;
+  height: string;
+  alt?: string;
+}
+const { full, ...thumbnail } = Astro.props;
+---
+
+<li class="swiper-slide align-items-stretch">
+  <div class="gallery-image com">
+    <a
+      class="gallery-image com lightbox"
+      data-gallery="realizace"
+      href={url(full)}
+      aria-label={thumbnail.alt || 'Zvětšit fotografii'}
+    >
+      <Photo {...thumbnail} />
+    </a>
+  </div>
+</li>

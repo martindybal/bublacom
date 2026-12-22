@@ -1,0 +1,38 @@
+---
+import { url } from '../lib/url';
+import ContactForm from './ContactForm.astro';
+
+interface Props {
+  offer?: boolean;
+}
+
+const { offer = false } = Astro.props;
+const id = offer ? 'typ-realizace-kontaktni-formular' : 'kontaktni-formular';
+---
+
+<div class="modal fade" id={id} tabindex="-1" aria-labelledby={`modal-${id}`} aria-hidden="true">
+  <div class="modal-dialog modal-form modal-dialog-scrollable modal-dialog-centered">
+    <div class="modal-content">
+      <a class="close" href="#" data-bs-dismiss="modal" aria-label="Zavřít">
+        <svg class="svg-icon" aria-hidden="true">
+          <use xlink:href={url('/img/svg/sprite.svg#icon-close')}></use>
+        </svg>
+      </a>
+      <div class="modal-body">
+        <a class="modal-logo" href={url('/')}>
+          <picture>
+            <img class="img-fluid logo" src={url('/img/logo.svg')} alt="Bublacom" width="212" height="48" />
+          </picture>
+        </a>
+        <h2 class="modal-title" id={`modal-${id}`}>
+          Kontaktní formulář
+        </h2>
+        <div class="contact com contact__modal">
+          <div id={offer ? 'snippet--realisation-type-form' : 'snippet--contact-form'}>
+            <ContactForm offer={offer} />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

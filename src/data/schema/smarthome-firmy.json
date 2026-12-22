@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/smarthome-firmy#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Lze propojit chytrou automatizaci s naším stávajícím systémem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, většinu chytrých technologií lze integrovat s existujícími systémy. Pomůžeme s analýzou a návrhem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaká je návratnost investice do chytré automatizace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Firmy obvykle dosahují úspor 20–30 % na energiích, efektivnější správy budovy a vyšší bezpečnosti, což zkracuje návratnost investice na několik let."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak probíhá instalace chytrého systému?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nejprve provedeme analýzu potřeb, připravíme návrh, zajistíme instalaci kabeláží, rozvaděčů a koncových prvků. Poté nastavíme systém dle vašich požadavků. Vše s minimálním narušením provozu firmy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je možné chytré prvky rozšířit v budoucnu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, systémy navrhujeme tak, aby bylo možné je v budoucnu snadno rozšířit o další funkce nebo nové technologie. S tím souvisí dostatečné nadimenzování kabeláže i samotného rozvaděče."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak se chytrá automatizace ovládá?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ovládání probíhá přes mobilní aplikaci, počítač, dotykové panely nebo hlasové asistenty - podle preferencí."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co když dojde k výpadku internetu nebo elektřiny?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Systémy jsou navrženy tak, aby fungovaly i při výpadcích. Klíčové prvky mohou být zálohovány UPS či záložní baterií pro světla a nouzový režim celého systému nebo jiným bateriovým zdrojem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou možnosti zabezpečení přístupu do budovy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nabízíme řešení na bázi PIN kódů, biometrie (otisk prstu, rozpoznání obličeje) nebo RFID karet, včetně vzdálené správy přístupů. V systému si lze upravovat přístupové práva uživatelů (zaměstnanců, majitelů, údržby)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Poskytujete servis a technickou podporu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, nabízíme prémiový pravidelný servis, vzdálenou podporu i možnosti rozšířených záruk pro dlouhodobou spolehlivost námi dodávaných systému."
+      }
+    }
+  ]
+}

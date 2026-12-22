@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/fotovoltaika-wallbox-svj-druzstva#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jak se řeší rozúčtování spotřebované energie v bytovém domě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rozúčtování probíhá přes inteligentní měřicí systémy, které sledují spotřebu jednotlivých bytů a společných prostor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaká je návratnost investice do FVE pro bytový dům?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Obvykle mezi 7–12 lety, v závislosti na velikosti systému, spotřebě a možnostech využití vyrobené energie."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou podmínky pro získání dotace na FVE v bytovém domě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dotace závisí na velikosti instalace, místních podmínkách a využití energie, například pro společné prostory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou možnosti financování FVE pro bytové domy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kromě dotací lze využít úvěry, leasing nebo spolufinancování ze záloh na služby."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co když FVE nevyrobí dostatek energie?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Systém je připojen k distribuční síti, takže chybějící energie se automaticky čerpá z dodavatele."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze připojit nabíjecí stanice pro elektromobily k FVE?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, přebytečná energie z FVE může být využita k nabíjení elektromobilů, což snižuje náklady na provoz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaký nabíjecí výkon potřebuji?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zvažte počet elektromobilů v domě a dostupnou kapacitu hlavního elektrického přívodu. Pro bytové domy se doporučují nabíjecí stanice s výkonem od 11 kW do 22 kW, které umožní efektivní sdílení energie mezi více uživateli."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mám dostatečnou kapacitu elektroinstalace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je hlavní jistič a elektroinstalace domu připravena na instalaci nabíjecí stanice? U bytových domů může být nutné posílení přívodu nebo instalace systému dynamického řízení výkonu, aby nedocházelo k přetížení sítě."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Chci propojit wallbox s fotovoltaikou?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pokud má bytový dům fotovoltaickou elektrárnu, lze nabíjecí stanice propojit tak, aby využívaly přebytky solární energie. To snižuje náklady na nabíjení a zvyšuje efektivitu využití obnovitelných zdrojů."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Plánujeme v budoucnu více nabíjecích míst?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pokud očekáváte nárůst počtu elektromobilů v domě, je vhodné zvolit modulární nabíjecí systém, který umožní snadné rozšíření o další nabíjecí body bez nutnosti rozsáhlých úprav elektroinstalace."
+      }
+    }
+  ]
+}

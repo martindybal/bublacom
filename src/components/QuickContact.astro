@@ -1,0 +1,49 @@
+---
+import Icon from '@/components/Icon.astro';
+import Photo from '@/components/Photo.astro';
+---
+
+<div class="offcanvas-tabs">
+  <div class="offcanvas-tab-wrapper js-offcanvas-tab-height">
+    <div
+      class="offcanvas offcanvas-tab person"
+      data-bs-backdrop="false"
+      data-bs-scroll="true"
+      id="offcanvasSideTab1"
+      tabindex="-1"
+    >
+      <div
+        aria-controls="offcanvasSideTab1"
+        class="offcanvas-tab-btn offcanvas-outerClickClose"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasSideTab1"
+        role="button"
+      >
+        <div class="tab-btn-inner">
+          Rychlý kontakt <Icon name="hand" />
+        </div>
+      </div>
+      <div class="offcanvas-body">
+        <div class="person-wrap">
+          <div class="person-img">
+            <Photo
+              src="/img/tym/contact-block-person-1-130x190.webp"
+              retina="/img/tym/contact-block-person-1-261x380.webp"
+              width="131"
+              height="190"
+            />
+          </div>
+          <h5>Jaroslav Bublík</h5>
+          <div class="d-flex flex-column">
+            <a class="contact-link" href="tel:+420 608 708 387">
+              +420 608 708 387
+            </a>
+            <a class="contact-link" href="mailto:jarda@bublacom.cz">
+              jarda@bublacom.cz
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

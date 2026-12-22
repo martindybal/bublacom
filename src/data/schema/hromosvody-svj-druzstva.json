@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/hromosvody-svj-druzstva#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Je hromosvod povinný pro bytový dům?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, dle výšky budovy a typu střechy musí splňovat přísné normy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kdo zajišťuje údržbu hromosvodu v bytovém domě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Obvykle SVJ nebo správcovská firma, která musí zajistit pravidelné revize."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaká je životnost hromosvodu na paneláku?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Desítky let, ale kovové prvky mohou korodovat a vyžadují kontrolu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Chrání hromosvod i jednotlivé byty?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, ale doporučuje se doplnit jej v bytech přepěťovými ochranami."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak často se musí kontrolovat hromosvod v bytovém domě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dle normy ČSN alespoň každé 4 roky, u vyšších budov i častěji."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Může bleskosvod ovlivnit signál Wi-Fi v domě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne, správně nainstalovaný hromosvod nemá žádný vliv na bezdrátové sítě."
+      }
+    }
+  ]
+}

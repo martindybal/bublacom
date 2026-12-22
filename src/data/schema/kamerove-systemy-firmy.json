@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/kamerove-systemy-firmy#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaká místa ve firmě by měla být monitorována?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Důležité jsou vstupy, skladové prostory, parkoviště a místa s cenným vybavením či daty."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaký typ kamer je vhodný pro kanceláře a provozovny?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Doporučujeme kamery s vysokým rozlišením, širokým zorným polem a možností nočního vidění (nově i barevného). Pro interiéry jsou vhodné diskrétní modely."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zajistit bezpečné ukládání záznamů?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pro firmy doporučíme záznamové zařízení NVR, případně server s šifrováním. Další možnost je záloha na cloud – data tak budou chráněna i při fyzickém napadení objektu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké připojení je potřeba pro stabilní provoz kamer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Doporučuje se pevné síťové připojení (LAN), které je spolehlivější než Wi-Fi. Zajistěte dostatečnou kapacitu internetu pro vzdálený přístup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Může kamerový systém pomoci se sledováním přístupu zaměstnanců?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, lze jej integrovat s přístupovými systémy a zaznamenávat pohyb osob ve firmě."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou právní podmínky pro kamerový systém ve firmě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Musíte informovat zaměstnance i návštěvníky o monitorování a zajistit soulad s GDPR."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak často je nutná údržba kamerového systému?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pravidelná kontrola jednou za 6 měsíců zajistí optimální funkčnost a minimalizuje riziko výpadků."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze napojit kamerový systém na chytrou automatizaci budovy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, lze propojit se zabezpečením a chytrým řízením objektu."
+      }
+    }
+  ]
+}

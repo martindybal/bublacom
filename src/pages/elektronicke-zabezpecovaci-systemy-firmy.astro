@@ -1,0 +1,712 @@
+---
+import ContactModal from '@/components/ContactModal.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Offer from '@/components/Offer.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import schema from '@/data/schema/elektronicke-zabezpecovaci-systemy-firmy.json';
+---
+
+<Site
+  title="Zabezpečovací systémy pro firmy — EZS"
+  description="Moderní EZS pro kanceláře, provozy, sklady i průmyslové objekty. Návrh, instalace a servis elektronického zabezpečení firemních prostor."
+  schema={schema}
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Elektronické zabezpečovací systémy </strong>pro&nbsp;firmy a&nbsp;podnikatele
+            </h1>
+            <p>
+              <br />
+              Chraňte svůj podnik s&nbsp;naším <strong>špičkovým alarmem.</strong> Nabízíme nejmodernější zabezpečovací
+              systémy s&nbsp;intuitivním ovládáním. Zaměřujeme se&nbsp;na&nbsp;komplexní řešení pro komerční objekty,
+              kanceláře, sklady a&nbsp;průmyslové areály. Chráníme firmy ve&nbsp;Zlínském kraji.
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/zabezpecovaci-systemy-343x343.webp"
+              retina="/img/erby/zabezpecovaci-systemy-682x682.webp"
+              width="343"
+              height="343"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/firmy-430x286.webp"
+            retina="/img/sluzby-uvod/firmy-816x544.webp"
+            width="430"
+            height="287"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ocekavejte-2/ocekavejte-ezs-2-409x455.webp"
+                retina="/img/ocekavejte-2/ocekavejte-ezs-2-819x910.webp"
+                width="410"
+                height="455"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/text-block-sample-2-359x480.webp"
+                retina="/img/ocekavejte-1/text-block-sample-2-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/zaberzpeceni-2.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Profesionální poradenství v&nbsp;oblasti zabezpečení</li>
+                <li>Řešení na&nbsp;klíč od&nbsp;návrhu po&nbsp;kompletní montáž</li>
+                <li>Úklid po&nbsp;montáži a&nbsp;zaškolení obsluhy</li>
+                <li>Spolehlivost, kterou firemním zákazníkům dodáváme již řadu let</li>
+                <li>Prémiový servis a&nbsp;až 5 let záruky</li>
+                <li>Servisní smlouvu a&nbsp;pravidelné kontroly</li>
+                <li>Službu výměny „kus za&nbsp;kus“</li>
+                <li>&nbsp;</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p class="">
+          Nabízíme profesionální instalaci a&nbsp;servis zabezpečovacích systémů značek Jablotron, DSC a&nbsp;Paradox.
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/jablotron-logo-bile-162x54.webp"
+                retina="/img/znacky/jablotron-logo-bile-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo src="/img/znacky/dsc-162x54.webp" retina="/img/znacky/dsc-324x108.webp" width="162" height="54" />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/paradox-logo-bily-162x54.webp"
+                retina="/img/znacky/paradox-logo-bily-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce elektronického zabezpečovacího systému</h2>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Přehled a bezpečí díky alarmu</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Alarmy střeží vaše podnikání proti vloupání, vyplavení vodou, zahoření a&nbsp;dalším vlivům. Vše
+                je&nbsp;zálohováno, i&nbsp;když&nbsp;vypadne proud. Ovládání je&nbsp;snadné. Vždy se&nbsp;dozvíte včas,
+                co&nbsp;se&nbsp;děje!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Perimetrická a plášťová ochrana</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Perimetr je&nbsp;detekce neoprávněného vstupu ještě před&nbsp;vniknutím do&nbsp;objektu – čidla
+                na&nbsp;oplocení, detektory pohybu v&nbsp;okolí budovy. Plášť – řešeno nejčastěji pomocí magnetů
+                na&nbsp;okna a&nbsp;dveře.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Detekce osob, požárů a dalších</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                PIR a&nbsp;MW (infra a&nbsp;mikrovlnné detektory) monitorují pohyb v&nbsp;zabezpečených zónách.
+                Detektory kouře, tepla, CO a&nbsp;plynů pro včasné varování před&nbsp;požárem nebo únikem nebezpečných
+                látek.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Přístupový systém a řízení vstupu</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Možnost integrace s&nbsp;elektronickými přístupovými systémy (čipové karty, biometrie, kódy). Záznam
+                o&nbsp;tom, kdo a&nbsp;kdy&nbsp;vstoupil do&nbsp;objektu, je&nbsp;praktický. Snadná správa uživatelů.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Automatizace pomocí kalendáře</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Pomůže automatizovat úkony jako je&nbsp;sepnutí světelné reklamy, otevření brány nebo zamezení přístupu.
+                Ulehčením je&nbsp;zastřežení skladu či&nbsp;prodejny, ať nemusíte řešit zda jste nezapomněli.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Mobilní aplikace a notifikace</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Možnost správy a&nbsp;ovládání alarmu přes mobilní aplikaci, případně tablet a&nbsp;PC. Push notifikace
+                v&nbsp;aplikaci, SMS a&nbsp;volání při&nbsp;poplachu. Můžete být upozorněni na&nbsp;to, že&nbsp;poslední
+                odchozí zastřežil.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Automatizace a integrace</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Propojení s&nbsp;chytrými technologiemi a&nbsp;automatizací (Smart Building). Nastavení scénářů např.
+                rozsvícení světel nebo spuštění hlášky z&nbsp;reproduktorů při&nbsp;detekci pohybu, vypnutí topení
+                při&nbsp;otevření oken a&nbsp;další.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Historie událostí a reporty</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Ústředna disponuje funkcí přehledu o&nbsp;všech událostech v&nbsp;systému (aktivace/deaktivace alarmu,
+                vniknutí, poruchy, sabotáže a&nbsp;další). Snadný export dat pro audit nebo vaši kontrolu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme šetrní k zásahu do nemovitostí</h6>
+            <p class="">
+              Přípravu a&nbsp;instalaci provádíme vždy velmi opatrně. Každou trasu promyslíme tak, aby&nbsp;kabely měly
+              své místo ve&nbsp;žlabech, trubkách nebo ve&nbsp;zdi. Vše montujeme s&nbsp;ohledem na&nbsp;estetiku
+              a&nbsp;kvalitu provedení.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Dlouholeté zkušenosti s podnikateli</h6>
+            <p class="">
+              Máme bohaté zkušenosti v&nbsp;oblasti instalace a&nbsp;servisu zabezpečovacích systémů pro firemní
+              klientelu. Firmám a&nbsp;jejich potřebám rozumíme a&nbsp;jsme maximálně flexibilní - například montáž
+              o&nbsp;víkendu, kdy&nbsp;neomezíme provoz.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>S námi jednoduše - od Alarmu po Žárovku&nbsp;</h6>
+            <p>
+              Služby v&nbsp;plném rozsahu od&nbsp;zabezpečení po&nbsp;elektroinstalace. Na&nbsp;vše máte spolehlivého
+              partnera – Bublacom. Ušetříte čas i&nbsp;náklady.&nbsp; Nabízíme analýzu rizik, návrh řešení, realizaci
+              i&nbsp;následnou podporu.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Zaškolení a exkluzivní servis</h6>
+            <p class="">
+              Detailně vaše zaměstnance zaškolíme, abyste mohli systém využívat na&nbsp;100 %. Odpadá vám složité
+              studování návodů. Když&nbsp;si nevíte rady, vždy se&nbsp;nám dovoláte. Zajistíme i&nbsp;hromadné školení
+              zaměstnanců.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Showcase offers>
+    <Offer duration="1 den" offer="117">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/mala-firma-431x238.webp"
+        retina="/img/typove-realizace/mala-firma-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Malá firma (kavárna, potraviny)</h3>
+        <p>Cena: od 36 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>Ústředna se záložní AKU</li>
+        <li>1x Klávesnice</li>
+        <li>4x Pohybový senzor</li>
+        <li>4x Požární senzor</li>
+        <li>1x Záplavový senzor</li>
+        <li>1x Vnitřní siréna</li>
+        <li>Kabeláž</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh alarmu</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy a instalace do mobilu (tablet, PC)</li>
+        <li>servisní smlouva</li>
+        <li>nálepky střeženo</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>bezpečnost zaměstnanců, firemního majetku a budovy</li>
+        <li>základní prevence požáru, zaplavení a následných škod</li>
+        <li>
+          <strong>Střežený prostor a druh detekce: </strong>Ochrana před vloupáním a neoprávněným vstupem, detekce
+          požáru a zaplavení
+        </li>
+      </Fragment>
+    </Offer>
+    <Offer duration="2 dny" offer="118">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/stredni-firma-431x238.webp"
+        retina="/img/typove-realizace/stredni-firma-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Střední firma (kanceláře)</h3>
+        <p>Cena: od 69 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>Ústředna se záložní AKU</li>
+        <li>1x Klávesnice</li>
+        <li>8x Pohybový senzor</li>
+        <li>8x Požární senzor</li>
+        <li>1x Záplavový senzor</li>
+        <li>1x Ovládání brány</li>
+        <li>2x Magnet</li>
+        <li>Kabeláž</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh alarmu</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy a instalace do mobilu (tablet, PC)</li>
+        <li>servisní smlouva</li>
+        <li>nálepky střeženo</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>bezpečnost zaměstnanců, firemního majetku a budovy</li>
+        <li>prevence požáru,&nbsp;zaplavení a následných škod</li>
+        <li>
+          <strong>Střežený prostor a druh detekce: </strong>Ochrana před vloupáním a neoprávněným vstupem, detekce
+          požáru a zaplavení
+        </li>
+      </Fragment>
+    </Offer>
+    <Offer duration="3 dny" offer="119">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/velka-firma-431x238.webp"
+        retina="/img/typove-realizace/velka-firma-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Větší firma (kanceláře se skladem)</h3>
+        <p>Cena: od 135 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>Ústředna se záložní AKU</li>
+        <li>2x Klávesnice</li>
+        <li>15x Pohybový senzor</li>
+        <li>15x Požární senzor</li>
+        <li>2x Záplavový senzor</li>
+        <li>1x Ovládání brány</li>
+        <li>4x Magnet</li>
+        <li>4x Dálkové ovládání (klíčenka)</li>
+        <li>Kabeláž</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh alarmu</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy a instalace do mobilu (tablet, PC)</li>
+        <li>servisní smlouva</li>
+        <li>nálepky střeženo&nbsp;</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>bezpečnost zaměstnanců, firemního majetku a budovy</li>
+        <li>prevence požáru, zaplavení a následných škod</li>
+        <li>snadné ovládání vjezdu do areálu</li>
+        <li>
+          <strong>Střežený prostor a druh detekce: </strong>Ochrana před vloupáním a neoprávněným vstupem, detekce
+          požáru a zaplavení
+        </li>
+      </Fragment>
+    </Offer>
+  </Showcase>
+  <ContactModal offer />
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli mít připraveno před realizací + FAQ</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question="Připravte se a promyslete první kroky" open>
+              <p>
+                ✅ <strong>Stavební plány</strong> – Aktuální plány objektu pomohou s&nbsp;optimálním rozmístěním čidel
+                a&nbsp;ovládacích prvků, s&nbsp;návrhem vám rádi pomůžeme.
+              </p>
+              <p>
+                ✅ <strong>Identifikace hrozeb</strong> – na&nbsp;začátku je&nbsp;klíčové určit největší bezpečnostní
+                rizika (vniknutí, vandalismus, krádež, požár, zaplavení, únik plynu, manipulace s&nbsp;předměty, rozbití
+                výlohy, otevření dveří).
+              </p>
+              <p>
+                ✅ <strong>Zmapování prostor</strong> – je&nbsp;důležité určit klíčové prostory pro zabezpečení (vstupy,
+                chodby, sklady, technologické místnosti, archivy, trezorové místnosti apod.).
+              </p>
+              <p>
+                ✅ <strong>Ovládání alarmu</strong> – jak a&nbsp;kde&nbsp;chcete alarm zapínat a&nbsp;vypínat (kódové
+                číselné nebo dotykové klávesnice).
+              </p>
+              <p>
+                ✅ <strong>Přístupy</strong> – budete chtít otevírat bránu pomocí aplikace, klíčenky nebo klávesnice?
+              </p>
+            </FaqItem>
+            <FaqItem number="2" question="Majitelé firem a podnikatelé se často ptají">
+              <p class="">
+                ✅ <strong>Je lepší drátový nebo bezdrátový alarm?</strong>
+                <br />
+                Drátový systém je&nbsp;stabilnější, odolnější proti rušení a&nbsp;vhodnější pro větší firmy. Bezdrátový
+                systém je&nbsp;flexibilnější, snadněji se&nbsp;instaluje a&nbsp;je&nbsp;ideální pro menší firmy nebo
+                objekty, kde&nbsp;nelze vést kabeláž.
+                <br />
+                ✅&nbsp;<strong>Lze kombinovat drátová a&nbsp;bezdrátová čidla?</strong>
+                <br />
+                Ano, hybridní řešení umožňuje propojit drátové i&nbsp;bezdrátové prvky a&nbsp;přizpůsobit systém
+                konkrétním podmínkám a&nbsp;požadavkům objektu.
+                <br />✅ <strong>Kdo by&nbsp;měl být odpovědný za&nbsp;správu systému?</strong>
+                <br />
+                Doporučujeme určit odpovědné osoby, které&nbsp;budou mít přístup k&nbsp;ovládání alarmu, spravovat
+                přístupy a&nbsp;koordinovat případné zásahy.
+                <br />✅ <strong>Lze propojit systém s&nbsp;policií nebo bezpečnostní službou?</strong>
+                <br />
+                Ano, alarm může být napojen na&nbsp;městskou policii nebo bezpečnostní agenturu, což&nbsp;zajistí
+                rychlou reakci při&nbsp;narušení objektu.
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question={"Otázky ohledně montáže, servisu a rozšíření\u00a0"}>
+              <p>
+                ✅ <strong>Kam umístit ústřednu alarmového systému?</strong>
+                <br />
+                Ústředna by&nbsp;měla být umístěna na&nbsp;bezpečné a&nbsp;skryté místo, které&nbsp;není snadno
+                přístupné neoprávněným osobám, aby&nbsp;se&nbsp;zabránilo jejímu vyřazení z&nbsp;provozu.
+              </p>
+              <p>
+                ✅ <strong>Musí být alarm v&nbsp;souladu s&nbsp;platnými předpisy?</strong>
+                <br />
+                Ano, bezpečnostní systém by&nbsp;měl odpovídat požárním a&nbsp;stavebním normám. Zajistíme, aby&nbsp;váš
+                projekt splňoval všechny zákonné požadavky.
+              </p>
+              <p>
+                ✅ <strong>Jak často je&nbsp;potřeba provádět servisní prohlídky?</strong>
+                <br />
+                Pravidelná údržba je&nbsp;klíčová pro spolehlivost systému. Doporučujeme provádět kontrolu minimálně
+                jednou ročně a&nbsp;pravidelně měnit baterie v&nbsp;čidlech.
+              </p>
+              <p>
+                ✅ <strong>Je možné systém v&nbsp;budoucnu rozšířit?</strong>
+                <br />
+                Ano, doporučujeme už při&nbsp;návrhu zohlednit možnost rozšíření o&nbsp;další bezpečnostní prvky,
+                například nová čidla, klávesnice, ovládací nebo spínací prvky.
+              </p>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              2 % z ceny <br /> majetku
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              Doporučujeme investovat do&nbsp;zabezpečení alespoň 2 % z&nbsp;hodnoty vašeho majetku či&nbsp;budovy.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>Bezpečnější o 70 %</h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              Studie Jablotronu ukazuje, že&nbsp;70 % pachatelů uvedlo – přítomnost alarmu je&nbsp;pro ně významnou
+              překážkou.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Ušetříte na <br /> pojištění
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              Pojišťovny často poskytují slevy na&nbsp;pojištění majetku, pokud je&nbsp;objekt zabezpečen moderním EZS
+              napojeným na&nbsp;pult (PCO).
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váš systém budeme servisně pečovat</li>
+                    <li>Garance výjezdní doby dle sjednané servisní smlouvy</li>
+                    <li>Pravidelnými kontrolami odhalíme a&nbsp;vyřešíme případné potíže včas</li>
+                    <li>Nabízíme i&nbsp;službu okamžité „výměny kus za&nbsp;kus“ = žádné čekání 30 dní.</li>
+                    <li>Jste bezradní se&nbsp;starým systémem – zavolejte nám!</li>
+                    <li>Jsme vždy k&nbsp;dispozici na&nbsp;telefonu 24/7</li>
+                    <li>&nbsp;</li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/kopie-souboru-bubla0003-1200x800.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/kopie-souboru-bubla0003-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/ustredna-1024x768.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/ustredna-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/kopie-souboru-bubla0017-1200x800.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/kopie-souboru-bubla0017-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/blck-jablotron-921x800.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/blck-jablotron-576x640.webp"
+      width="288"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/bubla0057-1200x800.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/bubla0057-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/116e-wh-925x800.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/116e-wh-462x640.webp"
+      width="231"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/112e-blk-960x800.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/112e-blk-480x640.webp"
+      width="240"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

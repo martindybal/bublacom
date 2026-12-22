@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/elektronicke-zabezpecovaci-systemy-svj-druzstva#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Lze propojit systém s policií nebo bezpečnostní službou?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, alarm může být napojen na městskou policii nebo bezpečnostní agenturu, což zajistí rychlou reakci při narušení objektu. Možné je i napojení na správce domu nebo zvolenou kontaktní osobu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je možné systém v budoucnu rozšířit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, doporučujeme už při návrhu zohlednit možnost rozšíření o další bezpečnostní prvky, například nová čidla."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kdo by měl být odpovědný za správu systému?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Doporučujeme určit odpovědnou osobu, například člena bytového družstva, předsedu SVJ nebo správce domu, která bude mít přístup k ovládání alarmu a bude koordinovat případné zásahy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je lepší drátový nebo bezdrátový alarm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Drátový systém je stabilnější, odolnější proti rušení a vhodnější pro novostavby nebo rozsáhlé rekonstrukce. Bezdrátový systém je flexibilnější, snadněji se instaluje a je ideální pro již obývané bytové domy, kde nelze vést kabeláž."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kam umístit ústřednu alarmového systému?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ústředna by měla být umístěna na bezpečné a skryté místo, kde nebude snadno dostupná neoprávněným osobám. V bytových domech je vhodné ji umístit do technické místnosti, serverovny nebo kanceláře správce domu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaká je odolnost systému proti výpadkům elektřiny?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Moderní alarmové systémy jsou vybaveny záložními bateriemi, které zajišťují jejich funkčnost i při výpadku elektřiny. Délka provozu na baterii závisí na konkrétním systému a jeho konfiguraci."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak je zajištěna ochrana proti sabotáži systému?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kvalitní alarmové systémy mají funkce detekce sabotáže, jako je otevření krytu zařízení, přerušení kabeláže nebo rušení bezdrátového signálu. Při zjištění takové události systém okamžitě informuje odpovědné osoby nebo bezpečnostní službu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak často je potřeba provádět servisní prohlídky?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pravidelná údržba je klíčová pro spolehlivost systému. Doporučujeme provádět kontrolu minimálně jednou ročně a pravidelně měnit baterie v čidlech a záložních zdrojích. AKU je potřeba vyměnit každé 2-3roky. Tento fakt je důležité nepodcenit, může způsobit vytečení baterie a zkrat."
+      }
+    }
+  ]
+}

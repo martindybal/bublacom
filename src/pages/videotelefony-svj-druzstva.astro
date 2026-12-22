@@ -1,0 +1,627 @@
+---
+import ContactModal from '@/components/ContactModal.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Offer from '@/components/Offer.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+---
+
+<Site
+  title="Videotelefony pro bytové domy — Domovní telefon"
+  description="IP videotelefony a domovní komunikace pro bytové domy a developerské projekty. Moderní a bezpečné řešení vstupu do budovy."
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Videotelefony</strong> pro správu bytů a&nbsp;development
+            </h1>
+            <p>
+              <span style="font-size: 18px; background-color: initial; font-family: Helvetica, Arial, sans-serif; letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                Moderní IP videotelefon pro byty a&nbsp;developerské projekty. Bezpečný a&nbsp;komfortní vstup
+                do&nbsp;budov s&nbsp;dálkovým otvíráním a&nbsp;přístupovým systémem.
+                <br />
+                Profesionální montáž a&nbsp;spolehlivý servis. Zajistěte si kvalitní montáž intercomu
+                od&nbsp;Bublacomu!&nbsp;
+              </span>
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/videotelefony-343x343.webp"
+              retina="/img/erby/videotelefony-680x680.webp"
+              width="343"
+              height="343"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/svj-430x268.webp"
+            retina="/img/sluzby-uvod/svj-766x479.webp"
+            width="430"
+            height="269"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ocekavejte-2/ocekavejte-videotel-2-1-351x455.webp"
+                retina="/img/ocekavejte-2/ocekavejte-videotel-2-1-703x910.webp"
+                width="352"
+                height="455"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/bubla4-359x480.webp"
+                retina="/img/ocekavejte-1/bubla4-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/videotelefony.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Profesionální poradenství v&nbsp;oblasti video-vrátníků</li>
+                <li>Kompletní realizaci od&nbsp;návrhu řešení po&nbsp;profesionální montáž</li>
+                <li>Úklid po&nbsp;každé montáži a&nbsp;zaškolení obsluhy</li>
+                <li>Spolehlivost a&nbsp;zkušenosti s&nbsp;bytovými domy</li>
+                <li>Prémiový servis a&nbsp;až 3 letou záruku</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p class="">
+          Provádíme profesionální instalaci a&nbsp;servis videotelefonů značek Avigilon, 2N, Hikvision, Dahua, Easydoor
+          a&nbsp;další.&nbsp;
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/aviligion-162x41.webp"
+                retina="/img/znacky/aviligion-324x83.webp"
+                width="162"
+                height="42"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo src="/img/znacky/2n-64x64.webp" retina="/img/znacky/2n-128x128.webp" width="64" height="64" />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/hikvision-logo-162x20.webp"
+                retina="/img/znacky/hikvision-logo-324x40.webp"
+                width="162"
+                height="20"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo src="/img/znacky/dahua-bile-159x50.webp" width="159" height="50" />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/easydoor-logo-162x60.webp"
+                retina="/img/znacky/easydoor-logo-324x121.webp"
+                width="162"
+                height="61"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce elektronického vstupního systému</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Venkovní jednotka s kamerou</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Venkovní jednotka je&nbsp;opatřena kamerou, takže doma vidíte, kdo na&nbsp;vás zvoní. Díky tlačítkům lze
+                zazvonit na&nbsp;konkrétní LCD uvnitř domu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Vnitřní LCD diplej</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Pomocí LCD můžete komunikovat s&nbsp;osobou u&nbsp;dveří a&nbsp;následně jí umožnit přístup do&nbsp;domu
+                vzdáleným odemčením elektronického zámku.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Už žádné klíče&nbsp;</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Moduly venkovní jednotky umožní otevření pomocí RFID přívěsků, karet, zadáním kódu na&nbsp;klávesnici,
+                otiskem prstu, nebo rozpoznáním obličeje.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Elektronický zámek</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Elektronickým zámkem můžete otevřít dveře, branku nebo bránu. Je-li potřeba tak závoru
+                do&nbsp;rezidence.&nbsp;
+                <br />
+                Ovládat dokážeme téměř cokoli.&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Historie návštěv&nbsp;</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Záznam na&nbsp;paměťovou kartu o&nbsp;tom, kdo a&nbsp;kdy&nbsp;zvonil. Formou fotky nebo zanechání
+                vzkazu od&nbsp;návštěvy.&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Mobilní aplikace</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Videotelefon s&nbsp;možností vzdálené komunikace umožní přes váš telefon vidět, kdo u&nbsp;vás zvoní,
+                i&nbsp;když&nbsp;zrovna nejste doma.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme šetrní k zásahu do nemovitostí</h6>
+            <div>
+              Důkladná příprava tras pro videotelefony. Každý kabel a&nbsp;komponenty pečlivě rozmístíme s&nbsp;důrazem
+              na&nbsp;funkčnost a&nbsp;design prostoru. Minimalistická instalace je&nbsp;naším standardem.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Zkušenosti v oblasti bytových domů a svj</h6>
+            <div>
+              Jsme odborníci v&nbsp;oblasti bytových domů, rezidenčních komplexů a&nbsp;developerských projektů. Naše
+              systémy poskytují spolehlivou ochranu jak budovám, tak jejich obyvatelům.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>S námi od Alarmu po Žárovku</h6>
+            <p class="">
+              Víme jak náročné je&nbsp;řídit stavbu nebo rekonstrukci bytu - proto nabízíme dlouhodobou spolupráci
+              v&nbsp;oblasti zabezpeční objektů elektroinstalací a&nbsp;IT slaboproudů. Šetříte tím váš čas
+              i&nbsp;prostředky.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Nemusíte studovat složité návody</h6>
+            <p class="">
+              Detailně vás zaškolíme a&nbsp;nasdílíme s&nbsp;vámi edukativní videa, abyste mohli systém využívat
+              na&nbsp;100%
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Showcase offers>
+    <Offer duration="3 dny" offer="149">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/mini-bytovka-431x238.webp"
+        retina="/img/typove-realizace/mini-bytovka-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Bytový dům 6 bytů</h3>
+        <p>Cena: od 79 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>1x IP venkovní dveřní jednotka s kamerou</li>
+        <li>6x IP vnitřní LCD</li>
+        <li>1x Elektronický zámek</li>
+        <li>1x PoE switch 4port</li>
+        <li>Kabeláž</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>montáž s úklidem</li>
+        <li>instalace aplikace do mobilu</li>
+        <li>zaškolení obsluhy</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>Komunikace mezi venkovní dveřní jednotkou a vnitřním LCD displejem.</li>
+        <li>Možnost otevření dveří, branky či jiného vstupu do objektu.&nbsp;</li>
+        <li>Ovládání dveří přes aplikaci</li>
+        <li>RFID přístup do budovy</li>
+      </Fragment>
+    </Offer>
+    <Offer duration="4 dny" offer="150">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/velka-bytovka-431x238.webp"
+        retina="/img/typove-realizace/velka-bytovka-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Bytový dům 20 bytů</h3>
+        <p>Cena: od 155 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>2x IP venkovní dveřní jednotka s kamerou</li>
+        <li>2x IP vnitřní LCD</li>
+        <li>1x Elektronický zámek</li>
+        <li>1x PoE switch 4port</li>
+        <li>Kabeláž</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>montáž s úklidem</li>
+        <li>instalace aplikace do mobilu</li>
+        <li>zaškolení obsluhy</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>Komunikace mezi venkovní dveřní jednotkou a vnitřním LCD displejem.</li>
+        <li>Možnost otevření dveří, branky či jiného vstupu do objektu.&nbsp;</li>
+        <li>Ovládání dveří přes aplikaci.</li>
+        <li>RFID přístup do budovy s klávesnicí.</li>
+      </Fragment>
+    </Offer>
+  </Showcase>
+  <ContactModal offer />
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli mít připraveno před realizací</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question={"Položte si tyto otázky ohledně videotefonu\u00a0"} open>
+              <p class="">
+                ✅&nbsp;<strong>Kolik bude vstupů</strong> – jedna nebo více vjezdových bran, kolik dalších vstupů
+                do&nbsp;budovy?
+                <br />✅ <strong>Kvalita kamery</strong> – rozlišení, noční vidění a&nbsp;široký úhel záběru pro lepší
+                přehled?
+                <br />✅ <strong>Další venkovní moduly</strong> – klávesnice pro otevření kódem, čtečka čipů, otisků
+                prstů, počet tlačíte?
+                <br />✅ <strong>Počet vnitřních jednotek</strong> – umístění LCD displejů (recepce, kanceláře, vedení)?
+                <br />✅ <strong>Typ vnitřních jednotek&nbsp;</strong>- dotykové 7", bezdotykové, černé či&nbsp;bílé
+                provedení ?&nbsp;
+                <br />
+                <strong>✅ Umístění</strong> – kde&nbsp;bude venkovní jednotka (u&nbsp;vstupu, u&nbsp;brány)
+                a&nbsp;kde&nbsp;vnitřní LCD displeje?
+              </p>
+            </FaqItem>
+            <FaqItem number="2" question="Co si připravit a promyslet">
+              <p class="">
+                <strong>✅ Technická infrastruktura</strong> – zjistěte, zda máte dostupné napájení 230V v&nbsp;RACKu
+                a&nbsp;síťové připojení.
+                <br />
+                <strong>✅ Kabeláže</strong> –promyslet kudy vést kabelovou trasu a&nbsp;kde&nbsp;bude zázemí systému?
+                <br />
+                <strong>✅ Počet uživatelů</strong> – kolik obyvatel domu videotelefon využívat?
+                <br />
+                <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                  ✅{' '}
+                </span>
+                <strong>Design a&nbsp;montáž</strong>
+                <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                  {' '}
+                  – možnost podomítkové nebo povrchové instalace venkovní jednotky ?<br />
+                </span>
+                <strong>✅ Přístupová oprávnění</strong> – kdo smí vstoupit a&nbsp;jaký bude způsob autorizace (čipy,
+                karty, PIN, mobilní, otisk prstu, mobilní aplikace)?
+                <br />✅ <strong>Vzdálený přístup</strong> – možnost komunikace a&nbsp;ovládání dveří přes mobilní
+                aplikaci odkudkoli.
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question="Vyberte vhodné místo pro zázemí systému (rack)">
+              <p>
+                ✅ <strong>Zázemí pro videotelefon</strong> - je&nbsp;ideální umístit do&nbsp;
+                <strong>rackové skříně</strong>, kde&nbsp;jsou již další síťové IP technologie, jako jsou servery,
+                switche nebo kamerové systémy. Toto řešení zajistí přehlednou kabeláž, snadný přístup pro správu
+                a&nbsp;vyšší bezpečnost celého systému.
+              </p>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              90 % obyvatel <br />
+              bytů
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              <strong>90 % obyvatel bytových domů</strong> preferuje vzdálené otevírání dveří přes mobilní aplikaci.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Bezpečnější <br />o 60%
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              <strong>O 60 % méně neoprávněných vstupů</strong> díky chytrému řízení přístupu přes videotelefon.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Ušetříte 25% <br /> díky IP V.T.
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              <strong>25 % nižší provozní náklady</strong> díky IP technologii a&nbsp;napájení přes PoE. Jednodušší
+              a&nbsp;levnější montáž.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váše systémy můžeme servisně pečovat&nbsp;</li>
+                    <li>Pravidelnými kontrolami odhalíme a&nbsp;vyřešíme případné potíže včas&nbsp;</li>
+                    <li>Nabízíme i&nbsp;službu okamžité “výměny kus za&nbsp;kus” bez čekání 30dní</li>
+                    <li>Servisní smlouva pro kompletní správu objektů s&nbsp;garancí výjezdu</li>
+                    <li>
+                      <p>
+                        Poskytujeme komplexní podporu mnoha značek EVS: Comellit, Commax, Telin, Czechphone, Alcad,
+                        Tesla, Urmet, Competition, 2N, V-line, EasyDoor, Avigilon, Farfisa
+                      </p>
+                    </li>
+                    <li>Jsme vždy k&nbsp;dispozici - stačí nám zavolat!</li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/lan-wi-fi-optika/evs-a-lan-dav-1200x800.jpg"
+      src="/img/realizace/lan-wi-fi-optika/evs-a-lan-dav-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/hik-tablo-1200x800.jpg"
+      src="/img/realizace/videotelefony/hik-tablo-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/hik-kontroler-1200x800.jpg"
+      src="/img/realizace/videotelefony/hik-kontroler-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/hik-ctecka-1200x800.jpg"
+      src="/img/realizace/videotelefony/hik-ctecka-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/v-t-hikvision-montaz-byty-1600x800.jpg"
+      src="/img/realizace/videotelefony/v-t-hikvision-montaz-byty-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/hik-tablo-s-klavesnici-1200x800.jpg"
+      src="/img/realizace/videotelefony/hik-tablo-s-klavesnici-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/hik-bille-lcd-on-1280x800.jpg"
+      src="/img/realizace/videotelefony/hik-bille-lcd-on-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/videotelefony/vt-hik-tablo-1200x800.jpg"
+      src="/img/realizace/videotelefony/vt-hik-tablo-480x640.webp"
+      width="240"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

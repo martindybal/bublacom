@@ -1,0 +1,777 @@
+---
+import ContactModal from '@/components/ContactModal.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Offer from '@/components/Offer.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import schema from '@/data/schema/elektroinstalace-svj-druzstva.json';
+---
+
+<Site
+  title="Elektroinstalace pro bytové domy a paneláky"
+  description="Elektroinstalace a rekonstrukce rozvodů pro bytové domy, paneláky a rezidenční komplexy. Komplexní řešení společných prostor i technologií."
+  schema={schema}
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Elektroinstalace</strong> pro správu bytů a&nbsp;development
+            </h1>
+            <p>
+              Elektroinstalační práce pro SVJ, bytové domy a&nbsp;developerské projekty.&nbsp;Spolehlivá řešení pro
+              bezpečný a&nbsp;úsporný provoz vašich objektů. Návrh - Montáž - Revize. Servis s&nbsp;důrazem
+              na&nbsp;kvalitu a&nbsp;dlouhou životnost.
+              <br />
+              Tým odborníků, na&nbsp;který&nbsp;se&nbsp;můžete spolehnout!
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/svj-430x268.webp"
+            retina="/img/sluzby-uvod/svj-766x479.webp"
+            width="430"
+            height="269"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ocekavejte-2/ocekavejte-elektro-2-1-440x439.webp"
+                retina="/img/ocekavejte-2/ocekavejte-elektro-2-1-772x771.webp"
+                width="440"
+                height="439"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/bubla2-359x480.webp"
+                retina="/img/ocekavejte-1/bubla2-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/elektroinstalace-2-1.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Realizaci na&nbsp;klíč od&nbsp;návrhu řešení po&nbsp;profesionální montáž</li>
+                <li>Kvalitu, spolehlivost a&nbsp;zkušenosti s&nbsp;bytovými domy</li>
+                <li>Úklid po&nbsp;každé montáži a&nbsp;zaškolení obsluhy</li>
+                <li>Veškerou dokumentaci a&nbsp;revizní zprávy&nbsp;</li>
+                <li>Prémiový záruční i&nbsp;pozáruční servis&nbsp;</li>
+                <li>Až 3 letou záruku</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p class="">
+          Pro elektroinstalace v&nbsp;bytových domech a&nbsp;developerských projektech volíme pouze spolehlivá
+          a&nbsp;kvalitní řešení od&nbsp;osvědčených značek, jako jsou Hager, Saltek, NKT, Eaton, Raychem, Arkys
+          či&nbsp;KOPOS.
+          <br />
+          <br />
+          Dodáváme ověřené značky zásuvek a&nbsp;vypínačů jako
+          <br />
+          ABB, Schneider, Legrand, Hager,&nbsp; a&nbsp;spoustu další kvalitních&nbsp;
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/hager-162x54.webp"
+                retina="/img/znacky/hager-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/raychem-162x54.webp"
+                retina="/img/znacky/raychem-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/saltek-162x54.webp"
+                retina="/img/znacky/saltek-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/arkys-log-162x54.webp"
+                retina="/img/znacky/arkys-log-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo src="/img/znacky/nkt-162x54.webp" retina="/img/znacky/nkt-324x108.webp" width="162" height="54" />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/eaton-162x54.webp"
+                retina="/img/znacky/eaton-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/kopos-162x54.webp"
+                retina="/img/znacky/kopos-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce a&nbsp;možnosti elektroinstalace</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Kompletní elektroinstalace pro bytové domy</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Analýza potřeb projektu, návrh řešení a&nbsp;projektová dokumentace. Realizace zahrnuje uzemnění,
+                přívody, kabeláž, rozvaděče, hromosvody, montáž zásuvek, vypínačů a&nbsp;osvětlení.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Přívodní kabel a připojení k síti</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Zajistíme kompletní připojení bytového domu k&nbsp;distribuční síti, včetně osazení a&nbsp;zapojení
+                elektroměrných rozvaděčů. Připravíme revizi a&nbsp;veškeré dokumenty potřebné pro schválení
+                distributorem.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Hromosvody a uzemnění budovy</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Správná koordinace se&nbsp;stavební firmou při&nbsp;realizaci objektu. Profesionální uzemnění rozvaděčů
+                a&nbsp;instalace hromosvodů zajistí bezpečný provoz budovy a&nbsp;ochranu jejích obyvatel.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Trasy kabeláže a její instalace</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Vedení kabeláže ve&nbsp;stropech, podlahách, trubkách i&nbsp;příčkách. Natažení kabelů pro IT
+                infrastrukturu, osvětlení a&nbsp;zásuvkové rozvody. Čistá a&nbsp;organizovaná instalace připravená
+                na&nbsp;další stavební práce.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Samostatné okruhy a rezervy</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Každý byt i&nbsp;společné prostory mají vlastní okruhy pro minimalizaci přetížení sítě. Rezervní kabeláž
+                umožní budoucí rozšíření o&nbsp;nové technologie, jako jsou FVE, nabíjecí stanice či&nbsp;chytré řízení
+                energií.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Profesionální rozvaděč(e)</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Rozvaděče s&nbsp;revizí a&nbsp;dostatečnou rezervou pro budoucí úpravy. Přehledné uspořádání
+                a&nbsp;označení prvků usnadní správu a&nbsp;údržbu elektroinstalace v&nbsp;dlouhodobém provozu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Společné prostory a garáže</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Návrh elektroinstalace pro chodby, sklepy, parkovací domy a&nbsp;garáže, včetně řízeného LED osvětlení,
+                přístupových systémů. Automatické osvětlení a&nbsp;další komfortní prvky.&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Připravenost na budoucí technologie</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Rezervní chráničky a&nbsp;dimenzované rozvody umožní budoucí instalaci chytrých domovních systémů,
+                dobíjecích stanic pro elektromobily a&nbsp;dalších moderních technologií.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme zapálení do oboru - s láskou k řemeslu</h6>
+            <p class="">
+              Váš projekt "elektriky" bereme za&nbsp;vlastní. S&nbsp;ohledem na&nbsp;poměr cena/výkon. Máme patřičnou
+              odbornost a&nbsp;zkušenosti, dodržujeme normy a&nbsp;dbáme na&nbsp;bezpečnost. S&nbsp;námi bude vše
+              správně a&nbsp;kvalitně zapojeno.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Řešení na míru pro každý projekt</h6>
+            <p class="">
+              Přizpůsobujeme elektroinstalaci specifickým požadavkům bytových domů, SVJ, družstev i&nbsp;developerských
+              projektů. Dbáme na&nbsp;efektivitu, bezpečnost a&nbsp;dlouhou životnost instalace.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>S námi od Alarmu po Žárovku</h6>
+            <p class="">
+              Poskytujeme komplexní řešení pro bytové domy, svj, družstva i&nbsp;developery – od&nbsp;zabezpečovacích
+              systémů až po&nbsp;kompletní elektroinstalace a&nbsp;správu sítě. Jsme spolehlivý partner,
+              který&nbsp;se&nbsp;postará o&nbsp;vše. Šetříte váš čas i&nbsp;rozpočet.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Rychlá a čistá montáž</h6>
+            <p class="">
+              Vaše firma si zaslouží jen to&nbsp;nejlepší. A&nbsp;právě proto jsme tady my – specialisté
+              na&nbsp;elektroinstalce a&nbsp;moderní elektroinstalace. Poskytujeme rychlou a&nbsp;čistou instalaci
+              s&nbsp;minimálním narušením provozu.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Showcase offers>
+    <Offer duration="15 dnů" offer="188">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/stavba-bytu-431x238.webp"
+        retina="/img/typove-realizace/stavba-bytu-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Rekonstrukce bytu (2+1)</h3>
+        <p>Cena: od 150 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>demontáže</li>
+        <li>příprava kabeláže</li>
+        <li>rozvaděč včetně výzbroje</li>
+        <li>zásuvky a vypínače</li>
+        <li>světla a zapojení spotřebičů</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>projektová dokumentace</li>
+        <li>rozvržení vnitřní elektroinstalace</li>
+        <li>demontáž původních rozvodů</li>
+        <li>kabeláže pro zásuvky a osvětlení</li>
+        <li>úklid po kabeláži</li>
+        <li>kompletace rozvaděče</li>
+        <li>osazení zásuvek</li>
+        <li>světel a spotřebičů</li>
+        <li>revize</li>
+        <li>popis rozvaděče s infografikou na míru</li>
+        <li>dokumentace rozvaděčů</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>rekontrukce běžného bytu do moderní podoby elektroinstalace&nbsp;</li>
+        <li>bezpečné napojení na stávající přívod do bytu</li>
+        <li>
+          spolehlivé napájení elektrických zařízení po měděné kabeláži, ovládání osvětlení, zapojení základních
+          spotřebičů
+        </li>
+      </Fragment>
+    </Offer>
+    <Offer duration="15 dnů" offer="189">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/mala-bytovka-431x238.webp"
+        retina="/img/typove-realizace/mala-bytovka-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Střední bytový dům (4 byty)</h3>
+        <p>Cena: od 700 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>kabeláž</li>
+        <li>rozvaděč včetně výzbroje</li>
+        <li>zásuvky a vypínače</li>
+        <li>světla interiér a exteriér</li>
+        <li>drobné el.spotřebiče</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>projektová dokumentace</li>
+        <li>rozvržení vnitřní elektroinstalace</li>
+        <li>demontáž původních rozvodů</li>
+        <li>kabeláže pro zásuvky a osvětlení</li>
+        <li>úklid po kabeláži</li>
+        <li>kompletace rozvaděče</li>
+        <li>osazení zásuvek</li>
+        <li>světel a spotřebičů</li>
+        <li>výchozí revize</li>
+        <li>popis rozvaděče s infografikou na míru</li>
+        <li>dokumentace rozvaděčů</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>
+          spolehlivé a bezpečné napájení elektrických zařízení, ovládání osvětlení, spotřebičů a dalších systémů jako
+          vytápění, větrání, klimatizace
+        </li>
+        <li>příprava na veškeré moderní technologie&nbsp;</li>
+        <li>automatické svícení ve společných prostorách</li>
+        <li>evakuační osvětlení&nbsp;</li>
+      </Fragment>
+    </Offer>
+    <Offer duration="30 dnů" offer="190">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/velka-bytovka-431x238.webp"
+        retina="/img/typove-realizace/velka-bytovka-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Velký bytový dům (12 bytů)</h3>
+        <p>Cena: od 3 000 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>kabeláž</li>
+        <li>rozvaděč včetně výzbroje</li>
+        <li>zásuvky a vypínače</li>
+        <li>světla interiér a exteriér</li>
+        <li>drobné el.spotřebiče</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>projektová dokumentace</li>
+        <li>rozvržení vnitřní elektroinstalace</li>
+        <li>demontáž původních rozvodů</li>
+        <li>kabeláže pro zásuvky a osvětlení</li>
+        <li>úklid po kabeláži</li>
+        <li>kompletace rozvaděče</li>
+        <li>osazení zásuvek</li>
+        <li>světel a spotřebičů</li>
+        <li>revize</li>
+        <li>popis rozvaděče s infografikou na míru</li>
+        <li>dokumentace rozvaděčů</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>spolehlivé a bezpečné napájení elektrických zařízení</li>
+        <li>ovládání osvětlení</li>
+        <li>zapojení spotřebičů a dalších systémů</li>
+      </Fragment>
+    </Offer>
+  </Showcase>
+  <ContactModal offer />
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli mít připraveno před realizací</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question="Co je dobré vědět na začátek" open>
+              <p class="">
+                <strong>
+                  <strong>
+                    Ať už se&nbsp;jedná o&nbsp;rekonstrukci nebo novou výstavbu obecně platí, že&nbsp;budete řešit
+                    následující body.&nbsp;
+                  </strong>
+                </strong>
+              </p>
+              <p>
+                <strong>
+                  <strong>
+                    <strong>✅ </strong>
+                  </strong>
+                  Seznam požadavků
+                </strong>{' '}
+                – Co&nbsp;všechno má elektroinstalace zahrnovat? Jaké jsou priority domu?
+                <br />
+                <strong>
+                  <strong>
+                    <strong>✅ </strong>
+                  </strong>
+                  Plány a&nbsp;dokumentace elektroinstalace
+                </strong>{' '}
+                – Pokud jsou k&nbsp;dispozici, pomohou s&nbsp;efektivním návrhem řešení.
+                <br />
+                <strong>
+                  <strong>
+                    <strong>✅ </strong>
+                  </strong>
+                  Přístup do&nbsp;technických místností
+                </strong>{' '}
+                – Umožnit vstup do&nbsp;rozvaděčů, serveroven a&nbsp;dalších klíčových prostor.
+                <br />
+                <strong>
+                  <strong>
+                    <strong>✅ </strong>
+                  </strong>
+                  Finanční rozpočet
+                </strong>{' '}
+                – Stanovit orientační částku, kterou je&nbsp;možné do&nbsp;projektu investovat.
+                <br />
+                <strong>
+                  <strong>
+                    <strong>✅ </strong>
+                  </strong>
+                  Možnosti financování a&nbsp;dotace
+                </strong>{' '}
+                – Prověřit, zda lze využít dotační programy pro úsporné technologie.
+                <br />
+                <strong>
+                  <strong>
+                    <strong>✅ </strong>
+                  </strong>
+                  Časové možnosti pro instalaci
+                </strong>{' '}
+                – Domluvit termíny, aby&nbsp;zásah co&nbsp;nejméně ovlivnil běžný chod domu, u&nbsp;nových projektů
+                aby&nbsp;celá výstavba proběhla hladce.&nbsp;
+              </p>
+            </FaqItem>
+            <FaqItem number="2" question="Bezpečnost a normy v elektroinstalaci">
+              <p>
+                <strong>
+                  <strong>✅ </strong>Jaké bezpečnostní prvky jsou povinné v&nbsp;elektroinstalaci bytových domů?
+                </strong>
+                <br />
+                Každá instalace musí splňovat platné normy ČSN, zahrnovat proudové chrániče, přepěťové ochrany
+                a&nbsp;požární signalizaci pro společné prostory.
+                <br />
+                <strong>
+                  <strong>✅ </strong>Jak se&nbsp;řeší nouzové osvětlení a&nbsp;evakuační systémy?
+                </strong>
+                <br />
+                Navrhujeme nouzové a&nbsp;směrové osvětlení dle platných předpisů, které&nbsp;zajistí bezpečný pohyb
+                osob v&nbsp;případě výpadku proudu či&nbsp;požáru.
+                <br />
+                <strong>
+                  <strong>✅ </strong>Je nutné provádět pravidelné revize elektroinstalace?
+                </strong>
+                <br />
+                Ano, elektroinstalace bytových domů podléhá pravidelným revizím, které&nbsp;zajišťují bezpečný provoz
+                a&nbsp;splnění legislativních požadavků.
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question="Efektivní elektroinstalace pro developery">
+              <p>
+                <strong>✅ Jak optimalizovat elektroinstalaci pro úsporu energií?</strong>
+                <br />
+                Navrhujeme moderní LED osvětlení společných prostor, řízené spínání světel a&nbsp;inteligentní měření
+                spotřeby energie, které&nbsp;přináší dlouhodobé úspory.
+                <br />
+                <strong>✅ Jak zajistit spolehlivou elektroinstalaci pro výtahy a&nbsp;garáže?</strong>
+                <br />
+                Realizujeme samostatné napájecí okruhy s&nbsp;přepěťovou ochranou a&nbsp;záložním zdrojem pro výtahy
+                a&nbsp;garážová vrata, aby&nbsp;byla zajištěna jejich funkčnost i&nbsp;při&nbsp;výpadku sítě.
+                <br />
+                <strong>✅ Lze elektroinstalaci připravit na&nbsp;nabíjecí stanice pro elektromobily?</strong>
+                <br />
+                Ano, součástí návrhu může být i&nbsp;předpříprava kabeláže a&nbsp;rozvaděčů pro budoucí instalaci
+                wallboxů či&nbsp;rychlonabíjecích stanic v&nbsp;garážích bytových domů.
+                <br />✅ <strong>Doporučení - vše si důkladně sepsat :)</strong>&nbsp;
+              </p>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Více než 60%
+              <br />
+              bytů
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              <strong>Více než 60 % bytových domů</strong> v&nbsp;ČR stále využívá hliníkové rozvody, které&nbsp;jsou
+              náchylnější k&nbsp;přehřívání a&nbsp;poruchám.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Průměrně
+              <br />
+              30-40 let
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              <strong>Průměrná životnost elektroinstalace</strong> v&nbsp;bytovém domě je&nbsp;
+              <strong>30–40 let</strong>, poté je&nbsp;nutná kompletní rekonstrukce.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Vyšší $ <br />o 15% na byt
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              <strong>Modernizace hlavních domovních rozvodů</strong> může zvýšit bezpečnost i&nbsp;hodnotu jednotlivých
+              bytů až o&nbsp;<strong>15 %</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váše systémy můžeme servisně pečovat&nbsp;</li>
+                    <li>Pravidelnými kontrolami odhalíme a&nbsp;vyřešíme případné potíže včas&nbsp;</li>
+                    <li>Nabízíme i&nbsp;službu okamžité “výměny kus za&nbsp;kus”</li>
+                    <li>Servisní smlouva pro kompletní správu objektů s&nbsp;garancí výjezdu</li>
+                    <li>Jsme vždy k&nbsp;dispozici - stačí nám zavolat!</li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0055-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0055-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/hotovy-rozvadec-768x800.jpg"
+      src="/img/realizace/elektroinstalace/hotovy-rozvadec-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0052-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0052-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/rozvadec-popisky1-1920x960.jpg"
+      src="/img/realizace/elektroinstalace/rozvadec-popisky1-1139x640.webp"
+      width="569"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0005-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0005-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/komplet-vypinace-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/komplet-vypinace-958x640.webp"
+      width="479"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

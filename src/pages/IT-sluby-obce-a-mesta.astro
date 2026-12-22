@@ -1,0 +1,592 @@
+---
+import ContactModal from '@/components/ContactModal.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import schema from '@/data/schema/IT-sluby-obce-a-mesta.json';
+---
+
+<Site
+  title="IT služby pro obce a města — Správa a bezpečnost"
+  description="Správa IT infrastruktury, serverů, sítí a kybernetické bezpečnosti pro veřejnou správu. Zajištění provozu i kontinuity IT systémů."
+  schema={schema}
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>IT služby</strong> pro obce, města a&nbsp;školy
+            </h1>
+            <p>
+              <strong>Bezstarostná IT správa pro obce a&nbsp;školy!</strong> Zajistíme spolehlivý provoz počítačů,
+              serverů a&nbsp;sítí. IT vybavení do&nbsp;škol, obcí a&nbsp;měst. Rychlá podpora, vzdálená správa
+              i&nbsp;garance výjezdů – technologie ve&nbsp;správných rukou!
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/it-sluzby-3-1-343x371.webp"
+              retina="/img/erby/it-sluzby-3-1-682x738.webp"
+              width="343"
+              height="371"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/mesto-1500-1000-430x295.webp"
+            retina="/img/sluzby-uvod/mesto-1500-1000-835x572.webp"
+            width="430"
+            height="295"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ocekavejte-2/ocekavejte-it-2-440x330.webp"
+                retina="/img/ocekavejte-2/ocekavejte-it-2-880x660.webp"
+                width="440"
+                height="330"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/text-block-sample-2-359x480.webp"
+                retina="/img/ocekavejte-1/text-block-sample-2-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/it-sluzby.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Profesionální poradenství v&nbsp;oblasti IT řešení, Software i&nbsp;Hardware</li>
+                <li>Kompletní realizaci od&nbsp;návrhu po&nbsp;montáž</li>
+                <li>Úklid po&nbsp;montáži a&nbsp;zaškolení obsluhy</li>
+                <li>Spolehlivost, kvalitu a&nbsp;letité zkušenosti s&nbsp;veřejným sektorem</li>
+                <li>Prémiový servis a&nbsp;až 5 let záruky</li>
+                <li>Garance formou servisních smluv</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p class="">
+          Provádíme odbornou instalaci a&nbsp;servis ověřených značek, jako jsou Logi, Ubiquiti, Cisco, HPE, APC
+          a&nbsp;další. Zajistíme spolehlivou IT infrastrukturu pro úřady, školy i&nbsp;veřejné instituce.
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/logi-162x54.webp"
+                retina="/img/znacky/logi-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/ubiquoti-162x54.webp"
+                retina="/img/znacky/ubiquoti-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/cisco-162x54.webp"
+                retina="/img/znacky/cisco-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo src="/img/znacky/hpe-162x54.webp" retina="/img/znacky/hpe-324x108.webp" width="162" height="54" />
+            </div>
+            <div class="certification-box__logo">
+              <Photo src="/img/znacky/apc-162x54.webp" retina="/img/znacky/apc-324x108.webp" width="162" height="54" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Co&nbsp;přinášíme v&nbsp;oblasti IT služeb</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Správa IT infrastruktury</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Údržba a&nbsp;správa IT systémů pro obecní úřady, školy a&nbsp;veřejné instituce s&nbsp;důrazem
+                na&nbsp;bezpečnost a&nbsp;spolehlivost.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Instalace a správa serverů</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Zajištění spolehlivého provozu serverů pro úřední dokumenty, školní systémy a&nbsp;databáze
+                s&nbsp;pravidelnou údržbou.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Dodávka výpočetní techniky</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Notebooky, PC, tablety, interaktivní tabule, tiskárny a&nbsp;další vybavení pro úřady i&nbsp;školy
+                včetně instalace. Vše společně s&nbsp;potřebným software řešením - instalace a&nbsp;zaškolení.&nbsp;
+              </p>
+              <p>&nbsp;</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Školní a úřední Wi-Fi</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Nastavení bezpečné Wi-Fi sítě pro školy, úřady i&nbsp;veřejná prostranství s&nbsp;optimalizací pokrytí.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Helpdesk a IT podpora</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Rychlá a&nbsp;spolehlivá pomoc, servisní zásahy a&nbsp;školení zaměstnanců pro efektivní využití IT
+                technologií. Kompletní podpora na&nbsp;telefonu 24/7 dle garance servisní smlouvy.&nbsp;
+              </p>
+              <p>&nbsp;</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Zálohování a NAS úložiště</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Bezpečné ukládání dat na&nbsp;NAS servery, pravidelné zálohování a&nbsp;ochrana proti kybernetickým
+                hrozbám. Nastavení sdílených složek, přístupových práv a&nbsp;zaškolení personálu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Cloudové služby a digitalizace</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Moderní řešení pro správu dokumentů, sdílení souborů a&nbsp;vzdálené přistupování k&nbsp;souborům
+                a&nbsp;dokumentům s&nbsp;důrazem na&nbsp;bezpečnost.&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Videokonference a e-learning</h3>
+              <div class="service-box__list"></div>
+              <p>Instalace systémů pro online výuku, porady, webináře a&nbsp;hybridní vzdělávací programy.&nbsp;</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Máme stabilní a bezpečnou síť</h6>
+            <p class="">
+              Zajistíme spolehlivý chod vaší sítě, serverů a&nbsp;zařízení bez výpadků a&nbsp;rizik. Pravidelně
+              monitorujeme a&nbsp;optimalizujeme systémy pro maximální výkon a&nbsp;bezpečnost.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Zkušenosti v oblasti veřejného sektoru</h6>
+            <p class="">
+              Máme bohaté zkušenosti s&nbsp;realizací bezpečnostních řešení ve&nbsp;školách, obecních úřadech,
+              kulturních centrech a&nbsp;dalších veřejných institucích. Naše systémy splňují nejvyšší bezpečnostní
+              standardy a&nbsp;poskytují spolehlivou ochranu majetku i&nbsp;osob.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>S námi jednoduše - od Alarmu po Žárovku</h6>
+            <p class="">
+              Poskytujeme komplexní bezpečnostní řešení pro školy, obce a&nbsp;města – od&nbsp;zabezpečovacích systémů
+              po&nbsp;kompletní elektroinstalace a&nbsp;správu sítě. S&nbsp;námi máte jistotu spolehlivého partnera,
+              který&nbsp;se&nbsp;postará o&nbsp;vše. Šetříte váš čas i&nbsp;rozpočet.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Rychlá a efektivní podpora</h6>
+            <p class="">
+              Nabízíme vzdálenou správu i&nbsp;lokální servis s&nbsp;rychlou reakcí na&nbsp;vaše požadavky. Naše
+              technická podpora je&nbsp;dostupná, když&nbsp;ji potřebujete. Jsme k&nbsp;dispozici 24/7.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="realization-list com overflow-hidden">
+    <div class="realization-list__bg-logo">
+      <Photo src="/img/samples/logo-bg.png" width="936" height="auto" />
+    </div>
+    <div class="swiper-cards com swiper-cards__realizations swiper-outer-paging">
+      <div class="container">
+        <div class="swiper-title">
+          <div class="swiper-title__title">
+            <div class="title__logo" style="background-color: #3D1F39">
+              <Photo src="/img/ikony/icon-calculator.svg" width="32" height="32" />
+            </div>
+            <h2 class="h2">Ceny typových realizací</h2>
+          </div>
+          <div class="swiper-arrows">
+            <div class="swiper-arrows-inner">
+              <div class="swiper-button-prev"></div>
+              <div class="swiper-button-next"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <ContactModal offer />
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co mít připraveno před realizací&nbsp;+ FAQ</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question="Seznam IT zařízení a softwaru" open>
+              <p>
+                ✅ <strong>Inventář IT vybavení</strong> Seznamte nás s&nbsp;aktuálním stavem vašich počítačů, serverů
+                a&nbsp;klíčových aplikací.
+                <br />
+                ✅&nbsp;<strong>Modernizace a&nbsp;rozvoj</strong> Promyslete, zda plánujete modernizaci HW a&nbsp;SW.
+                Rádi pomůžeme.
+                <br />✅ <strong>Bezpečnost a&nbsp;provoz IT</strong> Stanovte požadavky na&nbsp;dostupnost, zálohování
+                a&nbsp;ochranu dat.
+                <br />✅ <strong>Správa a&nbsp;servisní podpora</strong> Určete požadovanou úroveň IT správy
+                a&nbsp;reakční doby na&nbsp;servisní požadavky.
+                <br />
+                <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                  ✅&nbsp;
+                </span>
+                <strong>Přístupy a&nbsp;zodpovědné osoby</strong>
+                <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                  {' '}
+                  Určete administrátory a&nbsp;kontaktní osoby pro efektivní komunikaci.
+                  <br />
+                </span>
+                <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                  ✅{' '}
+                </span>
+                <strong>Řízení oprávnění uživatelů</strong>
+                <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                  {' '}
+                  Nastavte pravidla pro přístupy zaměstnanců, studentů a&nbsp;dalších uživatelů.
+                </span>
+              </p>
+            </FaqItem>
+            <FaqItem number="2" question={"Často se nás starosté i ředitelé ptají (FAQ) :\u00a0"}>
+              <p>
+                ✅ <strong>Jak chránit servery a&nbsp;data před&nbsp;hackerskými útoky?</strong>
+                <br />
+                Šifrování, pravidelné aktualizace a&nbsp;bezpečnostní audity minimalizují rizika. Kritické systémy
+                by&nbsp;měly být odděleny v&nbsp;rámci zabezpečené sítě.
+                <br />✅ <strong>Jak správně nastavit přístupová práva k&nbsp;důležitým dokumentům?</strong>
+                <br />
+                Omezený přístup jen pro oprávněné osoby, pravidelná revize oprávnění a&nbsp;vícefaktorová autentizace
+                zabrání neoprávněnému přístupu.
+                <br />✅ <strong>Jak zajistit pravidelnou údržbu IT systémů?</strong>
+                <br />
+                Pravidelné aktualizace, monitoring a&nbsp;smluvní správa IT zajistí plynulý provoz bez nečekaných
+                výpadků.
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question={"Další otázky primárně ze škol a od ředitelů:\u00a0"}>
+              <p>
+                ✅ <strong>Jaké jsou možnosti financování IT vybavení pro školy?</strong>
+                <br />
+                Školy mohou získat mimořádné prostředky na&nbsp;pořízení technického vybavení prostřednictvím programů
+                Ministerstva školství, mládeže a&nbsp;tělovýchovy.
+                <br />✅ <strong>Jak spravovat školní Wi-Fi a&nbsp;síťové připojení?</strong>
+                <br />
+                Oddělte sítě pro zaměstnance, studenty a&nbsp;veřejnost, zajistěte dostatečnou kapacitu připojení
+                a&nbsp;pravidelně monitorujte přetížení pro stabilní provoz.
+                <br />
+                <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                  ✅&nbsp;
+                </span>
+                <strong>
+                  Jak efektivně digitalizovat školy a&nbsp;úřady?
+                  <br />
+                </strong>
+                Zaveďte elektronickou správu dokumentů, cloudové služby a&nbsp;online komunikační platformy pro
+                zjednodušení administrativy a&nbsp;zlepšení dostupnosti dat.
+              </p>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              90% škol
+              <br /> a obcí&nbsp;
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              ...stále běží na&nbsp;zastaralém hardwaru a&nbsp;softwaru, což&nbsp;zpomaluje práci a&nbsp;zvyšuje
+              bezpečnostní rizika.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              300% nárůst
+              <br /> kyberútoků&nbsp;
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              <strong>Kybernetické útoky na&nbsp;školy a&nbsp;obce</strong> se&nbsp;za&nbsp;posledních 5 let zvýšily
+              o&nbsp;více než 300 %, přičemž nejčastějším cílem jsou databáze a&nbsp;e-mailové účty.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Ušetříte díky <br />
+              digitalizaci&nbsp;
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              <strong>Digitalizace ve&nbsp;školách a&nbsp;obcích</strong> nejen šetří náklady, ale také zvyšuje
+              efektivitu a&nbsp;bezpečnost práce s&nbsp;daty.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váš IT segment budeme servisně pečovat</li>
+                    <li>Garance výjezdní doby dle sjednané servisní smlouvy</li>
+                    <li>Pravidelnými kontrolami a&nbsp;aktualizacemi předcházíme bezpečnostním hrozbám</li>
+                    <li>Poradíme si s&nbsp;většinou známých značek na&nbsp;českém trhu</li>
+                    <li>Nabízíme i&nbsp;službu okamžité “výměny kus za&nbsp;kus” = bez čekání 30dní</li>
+                    <li>Jsme ochotní a&nbsp;vždy k&nbsp;dispozici 24/7 na&nbsp;telefonu&nbsp;</li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/gallery-sample-1-944x640.jpg"
+      src="/img/realizace/gallery-sample-1-944x640.webp"
+      width="472"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/gallery-sample-2-944x640.jpg"
+      src="/img/realizace/gallery-sample-2-944x640.webp"
+      width="472"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

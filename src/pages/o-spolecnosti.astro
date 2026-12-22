@@ -1,0 +1,518 @@
+---
+import ContactSection from '@/components/ContactSection.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+---
+
+<Site
+  title="O společnosti Bublacom — Technologie pro budovy"
+  description="Elektroinstalace, zabezpečení objektů, síťová infrastruktura a IT služby. Profesionální realizace ve Zlínském, Olomouckém a Jihomoravském kraji."
+>
+  <section class="container">
+    <div class="teaser com teaser__type2 teaser__nowrap-md teaser__shield-split">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Jsme sehraný tým a&nbsp;milujeme technologie..</strong>
+            </h1>
+            <p>
+              .. a&nbsp;je&nbsp;to&nbsp;vidět na&nbsp;každém projektu. Profesionální i&nbsp;lidský přístup bereme jako
+              samozřejmost.
+              <br />
+              Dohody s&nbsp;námi platí – tečka.&nbsp;Věříme, že&nbsp;technologie mají lidem sloužit, proto vám pomáháme
+              se&nbsp;orientovat v&nbsp;elektroinstalacích, chytrých domech, zabezpečení i&nbsp;síťových řešeních.&nbsp;
+            </p>
+            <p>
+              Naše vize: služby a&nbsp;systémy, které&nbsp;fungují a&nbsp;dlouhodobě vám usnadňují život
+              i&nbsp;podnikání.&nbsp;
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#formular" href="#formular">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image"></div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/tym/teaser-sample-4-367x356.webp"
+            retina="/img/tym/teaser-sample-4-735x712.webp"
+            width="368"
+            height="356"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <h6 class="subtitle color--primary">Benefity</h6>
+    <div class="title-icon com mb--20">
+      <h2 class="h3 m--0">Proč si vybrat Bublacom</h2>
+      <div class="title-icon__icon" style="background-color: #E3C6DA;">
+        <Photo src="/img/ikony/icon-love.svg" width="20" height="20" />
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-calendar2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme flexibilní a dodržujeme termíny</h6>
+            <p class="">
+              Vyžaduje váš plán stavby abychom se&nbsp;přizpůsobili? Žádný problém. Jsme mladá firma, takže jsme
+              pracovití, ochotní a&nbsp;skutečně flexibilní. Dohody jednoduše dodržujeme.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-team2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Pomůžeme navazujícím řemeslům</h6>
+            <p class="">
+              Víme, jak důležitá je&nbsp;pro Vás součinnost navazujících řemesel. Rádi uděláme kus práce navíc, abychom
+              zachovali hladký průběh stavby. Rozumíme tomu, co&nbsp;potřebují i&nbsp;jiné technologie.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-optimization.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Zakládáme si na precizním servisu</h6>
+            <p class="">
+              Kvalitní a&nbsp;rychlý servis je&nbsp;základ! Pokud nemá systém servis, je&nbsp;to&nbsp;chyba. Proto, jak
+              precizně instalujeme, tak stejně poctivě servisujeme. Vše s&nbsp;garancí dle servisní smlouvy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="full-page-image com">
+      <Photo src="/img/tym/team-image-1332x760.webp" width="1332" height="760" />
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="overflow-hidden">
+    <div class="container">
+      <div class="swiper-cards com swiper-cards__timeline swiper-outer-paging">
+        <div class="swiper-title mb--48">
+          <div class="swiper-title__title">
+            <h2 class="h2">Jak šel čas v Bublacomu</h2>
+          </div>
+        </div>
+        <div class="swiper-outer-box">
+          <div class="swiper js-swiper-cards" data-outer-paging=".swiper-outer-paging">
+            <ul class="swiper-wrapper mb--0">
+              <li class="swiper-slide align-items-stretch">
+                <div class="timeline-card com">
+                  <div class="card-body-top">
+                    <h3 class="timeline-year">2009</h3>
+                  </div>
+                  <div class="card-body-bottom">
+                    <p class="">Náročné začátky - zabezpečeno několik FVE po&nbsp;celé ČR</p>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="timeline-card com">
+                  <div class="card-body-top">
+                    <h3 class="timeline-year">2011</h3>
+                  </div>
+                  <div class="card-body-bottom">
+                    <p class="">První desítky instalací kamerových systému a&nbsp;alarmů</p>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="timeline-card com">
+                  <div class="card-body-top">
+                    <h3 class="timeline-year">2013</h3>
+                  </div>
+                  <div class="card-body-bottom">
+                    <p class="">Postupné rozšiřování nabízených služeb o&nbsp;IT řešení a&nbsp;IP technologie&nbsp;</p>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="timeline-card com">
+                  <div class="card-body-top">
+                    <h3 class="timeline-year">2015</h3>
+                  </div>
+                  <div class="card-body-bottom">
+                    <p class="">Vznik jedinečné osobní značky Bublacom</p>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="timeline-card com">
+                  <div class="card-body-top">
+                    <h3 class="timeline-year">2016</h3>
+                  </div>
+                  <div class="card-body-bottom">
+                    <p class="">První větší dodávka a&nbsp;spuštění prvního webu Bublacom.cz</p>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="timeline-card com">
+                  <div class="card-body-top">
+                    <h3 class="timeline-year">2018</h3>
+                  </div>
+                  <div class="card-body-bottom">
+                    <p class="">Čtyři členové týmu a&nbsp;další dodávka, postupné doplnění služeb optických sítí</p>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="timeline-card com">
+                  <div class="card-body-top">
+                    <h3 class="timeline-year">2019</h3>
+                  </div>
+                  <div class="card-body-bottom">
+                    <p class="">
+                      Založení Bublacom s.r.o. , rozšíření na&nbsp;pět členů týmu a&nbsp;stovky dokončených
+                      instalací&nbsp;
+                    </p>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="timeline-card com">
+                  <div class="card-body-top">
+                    <h3 class="timeline-year">2020</h3>
+                  </div>
+                  <div class="card-body-bottom">
+                    <p class="">Koupě pozemku pro stavbu sídla a&nbsp;jeho nekonečné úklidy&nbsp;</p>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="timeline-card com">
+                  <div class="card-body-top">
+                    <h3 class="timeline-year">2022</h3>
+                  </div>
+                  <div class="card-body-bottom">
+                    <p class="">Další montážní vozidlo a&nbsp;nový zručný kolega do&nbsp;týmu</p>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="timeline-card com">
+                  <div class="card-body-top">
+                    <h3 class="timeline-year">2024</h3>
+                  </div>
+                  <div class="card-body-bottom">
+                    <p class="">Celkem 5 montážních a&nbsp;servisních vozidel a&nbsp;8 stabilních členů týmu</p>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="timeline-card com">
+                  <div class="card-body-top">
+                    <h3 class="timeline-year">2025</h3>
+                  </div>
+                  <div class="card-body-bottom">
+                    <p class="">Nové sídlo firmy, nový (věříme) obsáhlý web</p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <div class="swiper-nav d-none">
+              <div class="swiper-scrollbar"></div>
+            </div>
+            <div class="swiper-arrows d-none"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/tym/jaroslav-sample-2-880x907.webp"
+                width="440"
+                height="454"
+                class="img-fluid rounded--20"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/tym/dsc7310-1-320x480.webp"
+                retina="/img/tym/dsc7310-1-640x960.webp"
+                width="320"
+                height="480"
+                class="img-fluid rounded--20"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony/cctv-icon.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle color--primary mb-12">Zakladatel</h6>
+            <h2 class="h3 mt--0 mb--16">Jmenuji se Jaroslav Bublík ..&nbsp;</h2>
+            <div class="wysiwyg check-list text--medium">
+              <p>
+                Odmalička mě fascinovaly technologie – lego a&nbsp;jiné hračky vystřídal první počítač 486.&nbsp;
+                <br />
+                Bavilo mě počítače sestavovat a&nbsp;vylepšovat. Vyhlížel jsem každou příležitost připojit
+                se&nbsp;na&nbsp;internet.
+                <br />
+                &nbsp;
+                <br />
+                Během studia oboru Mechanik-elektronik mě moje zvídavost zavedla na&nbsp;praxi do&nbsp;firmy zaměřené
+                na&nbsp;zabezpečovací systémy. Po&nbsp;maturitě a&nbsp;semestru na&nbsp;výšce mi bylo jasné,
+                že&nbsp;lavice není pro mě a&nbsp;jdu rovnou do&nbsp;praxe. Tvořit bezpečnostní systémy a&nbsp;sítě
+                s&nbsp;notebookem na&nbsp;klíně, byla prostě paráda.&nbsp;&nbsp;
+              </p>
+              <p>
+                Krok za&nbsp;krokem jsem začal budovat tým, který&nbsp;dnes táhne za&nbsp;jeden kabel – vlastně
+                za&nbsp;jeden provaz – a&nbsp;se&nbsp;kterým míříme na&nbsp;špičku v&nbsp;oblasti automatizace,
+                elektroinstalace a&nbsp;zabezpečení budov ve&nbsp;Zlínském kraji.&nbsp;
+                <br />
+                <br />
+                Baví mě hledat nová řešení, zlepšovat naše služby a&nbsp;ukazovat klientům, že&nbsp;technologie opravdu
+                můžou usnadnit každodenní život či&nbsp;podnikání.&nbsp;
+              </p>
+              <strong class="d-block mt--32 mb--12">„Vše co děláme, děláme na plno a s úsměvem.“</strong>
+              <Photo src="/img/ostatni/podpis.svg" width="213" height="84" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <h6 class="subtitle color--primary mb-4">Certifikáty a osvědčení</h6>
+    <h2 class="h3 mt--0 mb--40">Jsme certifikovaní odborníci a neustále se vzděláváme</h2>
+    <div class="row g--20">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Plánování, konfigurace , instalace prvků automatizace a řízení budov.</h6>
+          <div class="certification-box2__logo">
+            <Photo
+              src="/img/znacky/loxone-134x45.webp"
+              retina="/img/znacky/loxone-269x90.webp"
+              width="135"
+              height="45"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Instalace a návrh kamerových systémů, záznamových zařízení a zálohování.</h6>
+          <div class="certification-box2__logo">
+            <Photo src="/img/znacky/dahua-134x45.webp" retina="/img/znacky/dahua-269x90.webp" width="135" height="45" />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Instalace a pokročilé nastavení interkomů, kamerových a přístupových systémů.</h6>
+          <div class="certification-box2__logo">
+            <Photo
+              src="/img/znacky/hikvision-134x45.webp"
+              retina="/img/znacky/hikvision-269x90.webp"
+              width="135"
+              height="45"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Výroba rozvaděčů dle ČSN EN 61439-3 a montáž bezšroubového systému Quickconnect.</h6>
+          <div class="certification-box2__logo">
+            <Photo src="/img/znacky/hager-134x45.webp" retina="/img/znacky/hager-269x90.webp" width="135" height="45" />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Instalace, kontrola, údržba a opravy systémů elektrické požární signalizace.</h6>
+          <div class="certification-box2__logo">
+            <Photo src="/img/znacky/bosh-134x45.webp" retina="/img/znacky/bosh-269x90.webp" width="135" height="45" />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Návrh, instalace, servis a revize kamerových systémů a softwarového řešení.&nbsp;</h6>
+          <div class="certification-box2__logo">
+            <Photo
+              src="/img/znacky/avigilon-134x45.webp"
+              retina="/img/znacky/avigilon-269x90.webp"
+              width="135"
+              height="45"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Návrh systémů,&nbsp; instalace detekčních zařízení a ovládacích prvků.</h6>
+          <div class="certification-box2__logo">
+            <Photo src="/img/znacky/dsc-134x45.webp" retina="/img/znacky/dsc-269x90.webp" width="135" height="45" />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Kvalifikovaný návrh, montáž a servis elektronického zabezpečení.</h6>
+          <div class="certification-box2__logo">
+            <Photo
+              src="/img/znacky/jablotron-134x45.webp"
+              retina="/img/znacky/jablotron-269x90.webp"
+              width="135"
+              height="45"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Návrh a aplikace systémů pasivní požární ochrany a protipožárních prostupů.</h6>
+          <div class="certification-box2__logo">
+            <Photo src="/img/znacky/hilti-134x45.webp" retina="/img/znacky/hilti-269x90.webp" width="135" height="45" />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Montáž, servis, pravidelné kontroly a kontroly provozuschopnosti zařízení.</h6>
+          <div class="certification-box2__logo">
+            <Photo src="/img/znacky/lites-134x45.webp" retina="/img/znacky/lites-269x90.webp" width="135" height="45" />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Návrh, montáž a servis zabezpečovacích systémů včetně jejich prvků.&nbsp;</h6>
+          <div class="certification-box2__logo">
+            <Photo
+              src="/img/znacky/paradox-134x45.webp"
+              retina="/img/znacky/paradox-269x90.webp"
+              width="135"
+              height="45"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Návrh a instalace metalických a optických datových systémů.</h6>
+          <div class="certification-box2__logo">
+            <Photo
+              src="/img/znacky/solarix-134x45.webp"
+              retina="/img/znacky/solarix-269x90.webp"
+              width="135"
+              height="45"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="certification-box2 com">
+          <h6>Návrh a montáž fotovoltaických elektráren.</h6>
+          <div class="certification-box2__logo">
+            <Photo
+              src="/img/znacky/solarr-1-1-90x45.webp"
+              retina="/img/znacky/solarr-1-1-180x90.webp"
+              width="90"
+              height="45"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0005-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0005-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0029-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0029-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0023-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0023-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0014-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0014-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0040-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0040-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/komplet-vypinace-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/komplet-vypinace-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/elektroinstalace-kabely-1600x800.jpg"
+      src="/img/realizace/elektroinstalace/elektroinstalace-kabely-862x640.webp"
+      width="431"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0010-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0010-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/smarthome/loxone-rozvadec-3024x1512.jpg"
+      src="/img/realizace/smarthome/loxone-rozvadec-480x640.webp"
+      width="240"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="formular"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

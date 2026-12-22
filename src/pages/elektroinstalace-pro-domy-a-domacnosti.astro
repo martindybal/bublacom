@@ -1,0 +1,712 @@
+---
+import ContactModal from '@/components/ContactModal.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Offer from '@/components/Offer.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+---
+
+<Site
+  title="Elektroinstalace pro rodinné domy a domácnosti"
+  description="Elektroinstalace na klíč pro novostavby i rekonstrukce rodinných domů a bytů. Návrh, realizace, revize a servis silnoproudu i slaboproudu."
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Elektroinstalace </strong>pro domy, chalupy a&nbsp;domácnosti
+            </h1>
+            <p>
+              Moderní a&nbsp;spolehlivé elektroinstalace i&nbsp;pro náročné. Kvalitní a&nbsp;bezpečné rozvody,
+              které&nbsp;vydrží dlouhá desetiletí. Přehledný rozvaděč, ve&nbsp;kterém se&nbsp;vyzná opravdu každý.
+              <br />
+              Plánujete stavět? Mějte vše na&nbsp;klíč od&nbsp;profesionálů.
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/elektroinstalace-03-343x371.webp"
+              retina="/img/erby/elektroinstalace-03-682x738.webp"
+              width="343"
+              height="371"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/domy-430x245.webp"
+            retina="/img/sluzby-uvod/domy-816x465.webp"
+            width="430"
+            height="245"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ocekavejte-2/ocekavejte-elektro-2-1-440x439.webp"
+                retina="/img/ocekavejte-2/ocekavejte-elektro-2-1-772x771.webp"
+                width="440"
+                height="439"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/bubla2-359x480.webp"
+                retina="/img/ocekavejte-1/bubla2-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/elektroinstalace-2-1.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Kompletní realizaci na&nbsp;klíč od&nbsp;návrhu, přes kabeláž až po&nbsp;kompletaci</li>
+                <li>Otevřený přístup k&nbsp;moderním technologiím a&nbsp;trendům</li>
+                <li>Úklid po&nbsp;montáži a&nbsp;zaškolení obsluhy</li>
+                <li>Spolehlivost a&nbsp;kvalitu, kterou přinášíme již řadu let</li>
+                <li>Veškerou dokumentaci a&nbsp;revizní zprávy</li>
+                <li>Prémiový servis a&nbsp;až 3letou záruku</li>
+                <li>&nbsp;</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p class="">
+          Pro naše elektroinstalace volíme pouze profesionální řešení od&nbsp;zvučných značek jako Hager, Saltek, NKT,
+          Eaton, Raychem, Arkys a&nbsp;KOPOS.
+        </p>
+        <p class="">
+          Dodáváme ověřené značky zásuvek a&nbsp;vypínačů jako
+          <br />
+          ABB, Schneider, Legrand, Hager…
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/hager-162x54.webp"
+                retina="/img/znacky/hager-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/raychem-162x54.webp"
+                retina="/img/znacky/raychem-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/saltek-162x54.webp"
+                retina="/img/znacky/saltek-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/arkys-log-162x54.webp"
+                retina="/img/znacky/arkys-log-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo src="/img/znacky/nkt-162x54.webp" retina="/img/znacky/nkt-324x108.webp" width="162" height="54" />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/eaton-162x54.webp"
+                retina="/img/znacky/eaton-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/kopos-162x54.webp"
+                retina="/img/znacky/kopos-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce a&nbsp;možnosti elektroinstalace</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Kompletní služby elektro&nbsp;💡</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Postup: Analýza vašich potřeb a&nbsp;návrh řešení, projektová dokumentace. Následuje montáž uzemnění,
+                přívodu, kabeláže, rozvaděče a&nbsp;hromosvodu. Nakonec osadíme zásuvky, vypínače a&nbsp;světla.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Přívodní kabel a "přípojka" elektro&nbsp;💡</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Zajistíme vám přípojku včetně usazení a&nbsp;zapojení venkovního elektroměrného rozvaděče. Připravíme
+                revizi a&nbsp;další dokumenty pro připojení k&nbsp;distribuční síti.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Příprava hromosvodu a uzemnění&nbsp;💡</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Důležité je&nbsp;pohlídat kooperaci se&nbsp;stavební firmou při&nbsp;zakládání stavby – uzemnění
+                rozvaděče a&nbsp;správné vyvedení zemnících bodů hromosvodu jsou klíčové.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Příprava tras, natažení kabelů&nbsp;💡</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Stropem, v&nbsp;podlaze, v&nbsp;trubkách, ve&nbsp;zdi, v&nbsp;předstěnách. Roztahání kabelů pro
+                spotřebiče,&nbsp;světla a&nbsp;ovládání. Zapravení a&nbsp;"učesání" před&nbsp;nástupem dalších řemesel.
+                Vše s&nbsp;maximální péčí.&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Nezávislé okruhy a rezervy 💡</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Každá část domu a&nbsp;často i&nbsp;spotřebič má samostatný okruh, aby&nbsp;v&nbsp;případě poruchy
+                neovlivnila celý objekt. Připravenost na&nbsp;budoucí potřeby (FVE, Wallbox, dílna, bazén) zajistí
+                rezervy chrániček i&nbsp;kabelů.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Návrh rozvaděče s kompletací 💡</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Rozvaděče s&nbsp;revizí a&nbsp;dle platných norem. Více místa pro vaše budoucí potřeby. Rozvaděče
+                od&nbsp;nás jsou čisté, profesionálně vyvázané a&nbsp;přehledně popsané vlastní srozumitelnou
+                info-grafikou.&nbsp;
+              </p>
+              <p>&nbsp;</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Odolnost proti přepětí a ochrana zdraví 💡</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Standardem je&nbsp;přepěťová ochrana pro celou instalaci. Vhodně zvolená hodnota proudového chrániče
+                minimalizuje riziko úrazu elektrickým proudem a&nbsp;zajišťuje bezpečný provoz.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Pomoc s osvětlením a jeho ovládáním 💡</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Optimální rozložení světelných okruhů pro úsporu energie a&nbsp;maximální komfort v&nbsp;domácnosti.
+                Základem je&nbsp;dostatek kvalitního světla pro denní činnosti a&nbsp;jeho snadné ovládání z&nbsp;více
+                míst.&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme zapálení do oboru – s láskou k řemeslu</h6>
+            <p class="">
+              Váš projekt „elektriky“ bereme za&nbsp;vlastní. S&nbsp;ohledem na&nbsp;poměr cena/výkon. Máme patřičnou
+              odbornost a&nbsp;zkušenosti, dodržujeme normy a&nbsp;dbáme na&nbsp;bezpečnost. S&nbsp;námi bude vše
+              správně a&nbsp;kvalitně zapojeno.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Na základě vašich preferencí určíme rozsah&nbsp;</h6>
+            <p class="">
+              Každý dům je&nbsp;jiný, proto vždy navrhneme tu nejlepší elektroinstalaci pro vaše potřeby. Paleta
+              možností je&nbsp;pestrá, od&nbsp;klasických rozvodů po&nbsp;moderní chytré řízení.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Rychlá a čistá montáž&nbsp;</h6>
+            <p class="">
+              Pracujeme efektivně, ale pečlivě.<strong>&nbsp;</strong>Vždy po&nbsp;sobě zanecháme pořádek. Žádné
+              rozdělané kabeláže a&nbsp;zásuvky týdny po&nbsp;montáži. Naběhneme ve&nbsp;větším počtu a&nbsp;krásně
+              to&nbsp;odsýpá!
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Transparentní cena a férové jednání</h6>
+            <p class="">
+              Žádné skryté poplatky,&nbsp;jasná cenová nabídka předem. Víte, za&nbsp;co&nbsp;platíte a&nbsp;my
+              dodržujeme dohodnutý rozpočet.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Showcase offers>
+    <Offer duration="10 dnů" offer="178">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/chata-maly-dum-1-431x238.webp"
+        retina="/img/typove-realizace/chata-maly-dum-1-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Malý dům a chata</h3>
+        <p>Cena: od 310 000,- s 12% DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>kabeláž</li>
+        <li>rozvaděč včetně výzbroje</li>
+        <li>zásuvky a vypínače</li>
+        <li>světla interiér a exteriér</li>
+        <li>drobné el. spotřebiče</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>projektová dokumentace</li>
+        <li>přípojka do domu</li>
+        <li>rozvržení elektroinstalace</li>
+        <li>rozvody kabeláže pro zásuvky</li>
+        <li>osvětlení a technologie</li>
+        <li>úklid po kabeláži</li>
+        <li>kompletace rozvaděče</li>
+        <li>osazení zásuvek, světel a spotřebičů</li>
+        <li>uzemnění</li>
+        <li>výchozí revize</li>
+        <li>popis rozvaděče s infografikou na míru</li>
+        <li>dokumentace rozvaděče</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>
+          spolehlivé a bezpečné napájení elektrických zařízení,&nbsp;ovládání osvětlení,&nbsp;spotřebičů a dalších
+          systémů jako vytápění, větrání, klimatizace
+        </li>
+      </Fragment>
+    </Offer>
+    <Offer duration="15 dnů" offer="179">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/rodinny-dum-1-431x238.webp"
+        retina="/img/typove-realizace/rodinny-dum-1-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Rodinný dům s garáží</h3>
+        <p>Cena: od 560 000,- s 12% DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>kabeláž</li>
+        <li>rozvaděč včetně výzbroje</li>
+        <li>zásuvky a vypínače</li>
+        <li>světla interiér a exteriér</li>
+        <li>drobné el. spotřebiče</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>projektová dokumentace</li>
+        <li>přípojka do domu</li>
+        <li>rozvržení elektroinstalace</li>
+        <li>rozvody kabeláže pro zásuvky</li>
+        <li>osvětlení a technologie</li>
+        <li>úklid po kabeláži</li>
+        <li>kompletace rozvaděče</li>
+        <li>osazení zásuvek,&nbsp;světel a spotřebičů</li>
+        <li>uzemnění</li>
+        <li>výchozí revize</li>
+        <li>popis rozvaděče s infografikou na míru</li>
+        <li>dokumentace rozvaděče</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>
+          spolehlivé a bezpečné napájení elektrických zařízení, ovládání osvětlení, spotřebičů a dalších systémů jako
+          vytápění, větrání, klimatizace
+        </li>
+      </Fragment>
+    </Offer>
+    <Offer duration="20 dnů" offer="180">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/vila-1-431x238.webp"
+        retina="/img/typove-realizace/vila-1-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Vila a vícegenerační dům</h3>
+        <p>Cena: od 750 000,- s 12% DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>připojka do domu</li>
+        <li>kabeláž</li>
+        <li>rozvaděče včetně výzbroje</li>
+        <li>zásuvky a vypínače</li>
+        <li>světla interiér a exteriér</li>
+        <li>drobné el. spotřebiče</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>projektová dokumentace</li>
+        <li>přípojka do domu</li>
+        <li>rozvržení elektroinstalace</li>
+        <li>rozvody kabeláže pro zásuvky</li>
+        <li>osvětlení a technologie</li>
+        <li>úklid po kabeláži</li>
+        <li>kompletace rozvaděče</li>
+        <li>osazení zásuvek,&nbsp;světel a spotřebičů</li>
+        <li>uzemnění</li>
+        <li>revize</li>
+        <li>popis rozvaděče s infografikou na míru</li>
+        <li>dokumentace rozvaděče</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>
+          spolehlivé a bezpečné napájení elektrických zařízení, ovládání osvětlení, spotřebičů a dalších systémů jako
+          vytápění, větrání, klimatizace, bazénu, sauny, nabíječek elektromobilů
+        </li>
+      </Fragment>
+    </Offer>
+  </Showcase>
+  <ContactModal offer />
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli mít připraveno před realizací&nbsp;+ FAQ</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question="Projekt, vlastní návrh potřeb, 3D vizualizace…" open>
+              <p class="">
+                ✅ <strong>Projekt</strong> – k&nbsp;přípravě nabídky nám pošlete projektovou dokumentaci
+                elektroinstalace, pokud ji už máte.&nbsp;
+                <br />✅ <strong>Připravte si vlastní nákres</strong> v&nbsp;půdorysu domu s&nbsp;rozmístěním zásuvek,
+                vypínačů a&nbsp;osvětlení.&nbsp;
+                <br />✅ Vždy pomůže i&nbsp;<strong>3D návrh interiérů,</strong> aby&nbsp;bylo jasné, kde&nbsp;bude
+                nábytek a&nbsp;napájení jednotlivých spotřebičů. <br />✅ <strong>Místo pro rozvaděč</strong> –
+                při&nbsp;plánování domu pamatujte na&nbsp;dostatečný prostor např. v&nbsp;technické místnosti.&nbsp;
+              </p>
+            </FaqItem>
+            <FaqItem number="2" question="Vyberte, jaké technologie v domě chcete">
+              <p>
+                ✅ Je&nbsp;toho skutečně dost – <strong>váš vysněný dům, vaše technologie!</strong> Např.: tepelné
+                čerpadlo, elektrické podlahové topení, elektrokotel, bojler, klimatizace, rekuperace, žaluzie, závlaha,
+                vnitřní a&nbsp;venkovní osvětlení, vrata, brány, bazén, sauna, FVE, Wallbox, zahradní domek či&nbsp;jiné
+                budovy jako dílna. Dále nezbytné slaboproudy jako ozvučení, alarm, kamery, sítě, a&nbsp;mnoho dalšího!
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question="Věnujte čas tomu, jak bude dům zařízen">
+              <p>
+                ✅ Vždy se&nbsp;klientům vyplatí věnovat čas interiéru a&nbsp;exteriéru. ✅ Zvolte si{' '}
+                <strong>výšku vypínačů</strong> (90–120&nbsp;cm) a&nbsp;<strong>výšku zásuvek</strong> (25–45&nbsp;cm).
+                ✅ Vyberte si, jaká světla a&nbsp;jaký design vypínačů a&nbsp;zásuvek se&nbsp;vám líbí. ✅ Kde&nbsp;bude
+                vaše nabíjecí centrum pro mobily, tablety, hodinky. ✅ Jestli si třeba chcete zhasnout u&nbsp;postele,
+                abyste nemuseli vstávat. ✅ <strong>Doporučení – vše si sepsat. :)</strong>
+              </p>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Minimálně&nbsp; <br />
+              5x
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              Tolikrát za&nbsp;život vyměníte vaši televizi. Kabely ve&nbsp;zdi však zůstávají. Doporučujeme investovat
+              do&nbsp;poctivé elektroinstalace.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>Životnost 40–70 let</h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              Pokud se&nbsp;instalace kabelů provede dle norem a&nbsp;patřičnou péčí, její životnost je&nbsp;v&nbsp;řádu
+              desetiletí.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Ušetříte čas
+              <br /> i starosti&nbsp;
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <ul>
+              <li>
+                <p>
+                  Profesionální montáž se&nbsp;může zdát dražší, ovšem díky rychlejšímu provedení a&nbsp;minimálním
+                  chybám ve&nbsp;skutečnosti snižuje celkové náklady.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váš dům můžeme servisně pečovat (revize a&nbsp;rozšíření)</li>
+                    <li>
+                      Díky pravidelné revizi se&nbsp;včas dozvíte o&nbsp;případném problému a&nbsp;předcházíte škodám
+                    </li>
+                    <li>Nabízíme i&nbsp;službu „elektrikář pro každého“ – vyměníme i&nbsp;žárovku, je-li třeba.</li>
+                    <li>Máme zásobený sklad, takže běžná rozšíření jsou hračka</li>
+                    <li>Jste náš klient? Máte vždy přednost!</li>
+                    <li>&nbsp;</li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0008-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0008-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0029-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0029-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0055-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0055-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0065-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0065-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/plosina-svetla-zoomout-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/plosina-svetla-zoomout-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/plosina-zoom-in-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/plosina-zoom-in-958x640.webp"
+      width="479"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

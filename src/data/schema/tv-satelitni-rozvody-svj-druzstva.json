@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/tv-satelitni-rozvody-svj-druzstva#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaký je nejlepší způsob rozvodu signálu v bytovém domě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Centrální STA (společná televizní anténa) nebo optický rozvod IPTV, což zajistí stabilní příjem pro všechny byty. Vyberte místo pro umístění antén s ohledem na signál a vzhled budovy, . Nicméně mějte představu jestli chcete mít stožár na střeše nebo montáž na výložník. Myslete taky na to, že bude nutné stožár propojit s hromosvodem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze v bytovém domě kombinovat SAT a IPTV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, je možné propojit satelitní a IPTV systémy a nabídnout obyvatelům širokou škálu programů."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co dělat, pokud v domě vypadává TV signál?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Problém může být v zesilovači, rozvodu nebo anténě. Doporučuje se revize a případná modernizace systému. Neváhejte nás s tímto oslovit - rekonstrukce s námi proběhne hladce."
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.bublacom.cz/#organization",
+  "name": "Bublacom",
+  "legalName": "Bublacom s.r.o.",
+  "url": "https://www.bublacom.cz/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.bublacom.cz/build/img/logo.svg",
+    "caption": "Bublacom s.r.o."
+  },
+  "image": "https://www.bublacom.cz/BUBLACOM_OG.jpg",
+  "description": "Bublacom s.r.o. navrhuje a realizuje řešení na míru pro firmy, obce, školy, SVJ i domácnosti – elektroinstalace, elektronické zabezpečovací systémy, kamerové systémy, videotelefony, počítačové sítě LAN/Wi-Fi/optika, IT služby, chytré řízení budov, fotovoltaiku a nabíjecí stanice, hromosvody a elektrickou požární signalizaci.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Bystřice pod Lopeníkem 45",
+    "addressLocality": "Bystřice pod Lopeníkem",
+    "addressRegion": "Zlínský kraj",
+    "postalCode": "687 55",
+    "addressCountry": "CZ"
+  },
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "name": "Jaroslav Bublík",
+      "telephone": "+420608708387",
+      "email": "jarda@bublacom.cz",
+      "availableLanguage": [
+        "cs"
+      ]
+    },
+    {
+      "@type": "ContactPoint",
+      "contactType": "technical support",
+      "name": "Radek Machala",
+      "telephone": "+420608709380",
+      "email": "radek@bublacom.cz",
+      "availableLanguage": [
+        "cs"
+      ]
+    }
+  ],
+  "email": "info@bublacom.cz",
+  "telephone": "+420608708387",
+  "vatID": "CZ07944829",
+  "taxID": "CZ07944829",
+  "identifier": {
+    "@type": "PropertyValue",
+    "name": "IČ",
+    "value": "07944829"
+  },
+  "sameAs": [
+    "https://www.facebook.com/bublacom"
+  ]
+}

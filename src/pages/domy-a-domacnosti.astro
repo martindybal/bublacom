@@ -1,0 +1,354 @@
+---
+import ContactSection from '@/components/ContactSection.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import { url } from '@/lib/url';
+---
+
+<Site
+  title="Elektroinstalace, kamery a alarmy pro domácnosti — Bublacom"
+  description="Elektroinstalace, alarmy, kamery, videotelefony, smart home, fotovoltaika i datové sítě pro rodinné domy a domácnosti. Návrh, montáž i servis."
+>
+  <section class="container">
+    <div class="teaser com teaser__type2 teaser__nowrap-md teaser__shield-split">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Nabídka služeb</strong> pro domy, chalupy a&nbsp;domácnosti
+            </h1>
+            <p>
+              Služby pro domy a&nbsp;byty – <strong>od Alarmu po&nbsp;Žárovku</strong>. Nabízíme komplexní řešení
+              na&nbsp;klíč – návrh – projekt – rozvody – zapojení koncových prvků – oživení.
+              <br />
+              Náš region je&nbsp;Zlínský kraj, Jihomoravský kraj a&nbsp;Olomoucký kraj.
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image"></div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/domy-543x309.webp"
+            retina="/img/sluzby-uvod/domy-1086x619.webp"
+            width="543"
+            height="310"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--20"></div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/zaberzpeceni-2.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">(EZS) Elektronické zabezpečovací systémy</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Zabezpečíme domy i&nbsp;byty jakékoliv velikosti. Pohybové, požární a&nbsp;záplavové detektory.
+                Elektronické otvírání, vzdálené ovládání spotřebičů, závlahy a&nbsp;mnoho dalšího.
+              </p>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/elektronicke-zabezpecovaci-systemy-domacnosti/')}>
+              Více informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/cctv.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">(CCTV) Kamerové systémy</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Chraňte svůj domov s&nbsp;kamerovým systémem, který&nbsp;nabízí inteligentní detekce, barevné noční
+                vidění, nepřetržitý záznam a&nbsp;přístup přes mobilní aplikaci odkudkoliv.
+              </p>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/kamerove-systemy-domacnosti/')}>
+              Více informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/videotelefony.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">(EVS) Videotelefony&nbsp;</h3>
+              <div class="service-box__list"></div>
+              <p class="MsoNormal">
+                Bezpečné ovládání vstupu do&nbsp;domu. Vidíte, kdo zvoní, můžete s&nbsp;ním komunikovat a&nbsp;jedním
+                dotykem otevřít dveře. Díky mobilní aplikaci máte přehled o&nbsp;návštěvách odkudkoliv.
+              </p>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/videotelefony-domacnosti/')}>
+              Více informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/lan-wifi.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">LAN, Wi-Fi, optika</h3>
+              <div class="service-box__list"></div>
+              <p class="MsoNormal">
+                Stabilní počítačová síť pro váš svižný net. Ať už hrajete hry, nebo rádi sledujete filmy. Kvalitní Wi-Fi
+                řešení v&nbsp;domě i&nbsp;na&nbsp;zahradě. NAS server pro bezpečné sdílení a&nbsp;zálohování dat.
+              </p>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/lan-wi-fi-optika-domacnosti/')}>
+              Více informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/tv-a-satelit-2.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">TV a satelitní rozvody</h3>
+              <div class="service-box__list">
+                <span>
+                  Na signál už čekat nemusíte. Kvalitní a dobře dimenzovaný TV a SAT rozvod zařídíme kdekoli v domě, u
+                  bazénu, v dílně nebo na terase.
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/tv-satelitni-rozvody-domacnosti/')}>
+              Více informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/elektroinstalace-2-1.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">Elektroinstalace</h3>
+              <div class="service-box__list">
+                <span>
+                  Elektrika od nás je mezigenerační. Myslíme dopředu, chystáme rezervy pro budoucí technologie a celkově
+                  to děláme jinak – s láskou k řemeslu elektro.
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/elektroinstalace-pro-domy-a-domacnosti/')}>
+              Více informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/smarthome-2.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">Chytré domy&nbsp;</h3>
+              <div class="service-box__list">
+                <span>
+                  Ušetřete energie, ovládejte jednoduše světla a žaluzie, mějte čerstvý vzduch a příjemnou hudbu v každé
+                  místnosti. Užijte si komfort, o který se postará váš dům.
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/smart-home-domy-a-domacnosti/')}>
+              Více informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/hromosvody.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">Hromosvody</h3>
+              <div class="service-box__list">
+                <span>
+                  Ochrana domu či chalupy před rizikem vzniku požáru a souvisejících škod vlivem úderu blesku. To je
+                  nejen povinnost, ale v dnešní době i nutnost.
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/hromosvody-domy-domacnosti/')}>
+              Více informací
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <div class="service-box__icon">
+                <Photo src="/img/ikony-sluzby/fotovoltaika.svg" width="339" height="339" />
+              </div>
+              <h3 class="h3">Fotovoltaika a wallbox</h3>
+              <div class="service-box__list">
+                <span>
+                  FVE je skvělý způsob, jak se přiblížit energetické soběstačnosti a snížit účty za elektřinu. V
+                  kombinaci s nabíjecí stanicí zvyšujete efektivitu celé investice.
+                </span>
+              </div>
+            </div>
+            <a class="btn btn-outline-dark" href={url('/fotovoltaika-wallbox-domacnosti/')}>
+              Více informací
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <h6 class="subtitle color--primary">Benefity</h6>
+    <div class="title-icon com mb--20">
+      <h2 class="h3 m--0">Proč si vybrat Bublacom</h2>
+      <div class="title-icon__icon" style="background-color: #E3C6DA;">
+        <Photo src="/img/ikony/icon-love.svg" width="20" height="20" />
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-calendar2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme flexibilní a dodržujeme termíny</h6>
+            <p>
+              Vyžaduje váš plán stavby, abychom se&nbsp;přizpůsobili? Žádný problém. Jsme mladá firma, takže jsme
+              pracovití, ochotní a&nbsp;skutečně flexibilní. Na&nbsp;vše máte jednu firmu – Bublacom!
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-team2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Pomůžeme navazujícím řemeslům</h6>
+            <p>
+              Víme, jak důležitá je&nbsp;pro vás součinnost navazujících řemesel. Rádi uděláme kus práce navíc, abychom
+              zachovali hladký průběh stavby. Rozumíme tomu, co&nbsp;potřebují i&nbsp;jiné technologie.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-optimization.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Zakládáme si na precizním servisu</h6>
+            <p class="">
+              Kvalitní a&nbsp;rychlý servis je&nbsp;základ! Pokud nemá daný systém servis, je&nbsp;to&nbsp;chyba. Tak,
+              jak precizně instalujeme, stejně poctivě servisujeme. Vše s&nbsp;garancí dle servisní smlouvy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0023-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0023-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/kamerove-systemy-cctv/kamera-dahua-1592x800.jpg"
+      src="/img/realizace/kamerove-systemy-cctv/kamera-dahua-1052x640.webp"
+      width="526"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0029-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0029-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/116e-wh-925x800.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/116e-wh-462x640.webp"
+      width="231"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/kopie-souboru-bubla0017-1200x800.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/kopie-souboru-bubla0017-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/112e-blk-960x800.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/112e-blk-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/smarthome/loxone-mensi-3024x1512.jpg"
+      src="/img/realizace/smarthome/loxone-mensi-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/rozvadec-popisky2-1600x800.jpg"
+      src="/img/realizace/elektroinstalace/rozvadec-popisky2-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/hromosvody/hromosvod-tyc-1200x800.jpg"
+      src="/img/realizace/hromosvody/hromosvod-tyc-480x640.webp"
+      width="240"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

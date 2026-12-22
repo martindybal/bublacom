@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/elektricka-pozarni-signalizace-svj-druzstva#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaký typ EPS je vhodný pro výrobní areály nebo kancelářské prostory?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Výběr EPS závisí na specifikách objektu, jako jsou jeho velikost, typ provozu a požární rizika. Pro rozsáhlé areály se doporučují komplexní systémy s připojením na dálkový přenos, zatímco pro menší prostory mohou postačit jednodušší systémy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou legislativní požadavky na instalaci EPS v podniku?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Instalace EPS musí splňovat požadavky vyhlášky č. 246/2001 Sb. o požární prevenci, včetně pravidelných revizí a zkoušek činnosti. Dokumentace musí být součástí požárně bezpečnostního řešení stavby."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou náklady na instalaci a provoz EPS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Náklady závisí na rozsahu systému, kvalitě komponentů a požadavcích na údržbu. Pořízení může být nákladné, ale efektivita systému při ochraně majetku a životů je nevyčíslitelná. Náhledněte do našich případových studií pro základní představu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak dlouho trvá instalace EPS v podniku?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Záleží na velikosti objektu a složitosti systému, obvykle několik dní až týdnů."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak EPS ovlivňuje provozní procesy firmy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "EPS může být integrován s dalšími systémy budovy, jako je klimatizace, výtahy nebo ozvučení, což zvyšuje bezpečnost i efektivitu provozu"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zajistit pravidelnou kontrolu a údržbu EPS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je nutné smluvně zajistit pravidelné revize odbornou firmou, která provádí zkoušky činnosti dle platných předpisů. My jsme připraveni vám v tomto pomoci."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co dělat, pokud dojde k poruše EPS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kontaktujte náš servisní tým, který zajistí okamžitou diagnostiku a opravu systému."
+      }
+    }
+  ]
+}

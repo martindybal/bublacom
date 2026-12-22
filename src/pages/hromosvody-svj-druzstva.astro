@@ -1,0 +1,627 @@
+---
+import ContactModal from '@/components/ContactModal.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Offer from '@/components/Offer.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import schema from '@/data/schema/hromosvody-svj-druzstva.json';
+---
+
+<Site
+  title="Hromosvody pro bytové domy a SVJ"
+  description="Montáž hromosvodů pro bytové domy a developerské projekty. Zajišťujeme návrh, realizaci, revize a kontroly dle platných norem."
+  schema={schema}
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Hromosvody</strong> pro správu bytů a&nbsp;development
+            </h1>
+            <p>
+              <strong>Bezpečí vašeho bytového domu začíná u&nbsp;spolehlivého hromosvodu!</strong>&nbsp;
+              <br />
+              Chráníme bytové domy a&nbsp;developerské projekty před&nbsp;ničivými následky úderu blesku.
+              <br />
+              Profesionální instalace na&nbsp;klíč v&nbsp;souladu s&nbsp;normami.
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/hromosvody-343x343.webp"
+              retina="/img/erby/hromosvody-682x682.webp"
+              width="343"
+              height="343"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/svj-430x268.webp"
+            retina="/img/sluzby-uvod/svj-766x479.webp"
+            width="430"
+            height="269"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ostatni/text-block-sample-1-440x453.webp"
+                retina="/img/ostatni/text-block-sample-1-880x907.webp"
+                width="440"
+                height="454"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/bubla4-359x480.webp"
+                retina="/img/ocekavejte-1/bubla4-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/hromosvody.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Kompletní realizaci od&nbsp;návrhu řešení po&nbsp;profesionální montáž</li>
+                <li>Spolehlivost a&nbsp;kvalitní služby se&nbsp;zkušeností s&nbsp;bytovými domy&nbsp;</li>
+                <li>Úklid po&nbsp;každé montáži s&nbsp;předáním dokumentů a&nbsp;revize</li>
+                <li>Prémiový záruční i&nbsp;pozáruční servis</li>
+                <li>Evidence revizí a&nbsp;automatické upozornění na&nbsp;nutnost další kontroly</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Montáž
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          certifikovaných <br />
+          značek
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p class="">
+          Provádíme profesionální instalaci hromosvodových soustav pro bytové domy a&nbsp;developerské projekty
+          od&nbsp;výrobců <strong>DEHN, TREMIS a&nbsp;DT TECHNIC</strong> .<br />
+          <br />
+          Zároveň dodáváme značky Kovoblesk a&nbsp;Elektro Bečov
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/dehn-162x54.webp"
+                retina="/img/znacky/dehn-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/tremis-162x54.webp"
+                retina="/img/znacky/tremis-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/dtechnic-162x54.webp"
+                retina="/img/znacky/dtechnic-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce hromosvodové soustavy</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Bezpečnost rezidentů a majetku</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Hromosvod spolehlivě zachytí a&nbsp;odvede blesk do&nbsp;země, čímž chrání nejen bytový dům jako celek,
+                ale i&nbsp;jeho obyvatele a&nbsp;jejich majetek.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Snížení rizika požáru</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Odvedení energie blesku do&nbsp;země minimalizuje riziko požáru, který&nbsp;by&nbsp;mohl ohrozit celé
+                bytové komplexy nebo developerské projekty s&nbsp;vyšším počtem jednotek.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Ochrana domácí elektroniky a systémů</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Moderní bytové domy jsou vybaveny chytrými technologiemi, zabezpečovacími systémy a&nbsp;rozsáhlou
+                elektroinstalací. Hromosvod minimalizuje riziko jejich poškození při&nbsp;bouřkách.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Bezpečnost obyvatel v celém objektu</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Hromosvod snižuje riziko přímého zasažení osob bleskem v&nbsp;obytných a&nbsp;společných prostorech,
+                jako jsou garáže, chodby nebo výtahové šachty.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Ochrana před přepětím v rozvodech</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Silné elektrické výboje mohou způsobit přepětí v&nbsp;elektrické síti budovy, což&nbsp;vede
+                k&nbsp;poškození spotřebičů a&nbsp;instalací. Hromosvod tento efekt omezuje.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Splnění legislativních požadavků</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Nové bytové projekty musí splňovat přísné bezpečnostní normy. Instalace hromosvodu je&nbsp;povinná
+                a&nbsp;jeho správné provedení je&nbsp;klíčové pro kolaudaci a&nbsp;provoz budovy.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Dlouhodobá a bezúdržbová ochrana</h3>
+              <div class="service-box__list"></div>
+              <div class="flex max-w-full flex-col flex-grow">
+                <div class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 whitespace-normal break-words text-start [.text-message+&amp;]:mt-5">
+                  <div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]">
+                    <div class="markdown prose w-full break-words dark:prose-invert light">
+                      <p>
+                        Kvalitní hromosvod je&nbsp;dlouhodobá investice do&nbsp;bezpečnosti celého objektu.
+                        Při&nbsp;pravidelné kontrole a&nbsp;revizi vydrží desítky let bez potřeby zásahů.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme šetrní k zásahu do nemovitostí</h6>
+            <p class="">
+              Přípravu a&nbsp;instalaci hromosvodové soustavy provádíme s&nbsp;maximální precizností, aby&nbsp;nedošlo
+              k&nbsp;narušení střechy či&nbsp;konstrukce bytového domu.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Řešení bleskovodů na míru každému domu</h6>
+            <p class="">
+              Každou instalaci hromosvodu přizpůsobujeme specifikům bytového domu, jeho konstrukci a&nbsp;okolní
+              zástavbě. Zajišťujeme maximální ochranu obyvatel i&nbsp;splnění všech platných norem.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Rychlá a bezstarostná realizace</h6>
+            <p class="">
+              Díky našim zkušenostem a&nbsp;efektivnímu plánování zajistíme instalaci hromosvodu bez zbytečných prodlev
+              a&nbsp;komplikací. Postaráme se&nbsp;o&nbsp;veškerou dokumentaci, povolení i&nbsp;revize.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Nemusíte pamatovat na termíny</h6>
+            <p class="">
+              Vše za&nbsp;vás evidujeme a&nbsp;včas vás upozorníme na&nbsp;potřebu kontroly. Zajistíme, aby&nbsp;váš
+              hromosvod zůstal dlouhodobě bezpečný a&nbsp;plně funkční.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Showcase offers>
+    <Offer duration="1-2 dny">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/mala-bytovka-431x238.webp"
+        retina="/img/typove-realizace/mala-bytovka-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Bytový dům do 200m²</h3>
+        <p>Cena: od 55 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>zemnící drát</li>
+        <li>spojovací a podpěrné prvky</li>
+        <li>zkušební svorky</li>
+        <li>stabilizační betonové kostky</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>projektová dokumentace</li>
+        <li>návrh hromosvodové soustavy</li>
+        <li>montáž hromosvodu</li>
+        <li>napojení k uzemnění budovy</li>
+        <li>výchozí revize</li>
+        <li>pravidelné revize na základě smlouvy</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>vnější ochrana budovy před rizikem vzniku požáru a souvisejících škod vlivem úderu blesku</li>
+      </Fragment>
+    </Offer>
+    <Offer duration="2-3 dny">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/stedni-bytovka-431x238.webp"
+        retina="/img/typove-realizace/stedni-bytovka-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Bytový dům od 200m²</h3>
+        <p>Cena: od 75 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>zemnící drát</li>
+        <li>spojovací a podpěrné prvky</li>
+        <li>zkušební svorky</li>
+        <li>závaží</li>
+        <li>stabilizační betonové kostky</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>projektová dokumentace</li>
+        <li>návrh hromosvodové soustavy</li>
+        <li>montáž hromosvodu</li>
+        <li>napojení k uzemnění budovy</li>
+        <li>výchozí revize</li>
+        <li>pravidelné revize na základě smlouvy</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>vnější ochrana budovy před rizikem vzniku požáru a souvisejících škod vlivem úderu blesku</li>
+      </Fragment>
+    </Offer>
+  </Showcase>
+  <ContactModal offer />
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli mít připraveno před realizací</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question="Dokumentace a podklady" open>
+              <ul>
+                <li>
+                  <p>
+                    ✅ <strong>Projektová dokumentace</strong> – Projekt elektroinstalace a&nbsp;hromosvodu zahrnuje
+                    návrh uzemňovacích prvků (tyče, pásky, desky), které&nbsp;zajistí bezpečné uzemnění celého objektu.
+                    Správné zpracování dokumentace je&nbsp;klíčové pro dodržení platných norem a&nbsp;úspěšnou kolaudaci
+                    budovy.
+                    <br />✅ <strong>Zemnící body</strong> – Hromosvodová soustava i&nbsp;elektroinstalace
+                    se&nbsp;napojují na&nbsp;společné uzemnění. Zemnící body by&nbsp;měly být plánovány již ve&nbsp;fázi
+                    projektu a&nbsp;instalovány při&nbsp;výstavbě základů, což&nbsp;zajistí jejich efektivní
+                    a&nbsp;dlouhodobou funkčnost.
+                    <br />✅ <strong>Výběr provedení</strong> – Existují dvě varianty instalace: skryté vedení nebo
+                    povrchová montáž svodů. Používají se&nbsp;materiály jako FeZn, AlMgSi, Cu nebo nerez. Skryté svody
+                    pod&nbsp;fasádou musí splňovat normy a&nbsp;zajistit bezpečný provoz po&nbsp;celou dobu životnosti
+                    budovy.
+                    <br />
+                    <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px;">✅ </span>
+                    <strong>Ochrana společných prostor</strong>
+                    <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px;">
+                      {' '}
+                      – moderní bytové domy jsou vybaveny podzemními garážemi, výtahy a&nbsp;společnými technologickými
+                      místnostmi. Hromosvodová soustava chrání nejen jednotlivé byty, ale i&nbsp;technická zařízení
+                      budovy, včetně řídicích systémů a&nbsp;osvětlení společných prostor.
+                    </span>
+                  </p>
+                </li>
+              </ul>
+            </FaqItem>
+            <FaqItem number="2" question={"Majitelé bytových domů a developeři se často ptají\u00a0"}>
+              <p>
+                ✅ <strong>Je hromosvod povinný pro bytový dům?</strong>
+                <br />
+                Ano, dle výšky budovy a&nbsp;typu střechy musí splňovat přísné normy.
+                <br />
+                <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                  ✅{' '}
+                </span>
+                <strong>
+                  Kdo zajišťuje údržbu hromosvodu v&nbsp;bytovém domě?
+                  <br />
+                </strong>
+                Obvykle SVJ nebo správcovská firma, která&nbsp;musí zajistit pravidelné revize.
+                <br />✅ <strong>Jaká je&nbsp;životnost hromosvodu na&nbsp;paneláku?</strong>
+                <br />
+                Desítky let, ale kovové prvky mohou korodovat a&nbsp;vyžadují kontrolu.
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question={"Dále nám SVJ pokládájí tyto otázky\u00a0"}>
+              <p>
+                ✅ <strong>Chrání hromosvod i&nbsp;jednotlivé byty?</strong>
+                <br />
+                Ano, ale doporučuje se&nbsp;doplnit jej v&nbsp;bytech přepěťovými ochranami.
+                <br />✅ <strong>Jak často se&nbsp;musí kontrolovat hromosvod v&nbsp;bytovém domě?</strong>
+                <br />
+                Dle normy ČSN alespoň každé 4 roky, u&nbsp;vyšších budov i&nbsp;častěji.
+                <br />✅ <strong>Může bleskosvod ovlivnit signál Wi-Fi v&nbsp;domě?</strong>
+                <br />
+                Ne, správně nainstalovaný hromosvod nemá žádný vliv na&nbsp;bezdrátové sítě.
+              </p>
+              <p>&nbsp;</p>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              0,5% z ceny
+              <br /> nemovistosti
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              Instalace hromosvodu na&nbsp;bytový dům s&nbsp;20 byty <strong>stojí méně než 0,5 %</strong> hodnoty celé
+              nemovitosti, a&nbsp;výrazně snižuje riziko škod a&nbsp;oprav po&nbsp;zásahu bleskem.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              30-50let
+              <br /> životnost
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              Životnost hromosvodu je&nbsp;30–50 let, při&nbsp;pravidelné <strong>revizi každé 4 roky -</strong>což
+              nutné k&nbsp;zachování plné funkčnosti.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Ušetříte na <br /> pojištění
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              <strong>až 15% na&nbsp;pojištění nemovitosti</strong> při&nbsp;doložení certifikovaného hromosvodu
+              s&nbsp;revizí. To&nbsp;znamená úspory tisíců korun ročně pro SVJ nebo majitele bytového domu.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váše systémy můžeme servisně pečovat&nbsp;</li>
+                    <li>Pravidelnými kontrolami odhalíme a&nbsp;vyřešíme případné potíže včas&nbsp;</li>
+                    <li>Nabízíme i&nbsp;službu okamžité “výměny kus za&nbsp;kus”</li>
+                    <li>Servisní smlouva pro kompletní správu objektů s&nbsp;garancí výjezdu</li>
+                    <li>Jsme vždy k&nbsp;dispozici - stačí nám zavolat!</li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/hromosvody/hromosvod-tyc-1200x800.jpg"
+      src="/img/realizace/hromosvody/hromosvod-tyc-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/hromosvody/hromosvod-rovna-1200x800.jpg"
+      src="/img/realizace/hromosvody/hromosvod-rovna-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/hromosvody/hromosvody3-1200x800.jpg"
+      src="/img/realizace/hromosvody/hromosvody3-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/hromosvody/hromosvody5-1200x800.jpg"
+      src="/img/realizace/hromosvody/hromosvody5-480x640.webp"
+      width="240"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

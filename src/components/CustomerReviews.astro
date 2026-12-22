@@ -1,0 +1,32 @@
+---
+import reviews from '@/data/reviews.json';
+import Review from './Review.astro';
+
+const initialCount = 9;
+---
+
+<section class="overflow-hidden" id="hodnoceni-zakazniku">
+  <div class="container">
+    <h6 class="subtitle color--primary text-center">Hodnocení z Google.com a Firmy.cz</h6>
+    <h2 class="h2 f--48 mt--0 mb--40 text-center">Vybrané hodnocení našich zákazníků</h2>
+    <div id="reviews" class="row g--20 masonry-grid com" data-masonry>
+      {reviews.slice(0, initialCount).map((review) => (
+        <Review {...review} />
+      ))}
+    </div>
+    {reviews.length > initialCount && (
+      <>
+        <template id="more-reviews">
+          {reviews.slice(initialCount).map((review) => (
+            <Review {...review} />
+          ))}
+        </template>
+        <div class="d-flex justify-content-center mt--32">
+          <button type="button" class="btn btn-outline-dark" aria-controls="reviews" data-more-reviews>
+            Načíst další hodnocení
+          </button>
+        </div>
+      </>
+    )}
+  </div>
+</section>

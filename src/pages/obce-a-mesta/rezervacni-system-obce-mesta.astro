@@ -1,0 +1,579 @@
+---
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import schema from '@/data/schema/obce-a-mesta/rezervacni-system-obce-mesta.json';
+---
+
+<Site
+  title="Rezervační systém pro obce a města"
+  description="Online rezervační systém pro úřady, obce i správu sportovišť a kulturních zařízení. Efektivní správa rezervací, termínů a kapacit."
+  schema={schema}
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Rezervační systémy </strong>pro obce, města a&nbsp;školy
+            </h1>
+            <p>
+              Spolehlivý a&nbsp;intuitivní rezervační systém pro vaše sportovní haly, fitness centrum
+              či&nbsp;sportoviště. Bezobslužné systémy, které&nbsp;zefektivní provoz, ušetří na&nbsp;personálních
+              výdajích a&nbsp;usnadní správu rezervací. <br />
+              Vstupy pomocí QR kódů zvyší spokojenost vašich klientů.
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/rezervacni-system-2-343x371.webp"
+              retina="/img/erby/rezervacni-system-2-682x738.webp"
+              width="343"
+              height="371"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/mesto-1500-1000-430x295.webp"
+            retina="/img/sluzby-uvod/mesto-1500-1000-835x572.webp"
+            width="430"
+            height="295"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ostatni/text-block-sample-1-440x453.webp"
+                retina="/img/ostatni/text-block-sample-1-880x907.webp"
+                width="440"
+                height="454"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/bubla2-359x480.webp"
+                retina="/img/ocekavejte-1/bubla2-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo
+                  src="/img/ikony-sluzby/rezervacni-system-fitcentra-a-sportoviste-56.svg"
+                  width="64"
+                  height="64"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Poradenství v&nbsp;oblasti bezobslužných systémů pro veřejný sektor</li>
+                <li>Řešení na&nbsp;klíč - od&nbsp;návrhu až po&nbsp;kompletní montáž</li>
+                <li>Úklid po&nbsp;montáži a&nbsp;zaškolení obsluhy</li>
+                <li>Spolehlivost, kvalitu a&nbsp;zkušenosti&nbsp;</li>
+                <li>Prémiový servis a&nbsp;až 3 letou záruku</li>
+                <li>Servisní smlouvu, pravidelné aktualizace a&nbsp;kontroly</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p class="">
+          Nabízíme profesionální řešení samoobslužných fitcenter, saunových a&nbsp;wellness prostor.&nbsp;
+          Spolupracujeme s&nbsp;předními vývojáři v&nbsp;tomto segmentu a&nbsp;dodáváme vlastní přidanou hodnotu pomocí
+          automatizace Loxone.&nbsp;
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/loxone-162x54.webp"
+                retina="/img/znacky/loxone-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce rezervačního systému</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Jednoduchá a intuitivní správa</h3>
+              <div class="service-box__list"></div>
+              <p>Umožňujeme snadnou rezervaci lekcí, sportovišť i&nbsp;individuálních tréninků.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Plně přizpůsobitelné</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Každé fitness centrum nebo sportoviště má jiné požadavky. Náš systém umíme přizpůsobit vašim potřebám.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Automatizace a efektivita</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Šetřete čas pomocí automatických potvrzení rezervací, platební integrace a&nbsp;notifikací pro klienty.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Přehlednost a kontrola</h3>
+              <div class="service-box__list"></div>
+              <p>Získejte kompletní přehled o&nbsp;docházce, platebních transakcích a&nbsp;vytíženosti sportovišť.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Mobilní přístup</h3>
+              <div class="service-box__list"></div>
+              <p>Klienti si mohou rezervovat své lekce odkudkoliv přes mobil nebo tablet.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Jednorázové vstupy i pernamentky</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Systém nabízí registraci uživatelů a&nbsp;klientů, jak pro jednorázové zakoupení vstupu, tak pro
+                pokročilou správu svých kreditů u&nbsp;vás.&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Automatické notifikace</h3>
+              <div class="service-box__list"></div>
+              <p>E-maily nebo SMS s&nbsp;potvrzením rezervace, upomínky a&nbsp;upozornění na&nbsp;změny.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Vstupy na QR kódy</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Velmi oblíbenou variantou řízení vstupů jsou QR kódy generované systémem. Doplnění o&nbsp;turniket
+                zamezí neopravněnému vstupu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme šetrní k zásahu do nemovitostí</h6>
+            <p class="">
+              Přípravu a&nbsp;instalaci provádíme vždy velmi opatrně. Každou trasu promyslíme tak, aby&nbsp;kabely měly
+              své místo ve&nbsp;žlabech, trubkách nebo ve&nbsp;zdi. Všechny komponenty montujeme s&nbsp;ohledem
+              na&nbsp;styl interiéru či&nbsp;exteriéru.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Konzultujeme rozsah vašich preferencí</h6>
+            <p class="">
+              Pracujeme s&nbsp;tím, že&nbsp;potřeby každé firmy a&nbsp;objektu jsou různé. Nejdříve vyslechneme vaše
+              potřeby a&nbsp;následně vytváříme unikátní řešení na&nbsp;míru. Individuální přístup
+              je&nbsp;standartem.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>S námi jednoduše - od Alarmu po Žárovku&nbsp;</h6>
+            <p class="">
+              Zajistíme služby v&nbsp;kompletním rozsahu od&nbsp;Alarmu po&nbsp;Žárovku. Na&nbsp;vše máte klíčového
+              partnera - od&nbsp;Bublacomu. Šetřete svůj čas a&nbsp;prostředky.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Bez složitých návodů a textů</h6>
+            <p class="">
+              Detailně vás zaškolíme abyste mohli systém využívat na&nbsp;100%. Odpadá složité studování návodů.
+              Když&nbsp;si nevíte rady, vždy se&nbsp;nám dovoláte.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli vědět před realizací + FAQ</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question={"Jak to celé funguje ?\u00a0"} open>
+              <p>
+                1️⃣ <strong>Registrace účtu</strong>
+                <br />
+                Zákaznický účet lze vytvořit online nebo v&nbsp;místě, před&nbsp;vstupem do&nbsp;fitness centra.
+                <br />
+                2️⃣ <strong>QR kód</strong>
+                <br />V rámci registrace obdrží zákazník e-mailem unikátní identifikační QR kód.
+                <br />
+                3️⃣ <strong>Dobití kreditu</strong>
+                <br />
+                Dobití kreditu může zákazník uhradit kartou online nebo v&nbsp;hotovosti.
+                <br />
+                4️⃣ <strong>Zakoupení vstupů</strong>
+                <br />
+                Zákazník si online zakoupí jednorázový vstup nebo permanentku.
+                <br />
+                5️⃣ <strong>Rezervace tréninku</strong>
+                <br />
+                Zákazník se&nbsp;může pomocí online rozhraní přihlásit na&nbsp;skupinové tréninky.
+                <br />
+                6️⃣ <strong>Návštěva fitka (sportoviště, sauny, tenisu, ..)</strong>
+                <br />
+                Zákazník využívá svůj QR kód pro vstup do&nbsp;prostor nebo otevírání skříňky.
+              </p>
+            </FaqItem>
+            <FaqItem number="2" question="Majitelé a provozovatelé fitcenter se ptají">
+              <p>
+                <strong>✅ Jaké jsou hlavní výhody použití QR kódů místo čipových karet?</strong>
+                <br />
+                Díky použití QR kódů odpadají starosti s&nbsp;bezkontaktními kartami, čipy a&nbsp;jejich případnými
+                ztrátami či&nbsp;poškozeními.
+                <br />
+                <strong>✅ Jaké možnosti správy nabízí administrativní rozhraní?</strong>
+                <br />
+                Webové a&nbsp;responzivní rozhraní umožňuje připojení téměř z&nbsp;jakéhokoli zařízení. Administrátor
+                může spravovat tréninky, uživatele, slevové skupiny, kontrolovat a&nbsp;exportovat transakce.
+                <br />
+                <strong>✅ Jaké jsou výhody online plateb?</strong>
+                <br />
+                Všechny platby probíhají online, což&nbsp;eliminuje potřebu pokladny a&nbsp;přítomnost personálu
+                na&nbsp;recepci.
+                <br />
+                <strong>✅ Jak může systém snížit provozní náklady?</strong>
+                <br />
+                Plná automatizace a&nbsp;bezobslužnost systému minimalizuje mzdové náklady, protože není nutná
+                přítomnost recepčního personálu.
+                <br />
+                <strong>✅ Jak rychle se&nbsp;investice do&nbsp;systému vrátí?</strong>
+                <br />V závislosti na&nbsp;velikosti fitness centra může být návratnost investice kratší než 6 měsíců.
+                <br />
+                <strong>✅ Jak může systém zvýšit zisk fitness centra?</strong>
+                <br />
+                Možnost nepřetržitého provozu přináší zvýšení výnosů z&nbsp;fitness centra.
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question={"Uživatelské výhody a časté dotazy\u00a0"}>
+              <p>
+                <strong>✅ Kde&nbsp;najdu svůj unikátní QR kód</strong>
+                <br />
+                Unikátní osobní QR kód je&nbsp;k&nbsp;dispozici v&nbsp;mobilní aplikaci nebo v&nbsp;e-mailu.
+                <br />
+                <strong>✅ Jak mohu využít QR kód při&nbsp;nákupu občerstvení</strong>
+                <br />
+                QR kód umožňuje zakoupit občerstvení z&nbsp;automatů přímo v&nbsp;prostorách fitness centra.
+                <br />
+                <strong>✅ Jak probíhají rezervace na&nbsp;tréninky a&nbsp;cvičení</strong>
+                <br />
+                Rezervace probíhají online v&nbsp;přehledném kalendáři, kde&nbsp;si uživatelé mohou snadno vybrat
+                dostupné termíny.
+                <br />
+                <strong>✅ Jaké jsou možnosti dobití kreditu</strong>
+                <br />
+                Kredit lze dobíjet třemi způsoby:
+                <br />
+                Hotovostí v&nbsp;automatu,
+                <br />
+                Platebním terminálem ve&nbsp;fitness centru,
+                <br />
+                Přes internetové bankovnictví.
+                <br />
+                <strong>✅ Jaké jsou výhody uživatelského rozhraní</strong>
+                <br />
+                Uživatelské rozhraní je&nbsp;webové a&nbsp;responzivní, což&nbsp;umožňuje připojení téměř
+                z&nbsp;jakéhokoli desktopu nebo mobilního zařízení.
+              </p>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              85 % zákazníku <br />
+              rádo ONLINE
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              <strong>85 %</strong> zákazníků <strong>preferuje online rezervace</strong> před&nbsp;telefonickými
+              a&nbsp;jinými objednávkami.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Efektivnější <br />o 60%
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              <strong>60 %</strong> sportovišť zaznamenalo <strong>zvýšení efektivity </strong>díky automatizaci
+              rezervačního systému.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              40% majitelů
+              <br /> jásá !
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              <strong>40 %</strong> provozovatelů fitness center a&nbsp;sportovních hal uvádí, že&nbsp;online rezervační
+              systém <strong>zvýšil jejich příjmy.</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váše systémy můžeme servisně pečovat&nbsp;</li>
+                    <li>Pravidelnými kontrolami odhalíme a&nbsp;vyřešíme případné potíže včas&nbsp;</li>
+                    <li>Nabízíme i&nbsp;službu okamžité “výměny kus za&nbsp;kus”</li>
+                    <li>Servisní smlouva pro kompletní správu objektů s&nbsp;garancí výjezdu</li>
+                    <li>Jsme vždy k&nbsp;dispozici - stačí nám zavolat!</li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/sluzby/bezobsluzne-fit/airgym-bezobsluzne-fit-1440x800.jpg"
+      src="/img/sluzby/bezobsluzne-fit/airgym-bezobsluzne-fit-640x640.webp"
+      width="320"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/sluzby/bezobsluzne-fit/airgym-fit-stroje-1440x800.jpg"
+      src="/img/sluzby/bezobsluzne-fit/airgym-fit-stroje-960x640.webp"
+      width="480"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/sluzby/bezobsluzne-fit/airgym-skrine-1200x800.jpg"
+      src="/img/sluzby/bezobsluzne-fit/airgym-skrine-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/sluzby/bezobsluzne-fit/proteindomat-fitko-1024x800.jpg"
+      src="/img/sluzby/bezobsluzne-fit/proteindomat-fitko-640x640.webp"
+      width="320"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/sluzby/bezobsluzne-fit/rack-airgym-1200x800.jpg"
+      src="/img/sluzby/bezobsluzne-fit/rack-airgym-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/sluzby/bezobsluzne-fit/rack-airgym2-1200x800.jpg"
+      src="/img/sluzby/bezobsluzne-fit/rack-airgym2-480x640.webp"
+      width="240"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

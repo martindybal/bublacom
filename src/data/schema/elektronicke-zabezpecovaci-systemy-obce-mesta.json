@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/elektronicke-zabezpecovaci-systemy-obce-mesta#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Je lepší drátový nebo bezdrátový alarm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Drátový systém je stabilnější, odolnější proti rušení a vhodnější pro velké objekty, jako jsou školy, městské budovy nebo velké firemní provozy. Bezdrátový systém je flexibilnější, snadněji se instaluje a je ideální pro menší objekty nebo historické budovy, kde nelze vést kabeláž."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze kombinovat drátová a bezdrátová čidla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, hybridní řešení umožňuje propojit drátové i bezdrátové prvky a přizpůsobit systém konkrétním podmínkám a požadavkům objektu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kam umístit ústřednu alarmového systému?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ústředna by měla být umístěna na bezpečné a skryté místo, aby nebyla snadno přístupná neoprávněným osobám. V městských objektech je ideální napojení na dohledové centrum nebo chráněnou technickou místnost."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak často je potřeba provádět servisní prohlídky?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pravidelná údržba je klíčová pro spolehlivost systému. Doporučujeme provádět kontrolu minimálně jednou ročně a pravidelně měnit baterie v čidlech. Výměna AKU pak každé 2-3roky."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaká je odolnost systému proti výpadkům elektřiny?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Moderní alarmové systémy jsou vybaveny záložními bateriemi, které zajišťují jejich funkčnost i při výpadku elektřiny. Délka provozu na baterii závisí na konkrétním systému a jeho konfiguraci."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak je zajištěna ochrana proti sabotáži systému?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kvalitní alarmy mají funkce detekce sabotáže, jako je otevření krytu zařízení, přerušení kabeláže nebo rušení bezdrátového signálu. Při zjištění rušení systém okamžitě informuje odpovědné osoby nebo PCO."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou možnosti integrace alarmu s jinými bezpečnostními systémy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alarmové systémy lze integrovat s dalšími bezpečnostními prvky, jako jsou kamerové systémy, přístupové systémy nebo požární hlásiče. Tato integrace umožňuje komplexní a efektivní správu bezpečnosti objektu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou možnosti integrace alarmu s jinými bezpečnostními systémy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alarmy lze integrovat s kamerovým systémem, přístupovým systémem. Tato integrace umožňuje komplexní a efektivní správu bezpečnosti objektu."
+      }
+    }
+  ]
+}

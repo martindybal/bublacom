@@ -1,0 +1,894 @@
+---
+import ContactSection from '@/components/ContactSection.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import { url } from '@/lib/url';
+---
+
+<Site
+  title="Bublacom — Elektroinstalace, zabezpečení a IT služby"
+  description="Komplexní elektroinstalace, kamerové a zabezpečovací systémy, smart home, fotovoltaika a IT služby ve Zlínském, Olomouckém i Jihomoravském kraji."
+>
+  <section class="teaser-text com">
+    <div class="teaser-text__inner">
+      <h2 class="h1">
+        Provádíme komplexní služby <br />v oblasti{' '}
+        <span class="highlighted">
+          {' '}
+          elektroinstalací{' '}
+          <span class="icon">
+            <Photo src="/img/ikony/elektro-icon.svg" width="60" height="60" eager />
+          </span>
+        </span>
+        <span class="highlighted" style="background-color: #E2B01A;color: #3D1F39;">
+          {' '}
+          PC sítí{' '}
+          <span class="icon">
+            <Photo src="/img/ikony/network-icon.svg" width="60" height="60" eager />
+          </span>
+        </span>
+        <span class="highlighted" style="background-color: rgba(226, 176, 26, 0.30);color:#3D1F39;">
+          {' '}
+          IT{' '}
+          <span class="icon">
+            <Photo src="/img/ikony/it-icon.svg" width="60" height="60" eager />
+          </span>
+        </span>{' '}
+        a{' '}
+        <span class="highlighted" style="background-color:#57054C;color:#FFFFFF;">
+          {' '}
+          zabezpečení objektů{' '}
+          <span class="icon">
+            <Photo src="/img/ikony/cctv2-icon.svg" width="60" height="60" eager />
+          </span>
+        </span>
+      </h2>
+    </div>
+  </section>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-yellow h-auto">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-briefcase-56x56.webp" width="56" height="56" eager />
+            </div>
+            <h3 class="h3">
+              Firmy,&nbsp; podniky
+              <br /> a podnikatelé
+            </h3>
+            <div class="service-box__list">
+              <ul>
+                <li>
+                  <a class="service-box__link" href={url('/firmy/rezervacni-system-firmy/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Bezobslužné rezervační systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/kamerove-systemy-firmy/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Kamerové systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/lan-wi-fi-optika-firmy/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      LAN, wi-fi, optika&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+              </ul>
+              <div class="collapse" id="collapse1919464265" style="">
+                <div class="spacer"></div>
+                <ul>
+                  <li>
+                    <a class="service-box__link" href={url('/elektroinstalace-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektroinstalace&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektronicke-zabezpecovaci-systemy-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektronické zabezpečovací systémy&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/videotelefony-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Videotelefony&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/tv-satelitni-rozvody-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        TV a satelitní rozvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/it-sluzby-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        IT služby&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektricka-pozarni-signalizace-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektronické požární systémy&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/smarthome-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Smarthome&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/hromosvody-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Hromosvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/fotovoltaika-wallbox-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Fotovoltaika a wallbox&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mt--48"></div>
+              <a
+                aria-controls="collapse1919464265"
+                aria-expanded="false"
+                class="btn btn-outline-dark service-box__collapse-link collapsed"
+                data-bs-toggle="collapse"
+                href="#collapse1919464265"
+                role="button"
+              >
+                <span class="down">Zobrazit více</span>
+                <span class="up">Skrýt</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-light-green h-auto">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-bank-56x56.webp" width="56" height="56" eager />
+            </div>
+            <h3 class="h3">
+              Obce, města,
+              <br /> školy a školky
+            </h3>
+            <div class="service-box__list">
+              <ul>
+                <li>
+                  <a class="service-box__link" href={url('/obce-a-mesta/rezervacni-system-obce-mesta/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Bezobslužné rezervační systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/elektronicke-zabezpecovaci-systemy-obce-mesta/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Elektronické zabezpečovací systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/kamerove-systemy-obce-mesta/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Kamerové systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+              </ul>
+              <div class="collapse" id="collapse1752062699" style="">
+                <div class="spacer"></div>
+                <ul>
+                  <li>
+                    <a class="service-box__link" href={url('/videotelefony-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Videotelefony&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/lan-wi-fi-optika-obce-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        LAN, wi-fi, optika&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/IT-sluby-obce-a-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        IT služby&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektricka-porani-signalizace-obce-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektronické požární systémy&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektroinstalace-obce-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektroinstalace&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/fotovoltaika-wallbox-obce-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Fotovoltaika a wallbox&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mt--48"></div>
+              <a
+                aria-controls="collapse1752062699"
+                aria-expanded="false"
+                class="btn btn-outline-dark service-box__collapse-link collapsed"
+                data-bs-toggle="collapse"
+                href="#collapse1752062699"
+                role="button"
+              >
+                <span class="down">Zobrazit více</span>
+                <span class="up">Skrýt</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-dark-green h-auto">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-apartment-56x56.webp" width="56" height="56" eager />
+            </div>
+            <h3 class="h3">
+              Bytové domy&nbsp;
+              <br /> a developeři
+            </h3>
+            <div class="service-box__list">
+              <ul>
+                <li>
+                  <a class="service-box__link" href={url('/elektronicke-zabezpecovaci-systemy-svj-druzstva/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Elektronické zabezpečovací systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/kamerove-systemy-svj-druzstva/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Kamerové systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/videotelefony-svj-druzstva/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Videotelefony&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+              </ul>
+              <div class="collapse" id="collapse396512462" style="">
+                <div class="spacer"></div>
+                <ul>
+                  <li>
+                    <a class="service-box__link" href={url('/lan-wi-fi-optika-svj-druzstva/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        LAN, wi-fi, optika&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektricka-pozarni-signalizace-svj-druzstva/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektrická požární signalizace&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/tv-satelitni-rozvody-svj-druzstva/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        TV a satelitní rozvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektroinstalace-svj-druzstva/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektroinstalace&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/hromosvody-svj-druzstva/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Hromosvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/fotovoltaika-wallbox-svj-druzstva/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Fotovoltaika a wallbox&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mt--48"></div>
+              <a
+                aria-controls="collapse396512462"
+                aria-expanded="false"
+                class="btn btn-outline-dark service-box__collapse-link collapsed"
+                data-bs-toggle="collapse"
+                href="#collapse396512462"
+                role="button"
+              >
+                <span class="down">Zobrazit více</span>
+                <span class="up">Skrýt</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com h-auto">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-smarthome-56x56.webp" width="56" height="56" eager />
+            </div>
+            <h3 class="h3">
+              Domácnosti
+              <br />a domy
+            </h3>
+            <div class="service-box__list">
+              <ul>
+                <li>
+                  <a class="service-box__link" href={url('/smart-home-domy-a-domacnosti/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Chytré domy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/elektronicke-zabezpecovaci-systemy-domacnosti/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Elektronické zabezpečovací systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/kamerove-systemy-domacnosti/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Kamerové systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+              </ul>
+              <div class="collapse" id="collapse420816944" style="">
+                <div class="spacer"></div>
+                <ul>
+                  <li>
+                    <a class="service-box__link" href={url('/videotelefony-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Videotelefony&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/lan-wi-fi-optika-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        LAN, wi-fi, optika&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/tv-satelitni-rozvody-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        TV a satelitní rozvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektroinstalace-pro-domy-a-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektroinstalace&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/hromosvody-domy-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Hromosvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/fotovoltaika-wallbox-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Fotovoltaika a wallbox&nbsp;&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mt--48"></div>
+              <a
+                aria-controls="collapse420816944"
+                aria-expanded="false"
+                class="btn btn-outline-dark service-box__collapse-link collapsed"
+                data-bs-toggle="collapse"
+                href="#collapse420816944"
+                role="button"
+              >
+                <span class="down">Zobrazit více</span>
+                <span class="up">Skrýt</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="overflow-hidden">
+    <div class="container">
+      <div class="col-sm-8 col-md-6 col-lg-6 mb--40">
+        <h2 class="h3 f-38">Od roku 2016 jsme provedli spoustu úspěšných instalací</h2>
+      </div>
+      <div class="swiper-outer-box">
+        <div class="swiper js-swiper-marquee" data-swiper-speed="4000">
+          <ul class="swiper-wrapper">
+            <li class="swiper-slide">
+              <div class="text-box com type-numbers">
+                <div class="text-box__top">
+                  <h3>195</h3>
+                  <div class="text-box__logo">
+                    <Photo src="/img/ikony/videotelefon-53x56.webp" width="53" height="56" />
+                  </div>
+                </div>
+                <div class="text-box__wrap">
+                  <p>
+                    <strong>Elektronických zabezpečovacích systémů</strong>
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide">
+              <div class="text-box com type-numbers">
+                <div class="text-box__top">
+                  <h3>803</h3>
+                  <div class="text-box__logo">
+                    <Photo src="/img/ikony/kamery-53x56.webp" width="53" height="56" />
+                  </div>
+                </div>
+                <div class="text-box__wrap">
+                  <p class="MsoNormal">Kamerových systémů</p>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide">
+              <div class="text-box com type-numbers">
+                <div class="text-box__top">
+                  <h3>28</h3>
+                  <div class="text-box__logo">
+                    <Photo src="/img/ikony/videotelefon-53x56.webp" width="53" height="56" />
+                  </div>
+                </div>
+                <div class="text-box__wrap">
+                  <p class="MsoNormal">Videotelefonů</p>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide">
+              <div class="text-box com type-numbers">
+                <div class="text-box__top">
+                  <h3>345</h3>
+                  <div class="text-box__logo">
+                    <Photo src="/img/ikony/wifi-53x56.webp" width="53" height="56" />
+                  </div>
+                </div>
+                <div class="text-box__wrap">
+                  <p class="MsoNormal">LAN, wi-fi, optik</p>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide">
+              <div class="text-box com type-numbers">
+                <div class="text-box__top">
+                  <h3>19</h3>
+                  <div class="text-box__logo">
+                    <Photo src="/img/ikony/tv-st-53x56.webp" width="53" height="56" />
+                  </div>
+                </div>
+                <div class="text-box__wrap">
+                  <p class="">TV a&nbsp;satelitních rozvodů</p>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide">
+              <div class="text-box com type-numbers">
+                <div class="text-box__top">
+                  <h3>102</h3>
+                  <div class="text-box__logo">
+                    <Photo src="/img/ikony/it-40x56.webp" width="40" height="56" />
+                  </div>
+                </div>
+                <div class="text-box__wrap">
+                  <p class="MsoNormal">IT služeb</p>
+                </div>
+              </div>
+            </li>
+          </ul>
+          <div class="swiper-arrows d-none">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+          <div class="swiper-nav d-none">
+            <div class="swiper-scrollbar"></div>
+          </div>
+        </div>
+      </div>
+      <div class="mt--20a"></div>
+      <div class="swiper-outer-box">
+        <div class="swiper js-swiper-marquee" data-swiper-speed="5000">
+          <ul class="swiper-wrapper">
+            <li class="swiper-slide">
+              <div class="text-box com type-numbers">
+                <div class="text-box__top">
+                  <h3>35</h3>
+                  <div class="text-box__logo">
+                    <Photo src="/img/ikony/silnoproud-48x56.webp" width="48" height="56" />
+                  </div>
+                </div>
+                <div class="text-box__wrap">
+                  <p class="MsoNormal">Silnoproudých rozvodů</p>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide">
+              <div class="text-box com type-numbers">
+                <div class="text-box__top">
+                  <h3>12</h3>
+                  <div class="text-box__logo">
+                    <Photo src="/img/ikony/smarthome-53x56.webp" width="53" height="56" />
+                  </div>
+                </div>
+                <div class="text-box__wrap">
+                  <p class="MsoNormal">Chytrých instalací</p>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide">
+              <div class="text-box com type-numbers">
+                <div class="text-box__top">
+                  <h3>15</h3>
+                  <div class="text-box__logo">
+                    <Photo src="/img/ikony/hromosvod-53x56.webp" width="53" height="56" />
+                  </div>
+                </div>
+                <div class="text-box__wrap">
+                  <p class="MsoNormal">Hromosvodů</p>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide">
+              <div class="text-box com type-numbers">
+                <div class="text-box__top">
+                  <h3>10</h3>
+                  <div class="text-box__logo">
+                    <Photo src="/img/ikony/wallbox-53x56.webp" width="53" height="56" />
+                  </div>
+                </div>
+                <div class="text-box__wrap">
+                  <p class="MsoNormal">Fotovoltaik a&nbsp;wallboxů</p>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide">
+              <div class="text-box com type-numbers">
+                <div class="text-box__top">
+                  <h3>15</h3>
+                  <div class="text-box__logo">
+                    <Photo src="/img/ikony/pozar-53x56.webp" width="53" height="56" />
+                  </div>
+                </div>
+                <div class="text-box__wrap">
+                  <p class="MsoNormal">Elektrických požárních systémů</p>
+                </div>
+              </div>
+            </li>
+          </ul>
+          <div class="swiper-arrows d-none">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+          <div class="swiper-nav d-none">
+            <div class="swiper-scrollbar"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <h6 class="subtitle color--primary">Benefity</h6>
+    <div class="title-icon com mb--20">
+      <h2 class="h3 m--0">Proč si vybrat Bublacom</h2>
+      <div class="title-icon__icon" style="background-color: #E3C6DA;">
+        <Photo src="/img/ikony/icon-love.svg" width="20" height="20" />
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-calendar2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme flexibilní a dodržujeme termíny</h6>
+            <p class="">
+              Vyžaduje váš plán stavby či&nbsp;projektu přizpůsobení z&nbsp;naší strany? Rádi se&nbsp;přizpůsobíme. Jsme
+              pracovití, ochotní a&nbsp;i&nbsp;flexibilní. Dodržujeme dohody a&nbsp;termíny.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Vyzkoušejte si chytrý dům v našem showroomu</h6>
+            <p>
+              V Bystřici pod&nbsp;Lopeníkem si můžete naživo vyzkoušet ovládání chytrého domu, alarmu, kamer
+              i&nbsp;fotovoltaiky.
+            </p>
+            <p>
+              <a href="mailto:jarda@bublacom.cz?subject=N%C3%A1v%C5%A1t%C4%9Bva%20showroomu%20Bublacom">
+                Domluvit návštěvu showroomu
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-optimization.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Zakládáme si na precizním servisu</h6>
+            <p class="">
+              Každý systém vyžaduje pravidelný servis. Díky službě Bublacom Premium Care jsme schopni vám zajistit
+              pravidelné kontroly, opravy i&nbsp;revize. Podloženo servisní smlouvou.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0010-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0010-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0049-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0049-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/rozvadec-popisky1-1920x960.jpg"
+      src="/img/realizace/elektroinstalace/rozvadec-popisky1-1139x640.webp"
+      width="569"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0043-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0043-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0052-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0052-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0040-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0040-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/hotovy-rozvadec-768x800.jpg"
+      src="/img/realizace/elektroinstalace/hotovy-rozvadec-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0065-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0065-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps11-1200x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps11-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/ruka-pozar-bubla0002-1200x800.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/ruka-pozar-bubla0002-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-zabezpecovaci-systemy/bubla0057-1200x800.jpg"
+      src="/img/realizace/elektronicke-zabezpecovaci-systemy/bubla0057-958x640.webp"
+      width="479"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <ContactSection />
+  <ServiceLinks />
+</Site>

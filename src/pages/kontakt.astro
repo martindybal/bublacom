@@ -1,0 +1,128 @@
+---
+import ContactSection from '@/components/ContactSection.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Site from '@/layouts/Site.astro';
+import schema from '@/data/schema/kontakt.json';
+---
+
+<Site
+  title="Kontakt — Bublacom"
+  description="Navrhneme a zrealizujeme řešení na míru – elektroinstalace, zabezpečení, kamery, sítě, IT služby, chytré budovy i fotovoltaika. Kontaktujte nás."
+  schema={schema}
+>
+  <section class="container">
+    <div class="py--40 text-center">
+      <h2 class="h2 color--purple">Kontaktní údaje</h2>
+    </div>
+    <div class="row g--20">
+      <div class="col-md-7">
+        <div class="full-page-image com no-opacity fill-height rounded--16">
+          <Photo
+            src="/img/kontakt/mapa-green-1-1-1332x632.webp"
+            retina="/img/kontakt/mapa-green-1-1-2216x1051.webp"
+            width="1332"
+            height="632"
+            eager
+          />
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-5">
+        <div class="white-box com">
+          <div>
+            <h3 class="mb--12">Fakturační adresa</h3>
+            <div class="text--medium mb--12">
+              <p class="">
+                Bublacom s.r.o.
+                <br />
+                Bystřice pod&nbsp;Lopeníkem 45
+                <br />
+                687 55
+                <br />
+                IČ: 07944829
+                <br />
+                DIČ: CZ07944829
+              </p>
+            </div>
+          </div>
+          <div class="icon mt--24">
+            <Photo src="/img/ikony/icon-address-shield.svg" width="112" height="129" eager />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="white-box com">
+          <div>
+            <h3 class="mb--12">Obchod</h3>
+            <div class="text--medium mb--12">
+              <p class="">
+                <strong>Jaroslav Bublík</strong>
+                <br />
+                vedoucí obchodu, CEO
+                <br />
+                tel: <a href="tel:+420%20608%20708%20387">+420 608 708 387</a>
+                <br />
+                mail: <a href="mailto:jarda@bublacom.cz">jarda@bublacom.cz</a>
+              </p>
+            </div>
+          </div>
+          <div class="photo mt--24">
+            <Photo
+              src="/img/tym/bublik-pic-4x-547x767.webp"
+              retina="/img/tym/bublik-pic-4x-325x456.webp"
+              width="163"
+              height="228"
+              eager
+            />
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="full-page-image com no-opacity fill-height no-shade rounded--16">
+          <Photo
+            src="/img/tym/kontakt-teaser-400x540.webp"
+            retina="/img/tym/kontakt-teaser-800x1080.webp"
+            width="400"
+            height="540"
+            eager
+          />
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="white-box com">
+          <div>
+            <h3 class="mb--12">Servis</h3>
+            <div class="text--medium">
+              <div class="text--medium mb--12">
+                <p class="">
+                  <strong>Radek Machala</strong>
+                  <br />
+                  vedoucí servisu, CTO
+                  <br />
+                  tel:{' '}
+                  <a role="button" tabindex="0">
+                    +420 608 709 380
+                  </a>
+                  <br />
+                  mail: <a href="mailto:radek@bublacom.cz">radek@bublacom.cz</a>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="photo mt--24">
+            <Photo
+              src="/img/tym/machala-pic-kopie-4x-551x764.webp"
+              retina="/img/tym/machala-pic-kopie-4x-329x456.webp"
+              width="165"
+              height="228"
+              eager
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--40"></div>
+  <ContactSection rounded />
+  <ServiceLinks />
+</Site>

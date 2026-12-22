@@ -1,0 +1,74 @@
+---
+import Photo from './Photo.astro';
+
+interface Props {
+  offer?: string;
+  duration: string;
+}
+
+const { offer, duration } = Astro.props;
+const sections = [
+  { icon: 'stats', title: 'Rozsah instalace', slot: 'installation' },
+  { icon: 'clipboard', title: 'Dodané služby', slot: 'services' },
+  { icon: 'clipboard', title: 'Primární účel', slot: 'purpose' },
+];
+---
+
+<li class="swiper-slide align-items-stretch">
+  <div class="realization-card com">
+    <div class="realization-card__top">
+      <div class="realization-card__img">
+        <slot name="image" />
+      </div>
+      <div class="realization-card__title">
+        <slot name="title" />
+      </div>
+    </div>
+    <div class="realization-card__bottom">
+      <div class="realization-card__info">
+        <div class="info__title">
+          <div class="info__title-icon">
+            <Photo src="/img/samples/icon-clock.svg" width="16" height="16" />
+          </div>
+          <div class="info__title-text">
+            <strong>Délka realizace:</strong>&nbsp;&nbsp;{duration}
+          </div>
+        </div>
+        {sections.map((section) => (
+          <>
+            <div class="info__spacer"></div>
+            <div class="info__title">
+              <div class="info__title-icon">
+                <Photo src={`/img/samples/icon-${section.icon}.svg`} width="16" height="16" />
+              </div>
+              <div class="info__title-text">
+                <strong>{section.title}</strong>
+              </div>
+            </div>
+            <ul class="bullet-list">
+              <slot name={section.slot} />
+            </ul>
+            {section.slot === 'installation' && <slot name="after-installation" />}
+          </>
+        ))}
+        <slot />
+      </div>
+      {offer ? (
+        <a
+          role="button"
+          tabindex="0"
+          class="btn btn-outline-dark btn-icon px--16 mt--24"
+          data-bs-target="#typ-realizace-kontaktni-formular"
+          data-bs-toggle="modal"
+          data-offer={offer}
+        >
+          Mám zájem
+        </a>
+      ) : (
+        <a class="btn btn-outline-black" href="#kontakt-form">
+          Mám zájem
+        </a>
+      )}
+    </div>
+  </div>
+</li>

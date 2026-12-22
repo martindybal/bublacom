@@ -1,0 +1,203 @@
+---
+import ContactSection from '@/components/ContactSection.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import { url } from '@/lib/url';
+---
+
+<Site
+  title="Elektrická požární signalizace EPS"
+  description="Profesionální systémy požární signalizace pro včasnou detekci požáru a ochranu životů i majetku. Návrh, montáž a pravidelný servis EPS."
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Elektrická požární signalizace </strong>od Bublacomu
+            </h1>
+            <p>
+              Profesionální požární signalizace (EPS) pro budovy všech typů a&nbsp;velikostí. Vše na&nbsp;klíč
+              od&nbsp;návrhu a&nbsp;instalace po&nbsp;servis a&nbsp;pravidelné revize. Chráníme majetek i&nbsp;životy,
+              kontaktujte nás včas!&nbsp;
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/pozar-343x322.webp"
+              retina="/img/erby/pozar-682x642.webp"
+              width="343"
+              height="322"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/ostatni/teaser-sample-3-430x417.webp"
+            retina="/img/ostatni/teaser-sample-3-860x834.webp"
+            width="430"
+            height="417"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--56"></div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-yellow type3">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-briefcase-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Firmy,&nbsp;podniky <br /> a podnikatelé
+            </h3>
+            <div class="service-box__list"></div>
+            <a class="btn btn-outline-dark" href={url('/elektricka-pozarni-signalizace-firmy/')}>
+              Více zde
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-light-green type3">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-bank-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Obce, města,
+              <br /> školy a školky
+            </h3>
+            <div class="service-box__list"></div>
+            <a class="btn btn-outline-dark" href={url('/elektricka-porani-signalizace-obce-mesta/')}>
+              Více zde
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <h6 class="subtitle color--primary">Benefity</h6>
+    <div class="title-icon com mb--20">
+      <h2 class="h3 m--0">Proč si vybrat Bublacom</h2>
+      <div class="title-icon__icon" style="background-color: #E3C6DA;">
+        <Photo src="/img/ikony/icon-love.svg" width="20" height="20" />
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-calendar2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme flexibilní a dodržujeme termíny</h6>
+            <p class="">
+              Vyžaduje váš plán stavby přizpůsobení z&nbsp;naší strany? Není problém. Jsme mladá firma, takže jsme
+              pracovití, ochotní a&nbsp;flexibilní. Dodržujeme dohody a&nbsp;termíny.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-team2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Pomůžeme navazujícím řemeslům</h6>
+            <p class="">
+              Víme, jak důležitá je&nbsp;pro vás součinnost navazujících řemesel. Rádi uděláme kus práce navíc, abychom
+              zachovali hladký průběh stavby. Rozumíme tomu, co&nbsp;potřebují ostatní řemeslníci.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-optimization.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Zakládáme si na precizním servisu</h6>
+            <p class="">
+              Kvalitní a&nbsp;rychlý servis je&nbsp;základ! Pokud nemá daný systém servis, je&nbsp;to&nbsp;chyba. Proto,
+              jak precizně instalujeme, stejně poctivě servisujeme. Vše s&nbsp;garancí dle servisní smlouvy.&nbsp;&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps16-1200x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps16-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps11-1200x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps11-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps-bosch-960x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps-bosch-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps2-1200x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps2-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps6-1200x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps6-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps-kontrola-498x800.png"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps-kontrola-396x640.webp"
+      width="198"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps-lites-1200x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps-lites-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektronicke-pozarni-systemy/eps5-1200x800.jpg"
+      src="/img/realizace/elektronicke-pozarni-systemy/eps5-480x640.webp"
+      width="240"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

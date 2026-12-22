@@ -1,0 +1,763 @@
+---
+import ContactModal from '@/components/ContactModal.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Offer from '@/components/Offer.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import schema from '@/data/schema/fotovoltaika-wallbox-obce-mesta.json';
+---
+
+<Site
+  title="Fotovoltaika a wallboxy pro obce a města"
+  description="Energeticky úsporná řešení pro veřejné budovy – fotovoltaika a dobíjecí stanice na míru. Návrh, realizace i servis pro obce a města."
+  schema={schema}
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Fotovoltaika a&nbsp;nabíjecí stanice </strong>pro obce, města a&nbsp;školy
+            </h1>
+            <p>
+              S fotovoltaikou a&nbsp;nabíjecími stanicemi snížíte náklady na&nbsp;energie a&nbsp;zajistíte udržitelný
+              provoz pro veřejné budovy a&nbsp;školy. Využijte dotace, šetřete rozpočet a&nbsp;investujte do&nbsp;čisté
+              energie. Návrh - montáž - servis. O&nbsp;vše se&nbsp;postaráme.
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/fotovoltaika-343x357.webp"
+              retina="/img/erby/fotovoltaika-683x712.webp"
+              width="343"
+              height="357"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/mesto-1500-1000-430x295.webp"
+            retina="/img/sluzby-uvod/mesto-1500-1000-835x572.webp"
+            width="430"
+            height="295"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ocekavejte-2/wallbox-skoda-412x455.webp"
+                retina="/img/ocekavejte-2/wallbox-skoda-824x910.webp"
+                width="412"
+                height="455"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/bubla3-359x480.webp"
+                retina="/img/ocekavejte-1/bubla3-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/fotovoltaika.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Profesionální poradenství v&nbsp;oblasti moderních elektroinstalací</li>
+                <li>Kompletní realizaci od&nbsp;návrhu až po&nbsp;montáž</li>
+                <li>Úklid po&nbsp;montáži a&nbsp;zaškolení obsluhy</li>
+                <li>Spolehlivost, kvalitu a&nbsp;letité zkušenosti s&nbsp;veřejným sektorem</li>
+                <li>Veškerou dokumentaci a&nbsp;revizní zprávy&nbsp;</li>
+                <li>Prémiový servis a&nbsp;až 3 letou záruku</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p class="">
+          Dodáváme fotovoltaické systémy a&nbsp;nabíjecí stanice&nbsp;<strong>Fronius, Solax, Victron. LOXONE</strong>
+          &nbsp;pro obce, města a&nbsp;školy.&nbsp;
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/fronius-162x54.webp"
+                retina="/img/znacky/fronius-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/solarx-162x54.webp"
+                retina="/img/znacky/solarx-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/victron-162x54.webp"
+                retina="/img/znacky/victron-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce a&nbsp;výhody fotovoltaiky a&nbsp;EV nabíječek</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Více soběstačnosti s FVE</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Obec pod&nbsp;kontrolou energií! S&nbsp;fotovoltaikou snížíte náklady, zvýšíte soběstačnost
+                a&nbsp;zajistíte udržitelný provoz obecních budov.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Akumulace energie do baterií</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Ukládejte přebytečnou solární energii a&nbsp;využívejte ji efektivně v&nbsp;obecních budovách
+                a&nbsp;školách. Zajistíte spolehlivý provoz i&nbsp;při&nbsp;výpadcích sítě.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Optimalizace spotřeby</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Chytré řízení energie pomáhá efektivně rozložit spotřebu v&nbsp;obecních budovách a&nbsp;školách. Šetří
+                rozpočet, snižuje závislost na&nbsp;síti a&nbsp;podporuje udržitelný provoz.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Propojení s chytrou budovou</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Chytré systémy umožňují lépe řídit spotřebu elektřiny v&nbsp;obecních budovách a&nbsp;školách.
+                Automatizací snížíte provozní náklady a&nbsp;podpoříte udržitelnost veřejných institucí.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Dotace a ekonomická návratnost</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Dotace na&nbsp;fotovoltaiku umožňují obcím a&nbsp;školám snížit výdaje na&nbsp;energie a&nbsp;investovat
+                do&nbsp;udržitelných technologií. Díky státní podpoře se&nbsp;návratnost investice výrazně zkracuje.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Záložní zdroj energie (BackUP)</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Backup systém zajistí nepřetržitý provoz obecních budov a&nbsp;škol i&nbsp;při&nbsp;výpadcích sítě.
+                Udrží v&nbsp;chodu osvětlení, IT systémy i&nbsp;další důležité technologie.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Nabíjecí stanice pro města a školy</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Instalací nabíjecích stanic zajistíte dostupné a&nbsp;ekologické nabíjení pro služební elektromobily
+                i&nbsp;veřejnost. Díky propojení s&nbsp;FVE snížíte náklady a&nbsp;podpoříte čistou mobilitu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Chytré řízení nabíjení aut</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Chytré řízení výkonu umožňuje bezpečné nabíjení bez přetížení sítě. Systém rozloží spotřebu
+                a&nbsp;zajistí efektivní využití solární energie pro služební elektromobily i&nbsp;veřejnost.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme šetrní k zásahu do nemovitostí</h6>
+            <p class="">
+              Při instalaci systémů dbáme na&nbsp;minimální narušení veřejné budovy. Používáme montážní postupy,
+              které&nbsp;snižují potřebu rozsáhlých stavebních úprav. Díky tomu historickou hodnotu škol a&nbsp;budov.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Zkušenosti v oblasti veřejného sektoru</h6>
+            <p class="">
+              Máme bohaté zkušenosti s&nbsp;realizací projektů ve&nbsp;školách, obecních úřadech, kulturních centrech
+              a&nbsp;dalších veřejných institucích. Naše systémy splňují nejvyšší bezpečnostní standardy
+              a&nbsp;poskytují spolehlivost.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>S námi jednoduše - od Alarmu po Žárovku</h6>
+            <p class="">
+              Poskytujeme komplexní řešení pro školy, obce a&nbsp;města – od&nbsp;zabezpečení po&nbsp;kompletní
+              elektroinstalace. S&nbsp;námi máte jistotu spolehlivého partnera, který&nbsp;se&nbsp;postará o&nbsp;vše.
+              Šetříte váš čas i&nbsp;rozpočet.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Už žádné složité návody</h6>
+            <p class="">
+              Detailně vás a&nbsp;váše zaměstnance zaškolíme. Samozřejmostí je&nbsp;i&nbsp;hromadné školení personálu
+              pro vyšší efektivitu. Správci budov předáme potřebné know-how, jak na&nbsp;základní údržbu systému.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Showcase offers>
+    <Offer duration="1 den" offer="172">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/wallbox-22-431x238.webp"
+        retina="/img/typove-realizace/wallbox-22-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">WallBox 22kW stojanový</h3>
+        <p>Cena: od 50 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>Přívodní kabeláž</li>
+        <li>1x nástěnná nabíjecí stanice 22kW s kabelem 6m</li>
+        <li>Jistící prvky</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>rozvody kabeláže</li>
+        <li>připojení ke stávající elektroinstalaci</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy</li>
+        <li>nastavení zařízení</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>Nabíjení elektromobilů s bezpečnostními prvky, které zabraňují zkratu, přetížení, nebo přepětí.</li>
+        <li>Možnost nastavení nabíjecích intervalů a propojení s FVE.</li>
+        <li>Řízení nabíjení přes aplikaci.</li>
+      </Fragment>
+    </Offer>
+    <Offer duration="1 den" offer="171">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/wallbox-multi-431x238.webp"
+        retina="/img/typove-realizace/wallbox-multi-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">WallBox 2x22kW stojanový</h3>
+        <p>Cena: od 110 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>Přívodní kabeláž</li>
+        <li>1x nástěnná nabíjecí stanice 2x 22kW s kabelem 6m</li>
+        <li>Jistící prvky</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>rozvody kabeláže</li>
+        <li>připojení ke stávající elektroinstalaci</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy</li>
+        <li>nastavení zařízení</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>Nabíjení elektromobilů s bezpečnostními prvky, které zabraňují zkratu, přetížení, nebo přepětí.</li>
+        <li>Možnost nastavení nabíjecích intervalů a propojení s FVE.</li>
+        <li>Řízení nabíjení přes aplikaci.</li>
+      </Fragment>
+    </Offer>
+    <Offer duration="4 dny" offer="168">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/mala-skola-431x238.webp"
+        retina="/img/typove-realizace/mala-skola-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">FVE 10kWp</h3>
+        <p>Cena: od 750 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>konstrukce</li>
+        <li>fotovoltaické panely</li>
+        <li>střídač (měnič)</li>
+        <li>bateriové uložiště&nbsp;</li>
+        <li>montážní materiál včetně rozvaděčů</li>
+        <li>kabeláže a ochranných prvků</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>rozvody kabeláže</li>
+        <li>připojení ke stávající elektroinstalaci</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy</li>
+        <li>nastavení zařízení</li>
+        <li>dokumentace a revize&nbsp;</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>snížení nákladů na elektřinu a zvýšení energetické nezávislosti</li>
+        <li>ukládání energie</li>
+        <li>dobíjení elektromobilů</li>
+      </Fragment>
+    </Offer>
+    <Offer duration="7 dnů" offer="169">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/mesto-urad-431x238.webp"
+        retina="/img/typove-realizace/mesto-urad-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">FVE 20kWp</h3>
+        <p>Cena: od 1 000 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>konstrukce</li>
+        <li>fotovoltaické panely</li>
+        <li>střídač (měnič)</li>
+        <li>bateriové uložiště</li>
+        <li>montážní materiál včetně rozvaděčů</li>
+        <li>kabeláže a ochranných prvků</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>rozvody kabeláže</li>
+        <li>připojení ke stávající elektroinstalaci</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy</li>
+        <li>nastavení zařízení</li>
+        <li>dokumentace a revize&nbsp;</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>snížení nákladů na elektřinu a zvýšení energetické nezávislosti</li>
+        <li>ukládání energie</li>
+        <li>dobíjení elektromobilů</li>
+      </Fragment>
+    </Offer>
+    <Offer duration="dle náročnosti" offer="170">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/sport-hala-431x238.webp"
+        retina="/img/typove-realizace/sport-hala-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">FVE nad 50kWp</h3>
+        <p>Cena: individuální cena dle projektu</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>konstrukce</li>
+        <li>fotovoltaické panely</li>
+        <li>střídač (měnič)</li>
+        <li>bateriové uložiště</li>
+        <li>montážní materiál včetně rozvaděčů</li>
+        <li>kabeláže a ochranných prvků</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>rozvody kabeláže</li>
+        <li>připojení ke stávající elektroinstalaci</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy</li>
+        <li>nastavení zařízení</li>
+        <li>dokumentace a revize&nbsp;</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>snížení nákladů na elektřinu a zvýšení energetické nezávislosti</li>
+        <li>ukládání energie</li>
+        <li>dobíjení elektromobilů</li>
+      </Fragment>
+    </Offer>
+  </Showcase>
+  <ContactModal offer />
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli mít připraveno před realizací + FAQ</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question="Krátké zamyšlení před investicí do FVE" open>
+              <ul>
+                <li>
+                  <p>
+                    ✅ <strong>Jakou FVE požadujete?</strong> Síťová (on-grid), Ostrovní (off-grid), Hybridní FVE nebo
+                    s&nbsp;akumulací do&nbsp;vody?✅&nbsp;
+                    <strong>Máme vhodnou orientaci střechy pro solární panely?</strong> Správná orientace a&nbsp;sklon
+                    střechy zajišťují maximální efektivitu výroby elektřiny.
+                    <br />✅ <strong>Máme dostatečné místo pro měnič (střídač) a&nbsp;bateriové uložiště?</strong> Pro
+                    bezpečný provoz je&nbsp;potřeba vyhradit odpovídající prostor.
+                    <br />✅ <strong>Jaká je&nbsp;průměrná spotřeba veřejné budovy?</strong> Znalost spotřeby (škola,
+                    školka, obecní úřad) pomůže správně dimenzovat systém.
+                    <br />
+                    <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px;">✅ </span>
+                    <strong>Budete chtít čerpat dotace a&nbsp;splníte podmínky čerpání?</strong>
+                    <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px;">
+                      {' '}
+                      Rádi vám poradíme s&nbsp;dostupnými programy podpory pro města a&nbsp;školy.
+                    </span>
+                  </p>
+                </li>
+              </ul>
+            </FaqItem>
+            <FaqItem number="2" question={"Často se nás radní a ředitelé ptají\u00a0"}>
+              <p class="">
+                <strong>✅ Jaké budovy mohou mít FVE?</strong> Školy, radnice, úřady, knihovny a&nbsp;další veřejné
+                objekty. FVE může být instalována i&nbsp;na&nbsp;sportovní haly a&nbsp;nemocnice.
+                <br />
+                <strong>✅ Jak lze využít dotace?</strong> Města a&nbsp;školy mohou čerpat dotační programy z&nbsp;EU
+                i&nbsp;ČR. Podmínky dotačních programů se&nbsp;mohou lišit dle aktuálních výzev.
+                <br />
+                <strong>✅ Lze FVE propojit s&nbsp;bateriemi?</strong> Ano, což&nbsp;umožní využití energie i&nbsp;mimo
+                špičku. Tento systém zvyšuje energetickou nezávislost budovy.
+                <br />
+                <strong>✅ Může škola nabízet nabíjení veřejnosti?</strong> Ano, je&nbsp;možné integrovat veřejné
+                nabíjecí stanice. To&nbsp;může přinést dodatečné příjmy pro školu.
+                <br />
+                <strong>✅ Lze FVE rozšířit v&nbsp;budoucnu?</strong> Ano, systém lze škálovat podle budoucích potřeb.
+                Přidání dalších panelů nebo baterií je&nbsp;možné dle požadavků uživatele.
+                <br />
+                <strong>✅ Kdo se&nbsp;stará o&nbsp;údržbu?</strong> Nabízíme servis a&nbsp;pravidelné revize systému.
+                Údržba zahrnuje kontrolu výkonu a&nbsp;čištění panelů.
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question="Základní otázky před výběrem wallboxu">
+              <p>
+                ✅ <strong>Jaký nabíjecí výkon je&nbsp;vhodný pro školu nebo obec?</strong>
+                <br />
+                Zvažte počet elektromobilů ve&nbsp;vašem vozovém parku a&nbsp;dostupnou kapacitu elektrické přípojky.
+                Běžné wallboxy nabízejí výkon od&nbsp;3,7&nbsp;kW do&nbsp;22&nbsp;kW – čím vyšší výkon, tím rychlejší
+                nabíjení, což&nbsp;může být klíčové pro služební vozy nebo školní autobusy na&nbsp;elektrický pohon.
+                <br />✅ <strong>Má elektroinstalace dostatečnou kapacitu?</strong>
+                <br />
+                Je hlavní jistič a&nbsp;elektroinstalace školy či&nbsp;obecního úřadu dimenzována na&nbsp;připojení
+                wallboxu? V&nbsp;některých případech může být nutná úprava rozvodů nebo instalace přepěťové ochrany,
+                aby&nbsp;bylo nabíjení bezpečné a&nbsp;stabilní.
+                <br />✅ <strong>Chceme propojit wallbox s&nbsp;fotovoltaikou?</strong>
+                <br />
+                Pokud má škola nebo obec vlastní fotovoltaickou elektrárnu (FVE) nebo ji plánuje, vyplatí
+                se&nbsp;investovat do&nbsp;chytrého wallboxu, který&nbsp;dokáže efektivně využívat přebytky solární
+                energie pro nabíjení elektromobilů, čímž se&nbsp;sníží provozní náklady.
+                <br />✅ <strong>Plánujeme v&nbsp;budoucnu rozšíření elektromobility?</strong>
+                <br />
+                Pokud škola nebo obec plánuje v&nbsp;budoucnu pořídit další elektromobily, je&nbsp;vhodné zvolit duální
+                wallbox nebo model, který&nbsp;umožňuje snadné rozšíření systému. To&nbsp;zajistí, že&nbsp;bude
+                infrastruktura připravena na&nbsp;rostoucí potřeby.
+              </p>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Až 50 % FVE
+              <br /> na dotace
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              Programy jako <strong>Modernizační fond</strong> nebo <strong>OPŽP</strong> mohou uhradit až{' '}
+              <strong>50 % nákladů</strong> na&nbsp;pořízení FVE a&nbsp;nabíjecích stanic.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Návratnost <br />
+              6-10let
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              Díky úsporám a&nbsp;dotacím se&nbsp;investice do&nbsp;FVE a&nbsp;wallboxů obvykle vrátí za&nbsp;
+              <strong>6–10 let</strong>, poté už přináší jen úspory.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Ušetříte 30% <br />
+              na V.O.
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              Solární systémy lze využít i&nbsp;pro veřejné osvětlení, což&nbsp;může přinést až{' '}
+              <strong>30% úsporu</strong> na&nbsp;provozních nákladech.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váše systémy můžeme servisně pečovat&nbsp;</li>
+                    <li>Pravidelnými kontrolami předcházíte poruchám a&nbsp;prodlužujete životnost systémů</li>
+                    <li>Nabízíme i&nbsp;službu okamžité “výměny kus za&nbsp;kus” = žádné čekání&nbsp;</li>
+                    <li>Servisní smlouva pro kompletní správu objektů s&nbsp;garancí výjezdu</li>
+                    <li>Jsme vždy k&nbsp;dispozici - stačí nám zavolat!</li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/fotovoltaika-a-wallbox/fve-montaz-zluta-1475x800.jpg"
+      src="/img/realizace/fotovoltaika-a-wallbox/fve-montaz-zluta-1144x640.webp"
+      width="572"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/fotovoltaika-a-wallbox/fve-ctyrkola-vymena-960x800.jpg"
+      src="/img/realizace/fotovoltaika-a-wallbox/fve-ctyrkola-vymena-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/fotovoltaika-a-wallbox/fve-revize-900x800.jpg"
+      src="/img/realizace/fotovoltaika-a-wallbox/fve-revize-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/fotovoltaika-a-wallbox/fve-strecha-1280x800.jpg"
+      src="/img/realizace/fotovoltaika-a-wallbox/fve-strecha-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/fotovoltaika-a-wallbox/fve-v-pozadi-1280x800.jpg"
+      src="/img/realizace/fotovoltaika-a-wallbox/fve-v-pozadi-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/fotovoltaika-a-wallbox/skoda-iv-960x800.jpg"
+      src="/img/realizace/fotovoltaika-a-wallbox/skoda-iv-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/fotovoltaika-a-wallbox/fve-strecha2-1280x800.jpg"
+      src="/img/realizace/fotovoltaika-a-wallbox/fve-strecha2-853x640.webp"
+      width="426"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

@@ -1,0 +1,749 @@
+---
+import ContactModal from '@/components/ContactModal.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Offer from '@/components/Offer.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import schema from '@/data/schema/smarthome-firmy.json';
+---
+
+<Site
+  title="Automatizace budov a Smart Office"
+  description="Chytré řízení firemních budov – automatizace osvětlení, vytápění, přístupů a technologií. Vyšší komfort, bezpečnost i úspora energií."
+  schema={schema}
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Chytré řízení budov</strong> pro&nbsp;firmy a&nbsp;podnikatele
+            </h1>
+            <p>
+              Chytrá elektroinstalace Loxone pro firmy znamená komfort, bezpečí a&nbsp;úspory. &nbsp;
+              <br />
+              Automatizujte osvětlení, vytápění, žaluzie i&nbsp;audiovizuální systémy – odkudkoli a&nbsp;bez starostí.
+              &nbsp;
+              <br />
+              Jsme elektrikáři současnosti i&nbsp;budoucnosti – přiveďte svou firmu do&nbsp;nové éry díky nám.
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/smarthome-343x343.webp"
+              retina="/img/erby/smarthome-682x682.webp"
+              width="343"
+              height="343"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/firmy-430x286.webp"
+            retina="/img/sluzby-uvod/firmy-816x544.webp"
+            width="430"
+            height="287"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ostatni/text-block-sample-1-440x453.webp"
+                retina="/img/ostatni/text-block-sample-1-880x907.webp"
+                width="440"
+                height="454"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/text-block-sample-2-359x480.webp"
+                retina="/img/ocekavejte-1/text-block-sample-2-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/smarthome-2.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>
+                  Kompletní realizace od&nbsp;návrhu až po&nbsp;instalaci a&nbsp;plnou integraci do&nbsp;firemního
+                  provozu
+                </li>
+                <li>Odbornost a&nbsp;nadšení pro nejmodernější technologie</li>
+                <li>Profesionální instalace s&nbsp;úklidem včetně zaškolení&nbsp;</li>
+                <li>Precizní provedení s&nbsp;ohledem na&nbsp;design, funkčnost a&nbsp;efektivitu&nbsp;</li>
+                <li>Spolehlivý záruční i&nbsp;pozáruční servis&nbsp;</li>
+                <li>Záruka až na&nbsp;3 roky&nbsp;&nbsp;</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p class="">
+          Instalujeme osvědčené a&nbsp;spolehlivé řešení od&nbsp;rakouského výrobce LOXONE, lídra v&nbsp;oblasti chytré
+          automatizace budov.&nbsp;
+          <br />
+          <br />
+          Zároveň nabízíme alternativu- značku TapHome.&nbsp;
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/loxone-162x54.webp"
+                retina="/img/znacky/loxone-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce chytré automatizace budov</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Centrální řízení firemních prostor</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Všechny klíčové systémy budovy jsou propojené a&nbsp;řízené z&nbsp;jednoho místa – počítače, tabletu
+                nebo mobilu. Případně se&nbsp;řídí automatizací. To&nbsp;znamená méně starostí a&nbsp;efektivnější
+                správu. Ušetříte čas i&nbsp;náklady.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Automatizace osvětlení, vytápění a chlazení</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Kanceláře se&nbsp;přizpůsobí pracovní době a&nbsp;potřebám zaměstnanců. Různé scénáře umožňují ideální
+                podmínky pro produktivitu, prezentace nebo odpočinek. Automatizace může snížit provozní náklady až
+                o&nbsp;30 %.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Chytré rolety a žaluzie</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Automatické nastavení podle intenzity slunečního svitu nebo času zajišťuje optimální komfort
+                a&nbsp;úspory energií. Regulace denního světla navíc přispívá k&nbsp;lepší pracovní výkonnosti
+                zaměstnanců.
+              </p>
+              <p>&nbsp;</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Monitoring spotřeby energie</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Sledujte v&nbsp;reálném čase, kde&nbsp;a&nbsp;kolik energie spotřebováváte a&nbsp;optimalizujte provozní
+                náklady. Pokročilý power management umožňuje inteligentní řízení spotřeby a&nbsp;zamezuje zbytečnému
+                plýtvání.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Snadný vstup a řízení přístupů</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Konec ztraceným klíčům a&nbsp;přístupovým kartám. Otevřete si bránu, kancelář nebo sklad přes mobilní
+                aplikaci, PIN kód nebo otisk prstu. Přístupová práva lze snadno nastavit pro zaměstnance
+                i&nbsp;návštěvy.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Integrované zabezpečení firemních prostor</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Kamery, senzory pohybu a&nbsp;kouře zajišťují nepřetržitou ochranu objektu. Přes aplikaci máte přehled
+                o&nbsp;dění ve&nbsp;firmě a&nbsp;můžete rychle reagovat. V&nbsp;případě incidentu systém automaticky
+                informuje odpovědné osoby.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Přepnutí pracovního a nočního režimu</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Po skončení pracovní doby systém snižuje spotřebu energie, zamyká přístupové body a&nbsp;aktivuje
+                alarmy. Ráno naopak zajistí optimální teplotu, osvětlení a&nbsp;přípravu prostor pro bezproblémový
+                začátek pracovního dne.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Digitální recepce a návštěvní systém</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Moderní digitální recepce umožňuje automatickou evidenci návštěvníků, jejich identifikaci a&nbsp;přístup
+                do&nbsp;vybraných prostor. To&nbsp;zlepšuje bezpečnost a&nbsp;zjednodušuje správu návštěv
+                v&nbsp;kancelářských budovách.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Profesionální přístup s láskou k elektro řemeslu</h6>
+            <p class="">
+              Celý váš projekt uchopíme do&nbsp;rukou jako by&nbsp;byl náš vlastní. Vše s&nbsp;maximální péči,
+              transparetností a&nbsp;přátelským jednáním. Práce nás baví a&nbsp;chytré řízení budovy je&nbsp;vždy nová
+              výzva.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Individuální přístup a řešení na míru</h6>
+            <p>
+              Každá budova i&nbsp;každá firma má jiné potřeby, a&nbsp;proto navrhujeme chytrá řešení přesně podle vašich
+              požadavků. Analyzujeme váš provoz, pracovní prostředí i&nbsp;energetické nároky, abychom vytvořili systém,
+              který&nbsp;zvýší efektivitu a&nbsp;sníží náklady.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Kompletní servis od A do Z</h6>
+            <p class="">
+              Od Alarmu po&nbsp;Žárovku. O&nbsp;nic se&nbsp;nemusíte starat, stačí nám zavolat. Máme servisní oddělení,
+              které&nbsp;je&nbsp;připraveno plnit vaše přání i&nbsp;servisní potřeby. Víme jak to&nbsp;chodí - vždy
+              se&nbsp;najde důvod něco vylepšít a&nbsp;rozšířit.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Pracujeme rychle a dbáme na kvalitu</h6>
+            <p class="">
+              Vaše firma si zaslouží jen to&nbsp;nejlepší. A&nbsp;právě proto jsme tady my – specialisté na&nbsp;chytré
+              technologie, bezpečnostní systémy a&nbsp;moderní elektroinstalace. Poskytujeme rychlou
+              a&nbsp;profesionální instalaci s&nbsp;minimálním narušením provozu.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Showcase offers>
+    <Offer duration="14 dnů" offer="197">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/kavarna-431x238.webp"
+        retina="/img/typove-realizace/kavarna-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Chytrá restaurace či kavárna</h3>
+        <p>Cena: od 180 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>kabeláž</li>
+        <li>rozvaděč včetně výzbroje</li>
+        <li>zásuvky a vypínače</li>
+        <li>světla kanceláře</li>
+        <li>drobné el.spotřebiče</li>
+        <li>prvky LOXONE</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>projektová dokumentace</li>
+        <li>přípojka do budovy</li>
+        <li>rozvržení chytré elektroinstalace</li>
+        <li>rozvody kabeláže pro zásuvky, osvětlení a technologie</li>
+        <li>úklid po kabeláži</li>
+        <li>kompletace rozvaděče</li>
+        <li>osazení zásuvek</li>
+        <li>světel a spotřebičů</li>
+        <li>konfigurace automatizací v miniserveru</li>
+        <li>uzemnění</li>
+        <li>výchozí revize</li>
+        <li>popis rozvaděče s infografikou na míru</li>
+        <li>dokumentace rozvaděče</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>Spolehlivé a bezpečné napájení elektrických zařízení a osvětlení.</li>
+        <li>Automatické řízení: klimatizace, osvětlení, multimédia a stínění.</li>
+      </Fragment>
+    </Offer>
+    <Offer duration="21 dnů" offer="196">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/mini-firma2-431x238.webp"
+        retina="/img/typove-realizace/mini-firma2-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Chytrá kancelář do 200m2</h3>
+        <p>Cena: od 350 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>kabeláž</li>
+        <li>rozvaděč včetně výzbroje</li>
+        <li>zásuvky a vypínače</li>
+        <li>světla kanceláře</li>
+        <li>drobné el.spotřebiče</li>
+        <li>prvky LOXONE</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>projektová dokumentace</li>
+        <li>přípojka do budovy</li>
+        <li>rozvržení chytré elektroinstalace</li>
+        <li>rozvody kabeláže pro zásuvky</li>
+        <li>osvětlení a technologie</li>
+        <li>úklid po kabeláži</li>
+        <li>kompletace rozvaděče</li>
+        <li>osazení zásuvek</li>
+        <li>světel a spotřebičů</li>
+        <li>konfigurace automatizací v miniserveru</li>
+        <li>uzemnění</li>
+        <li>výchozí revize</li>
+        <li>popis rozvaděče s infografikou na míru</li>
+        <li>dokumentace rozvaděče</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>spolehlivé a bezpečné napájení elektrických zařízení a osvětlení</li>
+        <li>
+          Automatické řízení: klimatizace, topení, ventilace/rekuperace, spínání zásuvek, stínění, osvětlení,
+          elektromobility a energetického managementu
+        </li>
+      </Fragment>
+    </Offer>
+    <Offer duration="35 dnů" offer="195">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/stedni-firma2-431x238.webp"
+        retina="/img/typove-realizace/stedni-firma2-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Chytrá firma a sklady</h3>
+        <p>Cena: od 750 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>kabeláž</li>
+        <li>rozvaděč včetně výzbroje</li>
+        <li>zásuvky a vypínače</li>
+        <li>světla kanceláře</li>
+        <li>drobné el.spotřebiče</li>
+        <li>prvky LOXONE</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>projektová dokumentace</li>
+        <li>přípojka do budovy</li>
+        <li>rozvržení chytré elektroinstalace</li>
+        <li>rozvody kabeláže pro zásuvky, osvětlení a technologie</li>
+        <li>úklid po kabeláži</li>
+        <li>kompletace rozvaděče</li>
+        <li>osazení zásuvek</li>
+        <li>světel a spotřebičů</li>
+        <li>konfigurace automatizací v miniserveru</li>
+        <li>uzemnění</li>
+        <li>výchozí revize</li>
+        <li>popis rozvaděče s infografikou na míru</li>
+        <li>dokumentace rozvaděče</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>spolehlivé a bezpečné napájení elektrických zařízení a osvětlení.</li>
+        <li>
+          Automatické řízení: přístupu do kanceláří , multimédií, fotovoltaiky, klimatizace, topení,
+          ventilace/rekuperace, spínání zásuvek, stínění, osvětlení, elektromobility a energetického managementu.
+        </li>
+        <li>Detekce přítomnosti, požáru nebo zaplavení. Bezpečné řízení přístupu do budovy</li>
+      </Fragment>
+    </Offer>
+  </Showcase>
+  <ContactModal offer />
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli mít připraveno před realizací + FAQ</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question={"Projekt a půdorys objektu, základní představu\u00a0"} open>
+              <ul>
+                <li>
+                  ✅ <strong>Plány budovy</strong> – připravte si půdorysy s&nbsp;rozmístěním zásuvek, vypínačů,
+                  osvětlení a&nbsp;dalších prvků.
+                </li>
+                <li>
+                  ✅ <strong>Projektová dokumentace elektroinstace</strong> – každá elektroinstalace musí mít
+                  dokumentaci, pokud ji nemáte rádi vám ji zajistíme dle platných norem a&nbsp;legislativy.
+                  <br />✅ <strong>Požadavky na&nbsp;automatizaci</strong> – sepište si co&nbsp;chcete ovládat
+                  (osvětlení, vytápění, zabezpečení, žaluzie, multimédia, rekuperaci, klimatizace, venkovní osvětlení
+                  a&nbsp;další spotřebiče).
+                </li>
+                <li>
+                  ✅ <strong>Energetická efektivita</strong> – zamyslete se&nbsp;nad&nbsp;možnostmi úspor energie, FVE,
+                  Wallbox a&nbsp;monitoring spotřeby.
+                  <br />✅ <strong>Ovládání a&nbsp;přístup</strong> – rozmyslete si, zda preferujete ovládání přes
+                  mobil, hlasové asistenty, dotykové panely nebo kombinaci.
+                </li>
+                <li>
+                  ✅ <strong>Budoucí rozšíření</strong> – přemýšlejte o&nbsp;možnosti rozšíření systému v&nbsp;dalších
+                  fázích růstu objektu či&nbsp;firmy.
+                </li>
+                <li>
+                  ✅ <strong>Rozpočet a&nbsp;očekávání</strong> – mějte představu o&nbsp;rozpočtu a&nbsp;prioritách,
+                  abychom mohli navrhnout ideální řešení.
+                </li>
+              </ul>
+            </FaqItem>
+            <FaqItem number="2" question="Nejčastější otázky v oblasti chytré automatizace firem:">
+              <ul>
+                <li>
+                  <p>
+                    ✅{' '}
+                    <strong>
+                      Lze propojit chytrou automatizaci s&nbsp;naším stávajícím systémem? <br />
+                    </strong>
+                    Ano, většinu chytrých technologií lze integrovat s&nbsp;existujícími systémy. Pomůžeme
+                    s&nbsp;analýzou a&nbsp;návrhem.
+                    <br />
+                    ✅&nbsp;
+                    <strong>
+                      Jaká je&nbsp;návratnost investice do&nbsp;chytré automatizace?
+                      <br />
+                    </strong>
+                    Firmy obvykle dosahují úspor 20–30 % na&nbsp;energiích, efektivnější správy budovy a&nbsp;vyšší
+                    bezpečnosti, což&nbsp;zkracuje návratnost investice na&nbsp;několik let.
+                    <br />✅{' '}
+                    <strong>
+                      Jak probíhá instalace chytrého systému?
+                      <br />
+                    </strong>
+                    Nejprve provedeme analýzu potřeb, připravíme návrh, zajistíme instalaci kabeláží, rozvaděčů
+                    a&nbsp;koncových prvků. Poté nastavíme systém dle vašich požadavků. Vše s&nbsp;minimálním narušením
+                    provozu firmy.
+                    <br />✅{' '}
+                    <strong>
+                      Je možné chytré prvky rozšířit v&nbsp;budoucnu? <br />
+                    </strong>
+                    Ano, systémy navrhujeme tak, aby&nbsp;bylo možné je&nbsp;v&nbsp;budoucnu snadno rozšířit
+                    o&nbsp;další funkce nebo nové technologie. S&nbsp;tím souvisí dostatečné nadimenzování kabeláže
+                    i&nbsp;samotného rozvaděče.&nbsp;
+                  </p>
+                </li>
+              </ul>
+            </FaqItem>
+            <FaqItem number="3" question={"Dále se často firmy zajímají a ptají na tyto otázky :\u00a0"}>
+              <ul>
+                <li>
+                  <p>
+                    ✅ <strong>Jak se&nbsp;chytrá automatizace ovládá?</strong>
+                    <br />
+                    Ovládání probíhá přes mobilní aplikaci, počítač, dotykové panely nebo hlasové asistenty - podle
+                    preferencí.
+                    <br />✅ <strong>Co když&nbsp;dojde k&nbsp;výpadku internetu nebo elektřiny?</strong>
+                    <br />
+                    Systémy jsou navrženy tak, aby&nbsp;fungovaly i&nbsp;při&nbsp;výpadcích. Klíčové prvky mohou být
+                    zálohovány UPS či&nbsp;záložní baterií pro světla a&nbsp;nouzový režim celého systému nebo jiným
+                    bateriovým zdrojem.
+                    <br />✅ <strong>Jaké jsou možnosti zabezpečení přístupu do&nbsp;budovy?</strong>
+                    <br />
+                    Nabízíme řešení na&nbsp;bázi PIN kódů, biometrie (otisk prstu, rozpoznání obličeje) nebo RFID karet,
+                    včetně vzdálené správy přístupů. V&nbsp;systému si lze upravovat přístupové práva uživatelů
+                    (zaměstnanců, majitelů, údržby)
+                    <br />
+                    ✅&nbsp;<strong>Poskytujete servis a&nbsp;technickou podporu?</strong>
+                    <br />
+                    Ano, nabízíme prémiový pravidelný servis, vzdálenou podporu i&nbsp;možnosti rozšířených záruk pro
+                    dlouhodobou spolehlivost námi dodávaných systému.
+                  </p>
+                  <p>&nbsp;</p>
+                </li>
+              </ul>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              1 -2 % z ceny <br /> budovy
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              Náklady na&nbsp;technologie inteligentních budov, které&nbsp;tvoří 1–2 % z&nbsp;celkových nákladů
+              na&nbsp;stavbu, se&nbsp;obvykle vrátí během několika let díky významným úsporám energie.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Zvýšení komfortu <br />a produktivity
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              Automatizace osvětlení, vytápění a&nbsp;ventilace vytváří příjemnější pracovní prostředí, což&nbsp;může
+              vést ke&nbsp;zvýšení produktivity zaměstnanců.
+            </p>
+            <div class="relative inline-flex items-center">&nbsp;</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Ušetříte na
+              <br /> energiích
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              Komerční budovy s&nbsp;vysokou úrovní automatizace spotřebují přibližně o&nbsp;30 % méně tepelné energie
+              a&nbsp;až o&nbsp;13 % méně elektřiny.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váš systém budeme servisně pečovat</li>
+                    <li>
+                      Garance výjezdní doby dle sjednané servisní smlouvy
+                      <br />
+                      Pravidelnými kontrolami odhalíme a&nbsp;vyřešíme případné potíže včas&nbsp;
+                    </li>
+                    <li>
+                      Nabízíme i&nbsp;službu okamžité “výměny kus za&nbsp;kus” = zkrácuje dobu reklamací
+                      <br />
+                      Jsme vždy k&nbsp;dispozici na&nbsp;telefonu se&nbsp;službou 24/7 a&nbsp;jsme ochotní&nbsp;
+                      <br />
+                      Každý náš klient - je&nbsp;VIP klient !&nbsp;
+                    </li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/elektro-porada-4-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/elektro-porada-4-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/smarthome/ipad-kontrola-1200x800.jpg"
+      src="/img/realizace/smarthome/ipad-kontrola-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/rozvadec-rd-big-960x800.jpg"
+      src="/img/realizace/elektroinstalace/rozvadec-rd-big-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/smarthome/loxone-rozvadec-3024x1512.jpg"
+      src="/img/realizace/smarthome/loxone-rozvadec-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/smarthome/loxone-mensi-3024x1512.jpg"
+      src="/img/realizace/smarthome/loxone-mensi-480x640.webp"
+      width="240"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

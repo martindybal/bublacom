@@ -1,0 +1,524 @@
+---
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import schema from '@/data/schema/tv-satelitni-rozvody-firmy.json';
+---
+
+<Site
+  title="TV a satelitní rozvody pro firmy a hotely"
+  description="Instalace televizních a satelitních rozvodů pro hotely, kanceláře, provozovny a další komerční objekty. Kvalitní signál a profesionální servis."
+  schema={schema}
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>TV a&nbsp;satelitní rozvody</strong> pro&nbsp;firmy a&nbsp;podnikatele
+            </h1>
+            <p>
+              <strong>
+                Perfektní TV a&nbsp;SAT řešení pro vaši firmu!
+                <br />
+              </strong>
+              Spolehlivý příjem, špičková kvalita a&nbsp;profesionální instalace. Ať už potřebujete IPTV pro hotel,
+              satelitní kanály pro restauraci nebo informační obrazovky do&nbsp;kanceláří, navrhneme pro vás řešení
+              na&nbsp;míru.
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/saletit-tv-1-343x371.webp"
+              retina="/img/erby/saletit-tv-1-682x738.webp"
+              width="343"
+              height="371"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/firmy-430x286.webp"
+            retina="/img/sluzby-uvod/firmy-816x544.webp"
+            width="430"
+            height="287"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ocekavejte-2/ocekavejte-tvsat-2-440x440.webp"
+                retina="/img/ocekavejte-2/ocekavejte-tvsat-2-880x880.webp"
+                width="440"
+                height="440"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/bubla1-359x480.webp"
+                retina="/img/ocekavejte-1/bubla1-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/tv-a-satelit-2.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Řešení na&nbsp;klíč od&nbsp;návrhu až po&nbsp;kompletní montáž</li>
+                <li>Úklid po&nbsp;montáži a&nbsp;zaškolení obsluhy</li>
+                <li>Spolehlivost, kterou firemním zákazníkům dodáváme již řadu let</li>
+                <li>Prémiový záruční i&nbsp;pozáruční servis</li>
+                <li>Servisní smlouvu a&nbsp;pravidelné kontroly</li>
+                <li>Až 3letou záruku</li>
+                <li>&nbsp;</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p>
+          Specializujeme se&nbsp;na&nbsp;instalaci rozvodů a&nbsp;aktivních prvků pro televizní a&nbsp;satelitní systémy
+          Fuba, Emme Esse, ALCAD.
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/fuba-162x54.webp"
+                retina="/img/znacky/fuba-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/emme-esse-162x54.webp"
+                retina="/img/znacky/emme-esse-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/alcad-162x54.webp"
+                retina="/img/znacky/alcad-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce TV a&nbsp;SAT systémů</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Stabilní a čistý signál&nbsp;</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Klíčové pro čekárny, recepce a&nbsp;kanceláře, kde&nbsp;televize poskytuje zábavu, informace nebo
+                zkracuje čekací dobu klientů.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Flexibilita i spolehlivost&nbsp;</h3>
+              <div class="service-box__list"></div>
+              <p>Možnost snadného přidání dalších televizních bodů podle růstu firmy nebo rozšíření provozu.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Hybridní technologie</h3>
+              <div class="service-box__list"></div>
+              <p>Užitečná je&nbsp;kombinace pozemního, satelitního i&nbsp;internetového vysílání.&nbsp;&nbsp;</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Firemní školení a info</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Možnost využití televizního vysílání pro vzdělávací videa, online workshopy nebo školení zaměstnanců.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Reklamní kanály pro hotely</h3>
+              <div class="service-box__list"></div>
+              <p>Možnost vytvoření interního kanálu pro reklamu, firemní komunikaci nebo zákaznické informace.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">IP TV (Bez koaxů)&nbsp;</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Zvyšuje se&nbsp;obliba streamovacích služeb. Pokud plánujete mít TV pouze přes internet, tak datový
+                kabel chystáme automaticky.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme šetrní k zásahu do nemovitostí</h6>
+            <p class="">
+              Každou trasu pečlivě plánujeme tak, aby&nbsp;byla efektivní, nenápadná a&nbsp;respektovala design vašeho
+              objektu. Instalaci provádíme precizně a&nbsp;s&nbsp;ohledem na&nbsp;spolehlivost i&nbsp;estetiku.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Každý systém je unikátní a šitý na míru</h6>
+            <p class="">
+              Každá firma má specifické potřeby, proto navrhujeme televizní systémy s&nbsp;ohledem na&nbsp;stabilitu
+              a&nbsp;bezproblémový provoz. Nabízíme unikátní řešení, protože každý projekt je&nbsp;originál.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>S námi od Alarmu po Žárovku</h6>
+            <p class="">
+              Víme, jak náročné je&nbsp;řídit svůj byznys – proto nabízíme dlouhodobou spolupráci nejen v&nbsp;oblasti
+              zabezpečení objektů. S&nbsp;námi máte silnoproud, slaboproud a&nbsp;IT pod&nbsp;jednou střechou. Šetříte
+              váš čas i&nbsp;prostředky.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Exklusivní servis</h6>
+            <p class="">
+              Vaše pohodlí a&nbsp;spokojenost jsou pro nás klíčové. Proto jsme vám v&nbsp;každé oblasti našich služeb
+              vždy k&nbsp;dizpozici. Každý klient je&nbsp;pro nás VIP.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli mít připraveno před realizací + FAQ</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question="Několik klíčových otázek a bodů" open>
+              <p>
+                ✅ <strong>Technická dokumentace</strong> – plán rozvodů, umístění zásuvek a&nbsp;TV, zázemí aktivních
+                prvků
+              </p>
+              <p>
+                ✅ <strong>Požadavky na&nbsp;systém</strong> – počet přípojek, preferované technologie (IPTV, společná
+                anténa, satelit).
+              </p>
+              <p>
+                ✅ <strong>Koordinace s&nbsp;dalšími technologiemi</strong> – ideální je&nbsp;sladit instalaci
+                s&nbsp;elektroinstalací nebo zabezpečením objektů.
+              </p>
+              <p class="">
+                <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                  &nbsp;
+                </span>
+              </p>
+            </FaqItem>
+            <FaqItem number="2" question="Jakou anténu a kam ji dáme">
+              <p class="">
+                <strong>✅ Vyberte místo pro umístění antén</strong> s&nbsp;ohledem na&nbsp;signál a&nbsp;vzhled budovy
+                - s&nbsp;detaily vám pomůžeme.&nbsp;
+                <br />
+                <strong>✅ </strong>Chcete mít <strong>stožár na&nbsp;střeše</strong> nebo montáž na&nbsp;výložník.{' '}
+                <br />
+                <strong>✅ </strong>Myslete taky na&nbsp;to, že&nbsp;bude nutné stožár propojit
+                s&nbsp;hromosvodem.&nbsp;
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question="Jaké výhody má IPTV pro hotely, restaurace nebo wellness centra?">
+              <ul>
+                <li>
+                  <strong>✅ </strong>Možnost vlastního obsahu, tematických kanálů, reklamy nebo interaktivního menu pro
+                  hosty.
+                </li>
+                <li>IPTV umožňuje centrální správu obsahu a&nbsp;blokování nevhodných kanálů.</li>
+              </ul>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Investice <br />
+              pro fitcentra&nbsp;
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              Multifunkční televizní sítě ve&nbsp;wellness a&nbsp;fitness centrech prodlužují dobu setrvání klientů
+              v&nbsp;podniku až o&nbsp;30 %.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              IPTV je
+              <br /> budoucnost&nbsp;
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              Stále více firem přechází z&nbsp;tradičního satelitního a&nbsp;DVB-T vysílání <strong>na IPTV</strong>,
+              které&nbsp;umožňuje personalizovaný obsah a&nbsp;interaktivní funkce.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Ušetříte
+              <br />
+              80% nákladů&nbsp;
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              <strong>Interaktivní TV systémy v&nbsp;hotelích</strong> mohou snížit náklady na&nbsp;tištěné materiály
+              a&nbsp;provozní informace až o&nbsp;<strong>80 %</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váš systém můžeme servisně pečovat</li>
+                    <li>Snadné rozšíření rozvodů a&nbsp;systémů pro TV</li>
+                    <li>Možnost pravidelného servisu a&nbsp;kontrol</li>
+                    <li>Nabízíme i&nbsp;službu okamžité „výměny kus za&nbsp;kus“ = žádné 30denní lhůty</li>
+                    <li>Máte jiné značkové řešení? Poradíme si i&nbsp;s&nbsp;ním!</li>
+                    <li>&nbsp;</li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/tv-a-satelitni-rozvody/anteny-1200x800.jpg"
+      src="/img/realizace/tv-a-satelitni-rozvody/anteny-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/tv-a-satelitni-rozvody/zasuvka-levit-1920x960.jpg"
+      src="/img/realizace/tv-a-satelitni-rozvody/zasuvka-levit-1139x640.webp"
+      width="569"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/tv-a-satelitni-rozvody/ramecek-usazeni-1200x800.png"
+      src="/img/realizace/tv-a-satelitni-rozvody/ramecek-usazeni-956x640.webp"
+      width="478"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/tv-a-satelitni-rozvody/zasuvky-drevo-1024x768.jpg"
+      src="/img/realizace/tv-a-satelitni-rozvody/zasuvky-drevo-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/tv-a-satelitni-rozvody/zasuvky-1200x800.jpg"
+      src="/img/realizace/tv-a-satelitni-rozvody/zasuvky-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/tv-a-satelitni-rozvody/rack-bytovy-dum-768x800.jpg"
+      src="/img/realizace/tv-a-satelitni-rozvody/rack-bytovy-dum-480x640.webp"
+      width="240"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

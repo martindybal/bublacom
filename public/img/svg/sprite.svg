@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+    <defs>
+
+        <symbol fill="none" viewBox="0 0 18 32" id="icon-grey-arrow" xmlns="http://www.w3.org/2000/svg">
+        <path d="m2 30.002 14-14-14-14" stroke="#3D1F39" stroke-opacity=".24" stroke-width="2.4" stroke-linecap="square"/>
+        </symbol>
+
+        <symbol fill="none" viewBox="0 0 7 10" id="icon-arrow-right" xmlns="http://www.w3.org/2000/svg">
+        <path d="m2 8.502 3.5-3.5-3.5-3.5" stroke="currentColor" stroke-width="1.633" stroke-linecap="square"/>
+        </symbol>
+
+        <symbol fill="none" viewBox="0 0 22 20" id="icon-star" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10.596.4A.656.656 0 0 1 11.8.4l2.435 5.655c.095.22.303.371.542.393l6.13.569a.656.656 0 0 1 .372 1.145l-4.625 4.063a.656.656 0 0 0-.207.637l1.353 6.005a.656.656 0 0 1-.974.708l-5.293-3.143a.655.655 0 0 0-.67 0L5.57 19.575a.656.656 0 0 1-.974-.708l1.353-6.005a.656.656 0 0 0-.207-.637L1.118 8.162a.656.656 0 0 1 .372-1.145l6.13-.569a.656.656 0 0 0 .541-.393L10.596.4Z" fill="currentColor"/>
+        </symbol>
+
+        <symbol fill="none" viewBox="0 0 5 6" id="icon-arrow-sm" xmlns="http://www.w3.org/2000/svg">
+        <path d="M1.475.528 3.95 3.002 1.475 5.477" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+
+        <symbol fill="none" viewBox="0 0 20 20" id="icon-arrow-rounded" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="10" cy="10.002" r="10" fill="#10160F"/>
+        <path d="M5 9.502a.5.5 0 1 0 0 1v-1Zm9.354.854a.5.5 0 0 0 0-.707l-3.182-3.182a.5.5 0 0 0-.708.707l2.829 2.828-2.829 2.829a.5.5 0 1 0 .708.707l3.182-3.182ZM5 10.502h9v-1H5v1Z" fill="#fff"/>
+        </symbol>
+
+        <symbol fill="none" viewBox="0 0 20 20" id="icon-arrow-rounded2" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="10" cy="10.002" r="10" fill="#E9E1E8"/>
+        <path d="M5 9.502a.5.5 0 1 0 0 1v-1Zm9.354.854a.5.5 0 0 0 0-.707l-3.182-3.182a.5.5 0 0 0-.708.707l2.829 2.828-2.829 2.829a.5.5 0 1 0 .708.707l3.182-3.182ZM5 10.502h9v-1H5v1Z" fill="#3D1F39"/>
+        </symbol>
+
+        <symbol fill="none" viewBox="0 0 24 24" id="icon-hand" xmlns="http://www.w3.org/2000/svg">
+        <path d="m18.214 13.424-5.978 5.316a5 5 0 0 1-7.06-.413l-1.912-2.151a5 5 0 0 1-1.122-4.506L4.14 3.468a1.446 1.446 0 0 1 2.84.523L6.502 7.78l5.978-5.317a1.5 1.5 0 0 1 1.994 2.242L9.99 8.692m1.494-1.329L17.09 2.38a1.5 1.5 0 1 1 1.993 2.242L13.48 9.605m-.747.665 5.23-4.652a1.5 1.5 0 1 1 1.994 2.241l-5.23 4.652m-.748.665 3.363-2.99a1.5 1.5 0 1 1 1.993 2.241l-3.362 2.99m.734 3.79a2.5 2.5 0 0 0 2.5-2.5m-2 5.5a5 5 0 0 0 5-5" stroke="currentColor" stroke-opacity=".8" stroke-linejoin="round"/>
+        </symbol>
+
+        <symbol fill="none" viewBox="0 0 24 24" id="icon-phone" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4.697 1.787 2.842 3.642a5.151 5.151 0 0 0-1.047 5.774 25.755 25.755 0 0 0 12.79 12.789 5.151 5.151 0 0 0 5.773-1.047l1.855-1.855a1.548 1.548 0 0 0 0-2.19l-2.495-2.495a1.548 1.548 0 0 0-1.787-.29l-1.385.693a3.097 3.097 0 0 1-3.574-.58L9.56 11.027a3.096 3.096 0 0 1-.58-3.574l.692-1.385a1.548 1.548 0 0 0-.29-1.787L6.887 1.787a1.548 1.548 0 0 0-2.19 0Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </symbol>
+
+        <symbol fill="none" viewBox="0 0 26 16" id="icon-mail" xmlns="http://www.w3.org/2000/svg">
+        <path d="M1 .8h24v14.4H1V.8Z" stroke="currentColor" stroke-width="1.44" stroke-linejoin="round"/>
+        <path d="M1 .8h24l-8.503 7.227a5.4 5.4 0 0 1-6.994 0L1 .8Z" stroke="currentColor" stroke-width="1.44" stroke-linejoin="round"/>
+        </symbol>
+
+        <symbol fill="none" viewBox="0 0 64 65" id="icon-chat" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 56.976c-13.255 0-24-10.746-24-24 0-13.255 10.745-24 24-24s24 10.745 24 24a23.9 23.9 0 0 1-2.586 10.848.505.505 0 0 0-.045.33l2.481 12.093a.5.5 0 0 1-.581.592L42.83 54.512a.506.506 0 0 0-.315.043A23.903 23.903 0 0 1 32 56.975Z" stroke="#3D1F39" stroke-width="3"/>
+        <circle cx="18.667" cy="32.976" r="2.667" stroke="#3D1F39" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="32" cy="32.976" r="2.667" stroke="#3D1F39" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="45.333" cy="32.976" r="2.667" stroke="#3D1F39" stroke-width="3" stroke-linejoin="round"/>
+        </symbol>
+
+        <symbol fill="none" viewBox="0 0 20 16" id="icon-close" xmlns="http://www.w3.org/2000/svg">
+        <path fill="currentColor" d="M2.222 14.364 16.364.222l1.414 1.414L3.636 15.778z"/>
+        <path fill="currentColor" d="m3.636.222 14.142 14.142-1.414 1.414L2.222 1.636z"/>
+        </symbol>
+    </defs>
+</svg>

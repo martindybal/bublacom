@@ -1,0 +1,54 @@
+---
+import Photo from './Photo.astro';
+interface Props {
+  offers?: boolean;
+  title?: string;
+}
+const { offers = false, title = offers ? 'Ceny typových realizací' : 'Ukázky našich realizací' } = Astro.props;
+---
+
+<section class={offers ? 'realization-list com overflow-hidden' : 'bg-color--dark overflow-hidden pt--120 pb--80'}>
+  {offers && (
+    <div class="realization-list__bg-logo">
+      <Photo src="/img/samples/logo-bg.png" height="auto" width="936" />
+    </div>
+  )}
+  <div
+    class:list={[
+      'swiper-cards com',
+      offers ? 'swiper-cards__realizations' : 'swiper-cards__gallery',
+      'swiper-outer-paging',
+    ]}
+  >
+    <div class="container">
+      <div class="swiper-title">
+        <div class="swiper-title__title">
+          <div class="title__logo" style={offers ? 'background-color: #3D1F39' : undefined}>
+            <Photo
+              src={offers ? '/img/ikony/icon-calculator.svg' : '/img/ikony/icon-thumbs.svg'}
+              height="32"
+              width="32"
+            />
+          </div>
+          <h2 class="h2">{title}</h2>
+        </div>
+        <div class="swiper-arrows">
+          <div class="swiper-arrows-inner">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-outer-box">
+        <div class="swiper js-swiper-cards" data-outer-paging=".swiper-outer-paging">
+          <ul class="swiper-wrapper mb--0">
+            <slot />
+          </ul>
+          <div class="swiper-nav d-none">
+            <div class="swiper-scrollbar"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

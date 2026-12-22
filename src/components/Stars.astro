@@ -1,0 +1,13 @@
+---
+import Icon from './Icon.astro';
+interface Props {
+  rating: number;
+}
+const { rating } = Astro.props;
+---
+
+<div class="stars-wrap" role="img" aria-label={`Hodnocení ${rating} z 5`}>
+  {[1, 2, 3, 4, 5].map((n) => (
+    <Icon name="star" class={rating >= n ? 'svg-icon active' : 'svg-icon'} />
+  ))}
+</div>

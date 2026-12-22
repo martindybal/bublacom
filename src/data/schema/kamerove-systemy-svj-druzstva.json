@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/kamerove-systemy-svj-druzstva#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Které části bytového domu by měly být pod dohledem kamer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vstupy, garáže, společné prostory a okolí budovy pro maximální bezpečnost obyvatel."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zajistit soukromí obyvatel při používání kamer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kamery musí monitorovat pouze společné prostory a nesmí narušovat soukromí jednotlivých bytů."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je možné propojit kamerový systém s domovním videotelefonem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, moderní systémy umožňují integraci, což zvyšuje bezpečnost a komfort obyvatel."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zajistit, aby si kamerový systém rozuměl se stávající infrastrukturou?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Při návrhu systému řešíme společnou strukturovanou kabeláž pro byty a celý dům. Pokud se jedná o rekonstrukci, nataháme nové UTP kabely. Pro představu do každé kamery jeden kabel."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze kamery napojit na mobilní aplikaci pro obyvatele?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, správa může poskytnout přístup k záznamům prostřednictvím zabezpečené aplikace. Je zde ovšem vhodné tyto kroky odsouhlasit se všemi obyvateli."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kdo odpovídá za správu a údržbu kamer v bytovém domě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Správce objektu nebo SVJ, případně externí servisní firma. Zpracovatelem osobních údajů je správce budovy, zde montážní ani servisní firma nefiguruje."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou náklady na provoz kamerového systému v bytovém domě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Záleží na rozsahu systému, ale pravidelný servis a údržba minimalizují dlouhodobé náklady."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zajistit kvalitní noční vidění kamer v garážích?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nejlepší volbou v současné době je použití WizColor technologie a barevného nočního vidění. Starší technologie je černobíla pomocí IR kamer nebo dodatečného LED osvětlení."
+      }
+    }
+  ]
+}

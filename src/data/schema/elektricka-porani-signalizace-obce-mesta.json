@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/elektricka-porani-signalizace-obce-mesta#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Je instalace EPS povinná ve školách a obecních budovách?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, podle vyhlášky č. 23/2008 Sb. musí být nově postavené veřejné budovy vybaveny EPS nebo autonomními hlásiči kouře. U starších budov je instalace doporučena."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaký systém je vhodný pro školní budovy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pro školy se doporučuje kombinace autonomních hlásičů kouře v učebnách a centrálního systému EPS v hlavních prostorách, jako jsou chodby nebo tělocvičny."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zajistit evakuaci při požáru?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "EPS může být propojen s hlasovým výstražným systémem (VAS), který zajistí rychlé informování osob o nutnosti evakuace ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké školení je potřeba pro obsluhu EPS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Obsluha musí projít školením zaměřeným na základní funkce systému a postupy při poplachu, což lze zajistit dodavatelskou firmou při instalaci systému"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze EPS rozšířit o detekci jiných nebezpečí, například plynu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, EPS lze doplnit o senzory plynu, CO či jiných škodlivých látek."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak se systém chová při výpadku elektřiny?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "EPS má záložní napájení, které zajistí funkčnost i během výpadku proudu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak často se musí školní EPS kontrolovat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Minimálně jednou ročně odborným technikem, ve většině případů pololetně."
+      }
+    }
+  ]
+}

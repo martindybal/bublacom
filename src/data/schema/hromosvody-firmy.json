@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/hromosvody-firmy#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Je nutný hromosvod pro každý firemní objekt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, pro většinu komerčních budov je povinný podle normy ČSN 62305."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Může blesk poškodit výrobní linky?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, přepětí může vyřadit stroje i systémy řízení výroby."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké pojištění pokrývá škody způsobené bleskem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pojišťovny často vyžadují funkční hromosvod pro výplatu pojistného plnění."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak dlouho trvá instalace hromosvodu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Záleží na velikosti objektu, běžně několik dnů až týden."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Musíme pravidelně provádět revizi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, zákon ukládá pravidelné revize každé 2–4 roky podle typu objektu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kolik stojí instalace hromosvodu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cena se liší podle velikosti objektu, typu střechy a nutných uzemnění. V našich případových studiích najdete několik příkladů pro inspiraci s cenou."
+      }
+    }
+  ]
+}

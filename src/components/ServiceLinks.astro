@@ -1,0 +1,144 @@
+---
+import Photo from '@/components/Photo.astro';
+import { url } from '@/lib/url';
+---
+
+<section class="bg-color--dark-purple2">
+  <div class="container">
+    <div class="services-boxes com">
+      <div class="services-boxes__title">
+        <h3>Služby, které nabízíme</h3>
+      </div>
+      <div class="swiper-cards com swiper-cards__services swiper-outer-paging">
+        <div class="services-boxes__inner">
+          <div class="services-boxes__wrap">
+            <div class="swiper-outer-box">
+              <div class="swiper js-swiper-services" data-outer-paging=".swiper-outer-paging">
+                <ul class="swiper-wrapper services-boxes__row">
+                  <li class="swiper-slide align-items-stretch">
+                    <a class="services-boxes__item" href={url('/sluzby/elektronicke-zabezpecovaci-systemy/')}>
+                      <div class="item__image">
+                        <Photo src="/img/ikony-sluzby/zaberzpeceni-2.svg" width="56" height="56" />
+                      </div>
+                      <div class="item__title">
+                        <h5>Elektronické zabezpečovací systémy</h5>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="swiper-slide align-items-stretch">
+                    <a class="services-boxes__item" href={url('/sluzby/kamerove-systemy/')}>
+                      <div class="item__image">
+                        <Photo src="/img/ikony-sluzby/cctv.svg" width="56" height="56" />
+                      </div>
+                      <div class="item__title">
+                        <h5>Kamerové systémy CCTV</h5>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="swiper-slide align-items-stretch">
+                    <a class="services-boxes__item" href={url('/sluzby/videotelefony/')}>
+                      <div class="item__image">
+                        <Photo src="/img/ikony-sluzby/videotelefony.svg" width="56" height="56" />
+                      </div>
+                      <div class="item__title">
+                        <h5>Videotelefony (EVS)</h5>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="swiper-slide align-items-stretch">
+                    <a class="services-boxes__item" href={url('/sluzby/wifi-lan-optika/')}>
+                      <div class="item__image">
+                        <Photo src="/img/ikony-sluzby/lan-wifi.svg" width="56" height="56" />
+                      </div>
+                      <div class="item__title">
+                        <h5>LAN, Wi-Fi, optika</h5>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="swiper-slide align-items-stretch">
+                    <a class="services-boxes__item" href={url('/sluzby/rezervacni-systemy/')}>
+                      <div class="item__image">
+                        <Photo
+                          src="/img/ikony-sluzby/rezervacni-system-fitcentra-a-sportoviste-56.svg"
+                          width="56"
+                          height="56"
+                        />
+                      </div>
+                      <div class="item__title">
+                        <h5>Rezervační systémy</h5>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="swiper-slide align-items-stretch">
+                    <a class="services-boxes__item" href={url('/sluzby/elektroinstalace/')}>
+                      <div class="item__image">
+                        <Photo src="/img/ikony-sluzby/elektroinstalace-2-1.svg" width="56" height="56" />
+                      </div>
+                      <div class="item__title">
+                        <h5>Elektroinstalace</h5>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="swiper-slide align-items-stretch">
+                    <a class="services-boxes__item" href={url('/sluzby/smarthome/')}>
+                      <div class="item__image">
+                        <Photo src="/img/ikony-sluzby/smarthome-2.svg" width="56" height="56" />
+                      </div>
+                      <div class="item__title">
+                        <h5>Chytré řízení budov</h5>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="swiper-slide align-items-stretch">
+                    <a class="services-boxes__item" href={url('/sluzby/it-sluzby/')}>
+                      <div class="item__image">
+                        <Photo src="/img/ikony-sluzby/it-sluzby.svg" width="56" height="56" />
+                      </div>
+                      <div class="item__title">
+                        <h5>IT služby</h5>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="swiper-slide align-items-stretch">
+                    <a class="services-boxes__item" href={url('/sluzby/fotovoltaika-wallbox/')}>
+                      <div class="item__image">
+                        <Photo src="/img/ikony-sluzby/fotovoltaika.svg" width="56" height="56" />
+                      </div>
+                      <div class="item__title">
+                        <h5>Fotovoltaika a wallbox</h5>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="swiper-slide align-items-stretch">
+                    <a class="services-boxes__item" href={url('/sluzby/elektricka-pozarni-signalizace/')}>
+                      <div class="item__image">
+                        <Photo src="/img/ikony-sluzby/el-pozar-systemy.svg" width="56" height="56" />
+                      </div>
+                      <div class="item__title">
+                        <h5>Elektrická požární signalizace</h5>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="swiper-slide align-items-stretch">
+                    <a class="services-boxes__item" href={url('/sluzby/hromosvody/')}>
+                      <div class="item__image">
+                        <Photo src="/img/ikony-sluzby/hromosvody.svg" width="56" height="56" />
+                      </div>
+                      <div class="item__title">
+                        <h5>Hromosvody</h5>
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+                <div class="swiper-arrows d-none"></div>
+                <div class="swiper-nav d-lg-none">
+                  <div class="swiper-scrollbar"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

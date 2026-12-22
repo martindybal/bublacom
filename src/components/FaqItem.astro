@@ -1,0 +1,46 @@
+---
+interface Props {
+  number: string;
+  question: string;
+  open?: boolean;
+}
+const { number, question, open = false } = Astro.props;
+const heading = 'faq-question' + number;
+const answer = 'faq-answer' + number;
+---
+
+<div class="accordion-item">
+  <h2 class="accordion-header" id={heading}>
+    <button
+      aria-controls={answer}
+      aria-expanded={open}
+      class:list={['accordion-button', { collapsed: !open }]}
+      data-bs-target={'#' + answer}
+      data-bs-toggle="collapse"
+      type="button"
+    >
+      {question}
+      <span class="accordion-icon">
+        {[1, 2].map((n) => (
+          <svg
+            class={'line-' + n}
+            fill="none"
+            height="2"
+            viewBox="0 0 20 2"
+            width="20"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path d="M1 1.00244L19 1.00244" stroke="#151E12" stroke-linecap="round" />
+          </svg>
+        ))}
+      </span>
+    </button>
+  </h2>
+  <div id={answer} aria-labelledby={heading} class:list={['accordion-collapse collapse', { show: open }]}>
+    <div class="accordion-body">
+      <div class="accordion-body-inner">
+        <slot />
+      </div>
+    </div>
+  </div>
+</div>

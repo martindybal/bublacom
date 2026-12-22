@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/fotovoltaika-wallbox-firmy#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaká je návratnost FVE pro firmu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Obvykle 5–8 let v závislosti na spotřebě a velikosti systému."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze FVE financovat na leasing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, existují možnosti financování formou leasingu nebo úvěru."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kolik nabíjecích stanic mohu instalovat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Počet stanic závisí na kapacitě sítě a potřebách firmy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak mohu sledovat výkon systému?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "K dispozici je online aplikace s přehledem spotřeby a výroby."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Musím žádat o stavební povolení?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Většinou ne, ale pro velké systémy je potřeba stavební ohlášení."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaký nabíjecí výkon potřebuji?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zvažte výkon svého elektromobilu a dostupnou kapacitu vaší elektrické přípojky. Běžné wallboxy nabízejí výkon od 3,7 kW do 22 kW – čím vyšší výkon, tím rychlejší nabíjení."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mám dostatečnou kapacitu elektroinstalace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je váš hlavní jistič a elektroinstalace dimenzována na připojení wallboxu? V některých případech může být nutná úprava rozvodů nebo instalace přepěťové ochrany."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Chci propojit wallbox s fotovoltaikou?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pokud máte nebo plánujete FVE, vyplatí se investovat do chytrého wallboxu, který umí využívat přebytky solární energie pro nabíjení elektromobilu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Plánuji v budoucnu další elektromobil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pokud do budoucna plánujete další elektromobil, zvažte duální wallbox nebo model, který umožňuje snadné rozšíření systému."
+      }
+    }
+  ]
+}

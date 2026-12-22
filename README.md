@@ -1,0 +1,59 @@
+# Bublacom
+
+[Veřejný náhled na GitHub Pages](https://www.dybal.it/bublacom/) · [Původní web](https://www.bublacom.cz/) · [Otevřené úkoly](https://github.com/martindybal/bublacom/issues)
+
+Web se sestavuje v Astro jako statické HTML, CSS a JavaScript. Ke spuštění ani k sestavení nepotřebuje původní CMS, databázi ani klíče služeb. GitHub Pages používají doménu vlastníka účtu a cestu `/bublacom/`. Ostrá doména firmy zůstává beze změny.
+
+## Kde upravit obsah
+
+| Co chci změnit | Soubor |
+|---|---|
+| Úvodní stránku | [src/pages/index.astro](src/pages/index.astro) |
+| Text stránky, FAQ nebo cenu realizace | Odpovídající soubor v [src/pages](src/pages), například [kamerové systémy pro firmy](src/pages/kamerove-systemy-firmy.astro) |
+| Hlavní i mobilní menu | [src/data/navigation.json](src/data/navigation.json) |
+| Vybraná hodnocení na stránce Reference | [src/data/reviews.json](src/data/reviews.json) v pořadí zobrazení |
+| Firemní reference | [src/pages/reference.astro](src/pages/reference.astro) |
+| Pás s doporučeními na dalších stránkách | [src/components/Testimonials.astro](src/components/Testimonials.astro) |
+| Kontaktní údaje | [Kontakt](src/pages/kontakt.astro), [panel](src/components/QuickContact.astro), [výzva](src/components/ContactSection.astro), [patička](src/components/Footer.astro) a [strukturovaná data](src/data/schema) |
+| Fotky a ikony | [public/img](public/img), komponenta [Photo](src/components/Photo.astro) obsluhuje běžné displeje i vyšší rozlišení |
+| Styly a interakce | Původní styly jsou v [public/css](public/css), úpravy a ovládání v [src/scripts](src/scripts) |
+
+Adresy odpovídají názvům souborů včetně velkých písmen. Interní odkazy pište například jako `href={url('/kontakt/')}` s funkcí z [src/lib/url.ts](src/lib/url.ts). Ta přidá cestu projektu. Při úpravě nabídky zachovejte její atribut `offer`. Při úpravě častých otázek zkontrolujte i případný soubor se stejným názvem v `src/data/schema`.
+
+Na stránce referencí se nejprve zobrazí devět hodnocení. Tlačítko vloží další z již staženého HTML bez nového požadavku. Funguje i [přímý odkaz na všechna hodnocení](https://www.dybal.it/bublacom/reference/?loadRest=1#hodnoceni-zakazniku). Astro přednačítá stránky při najetí na odkazy.
+
+## Lokální spuštění a kontrola
+
+Použijte Node.js 24 podle [souboru .nvmrc](.nvmrc) a npm.
+
+```sh
+npm ci
+npm run dev
+```
+
+Otevřete [localhost:4321/bublacom/](http://localhost:4321/bublacom/). Před zveřejněním můžete ověřit sestavený web těmito příkazy.
+
+```sh
+npm run check
+npm run build
+npm test
+npx playwright install chromium --only-shell
+npm run test:browser
+```
+
+Kontroly procházejí odkazy včetně kotev, lokální soubory a formuláře. Chromium na počítači i mobilu zkouší načtení dalších recenzí bez posunu, přímý odkaz, navigaci, nabídku, FAQ, galerii a kontaktní okno. [GitHub Actions](.github/workflows/pages.yml) kontroly zopakují a úspěšné sestavení větve `main` automaticky zveřejní. Výstup ve složce `dist` se v Gitu neukládá.
+
+## Rozsah převodu
+
+K 22. 12. 2026 bylo v [mapě původního webu](https://www.bublacom.cz/sitemaps/sitemap.default.xml) 67 adres. Funkčních bylo 66, všechny jsou v projektu. Odkazy na stránkách byly zkontrolovány i mimo mapu. Adresa [Břeclavi](https://www.bublacom.cz/zabezpecovaci-systemy-breclav) vracela 404. Vlastní chybová stránka je v [404.astro](src/pages/404.astro).
+
+Formuláře se dají vyplnit a ověřují vstupy. Při pokusu o odeslání zobrazí upozornění s přímým kontaktem. Údaje ani soubory nikam neodesílají. O zpracování se rozhodne zvlášť.
+
+- [#1 Kontaktní formulář](https://github.com/martindybal/bublacom/issues/1)
+- [#2 Poptávka typové realizace](https://github.com/martindybal/bublacom/issues/2)
+- [#3 Nové hodnocení zákazníka](https://github.com/martindybal/bublacom/issues/3)
+- [#4 Externí chat Smartsupp](https://github.com/martindybal/bublacom/issues/4)
+
+Náhled má `noindex` a kanonické odkazy míří na originál. Nespouští produkční měření Google Tag Manageru, chat ani Turnstile. Při budoucí změně domény upravte `site` a `base` v [astro.config.mjs](astro.config.mjs), prověřte integrace, adresy v metadatech a nastavení indexace v [Site.astro](src/layouts/Site.astro).
+
+Design, texty a média původního webu jsou převzaty se svolením provozovatele pro Bublacom. Licence písem je v [public/fonts/OFL.txt](public/fonts/OFL.txt).

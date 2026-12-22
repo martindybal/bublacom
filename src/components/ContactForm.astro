@@ -1,0 +1,159 @@
+---
+import { url } from '../lib/url';
+
+interface Props {
+  offer?: boolean;
+  review?: boolean;
+}
+
+const { offer = false, review = false } = Astro.props;
+const name = review ? 'review_form' : offer ? 'realisation_type_contact_form' : 'contact_form';
+const id = (key: string) => `${name}_${key}`;
+const field = (key: string) => ({
+  id: id(key),
+  name: `${name}[${key}]`,
+  'aria-describedby': `${id(key)}-error`,
+});
+const half = review ? 'col-12 col-lg-6' : 'col-12 col-sm-6';
+const details = [
+  { key: 'name', type: 'text', label: 'Jméno a příjmení', placeholder: 'Jméno', error: 'Vyplňte prosím vaše jméno.' },
+  { key: 'email', type: 'email', label: 'E-mail', placeholder: 'E-mail', error: 'Vyplňte prosím e-mailovou adresu.' },
+  { key: 'phone', type: 'tel', label: 'Telefon', placeholder: 'Váš telefon', error: 'Vyplňte prosím tel. číslo.' },
+] as const;
+---
+
+<!-- The static preview must never post data, even before JavaScript loads. -->
+<form name={name} class="custom-validation" data-preview-form method="dialog" novalidate>
+  <div class="mb--24"></div>
+  {offer && <input type="hidden" id={id('realisationTypeId')} name={`${name}[realisationTypeId]`} data-offer-id />}
+  <div class="row gy--12 gx--16">
+    {review && (
+      <div class="col-12 js-review-stars">
+        <div class="contact-review-stars pt--14">
+          <p>Počet hvězdiček:</p>
+          <div class="stars-wrap" role="group" aria-label="Počet hvězdiček">
+            {[1, 2, 3, 4, 5].map((value) => (
+              <svg class:list={['svg-icon', { active: value <= 4 }]} data-value={value} aria-pressed={value === 4}>
+                <use xlink:href={url('/img/svg/sprite.svg#icon-star')}></use>
+              </svg>
+            ))}
+          </div>
+        </div>
+        <div class="validation-item pb--14">
+          <input class="js-review-stars-input" type="hidden" name="rating" id="rating" value="4" />
+        </div>
+      </div>
+    )}
+    {details.map(({ key, type, label, placeholder, error }) => (
+      <div class:list={['col-12 col-xl-4', { 'col-md-6': key !== 'name' }]}>
+        <div class="validation-item">
+          <div>
+            <label class="form-label required" for={id(key)}>
+              {label}
+            </label>
+            <input
+              {...field(key)}
+              type={type}
+              class="form-control --validate"
+              required
+              placeholder={placeholder}
+              autocomplete={key === 'name' ? 'name' : type}
+              pattern={type === 'tel' ? String.raw`(\+?\d{1,3})?\d{9}` : undefined}
+            />
+          </div>
+          <div class="invalid-feedback" id={`${id(key)}-error`}>
+            {error}
+          </div>
+        </div>
+      </div>
+    ))}
+    <div class="col-12">
+      <div class="validation-item">
+        <div>
+          <label class="form-label required" for={id('message')}>
+            {review ? 'Hodnocení' : 'Zpráva'}
+          </label>
+          <textarea
+            {...field('message')}
+            required
+            placeholder="Dobrý den..."
+            maxlength="1000"
+            class="form-control --validate"
+          ></textarea>
+        </div>
+        <div class="invalid-feedback" id={`${id('message')}-error`}>
+          Vyplňte prosím vzkaz.
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-10 col-lg-8">
+      <div class="validation-item">
+        <div>
+          <label class="form-label sr-only" for={id('file')}>
+            Přidat fotku
+          </label>
+          <input {...field('file')} type="file" class="form-control --validate optional" data-max-size="50" />
+        </div>
+        <div class="invalid-feedback" id={`${id('file')}-error`}>
+          Velikost přílohy nesmí překročit 50 MB.
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-2 col-lg-4"></div>
+    <div aria-hidden="true"></div>
+    <div class={half}>
+      <div class="d-flex align-items-center h-100">
+        <div class="form-check">
+          <label class="form-check-label" for={id('gdpr')}>
+            <input
+              {...field('gdpr')}
+              class="form-check-input --validate"
+              type="checkbox"
+              value="1"
+              autocomplete="off"
+              required
+            />
+            <span>
+              Souhlasím se zpracováním{' '}
+              <strong>
+                <a href={url('/gdpr/')}>osobních údajů</a>
+              </strong>
+            </span>
+            <div class="invalid-feedback" id={`${id('gdpr')}-error`}>
+              Pro odeslání formuláře zaškrtněte souhlas se zpracováním osobních údajů.
+            </div>
+          </label>
+        </div>
+      </div>
+    </div>
+    <div class={half}>
+      <div class="d-flex justify-content-lg-end">
+        <div>
+          <button type="submit" id={id('submit')} class="btn btn-secondary" disabled>
+            Odeslat
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="col-12" role="alert" data-form-notice tabindex="-1" hidden>
+      <strong>Formulář v tomto náhledu neodesílá žádné údaje.</strong>
+      <br />
+      Napište nám na{' '}
+      <a class="text-dark" href="mailto:info@bublacom.cz">
+        info@bublacom.cz
+      </a>{' '}
+      nebo zavolejte na{' '}
+      <a class="text-dark text-nowrap" href="tel:+420608708387">
+        +420 608 708 387
+      </a>
+      .
+    </div>
+    <noscript>
+      Formulář je pouze náhled. Napište nám na <a href="mailto:info@bublacom.cz">info@bublacom.cz</a>.
+    </noscript>
+  </div>
+</form>
+
+<script>
+  import '../scripts/forms';
+</script>

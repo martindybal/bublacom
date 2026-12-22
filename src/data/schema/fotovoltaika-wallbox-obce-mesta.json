@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/fotovoltaika-wallbox-obce-mesta#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaké budovy mohou mít FVE?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Školy, radnice, úřady, knihovny a další veřejné objekty. FVE může být instalována i na sportovní haly a nemocnice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak lze využít dotace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Města a školy mohou čerpat dotační programy z EU i ČR. Podmínky dotačních programů se mohou lišit dle aktuálních výzev."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze FVE propojit s bateriemi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, což umožní využití energie i mimo špičku. Tento systém zvyšuje energetickou nezávislost budovy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Může škola nabízet nabíjení veřejnosti?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, je možné integrovat veřejné nabíjecí stanice. To může přinést dodatečné příjmy pro školu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze FVE rozšířit v budoucnu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, systém lze škálovat podle budoucích potřeb. Přidání dalších panelů nebo baterií je možné dle požadavků uživatele."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kdo se stará o údržbu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nabízíme servis a pravidelné revize systému. Údržba zahrnuje kontrolu výkonu a čištění panelů."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaký nabíjecí výkon je vhodný pro školu nebo obec?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zvažte počet elektromobilů ve vašem vozovém parku a dostupnou kapacitu elektrické přípojky. Běžné wallboxy nabízejí výkon od 3,7 kW do 22 kW – čím vyšší výkon, tím rychlejší nabíjení, což může být klíčové pro služební vozy nebo školní autobusy na elektrický pohon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Má elektroinstalace dostatečnou kapacitu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je hlavní jistič a elektroinstalace školy či obecního úřadu dimenzována na připojení wallboxu? V některých případech může být nutná úprava rozvodů nebo instalace přepěťové ochrany, aby bylo nabíjení bezpečné a stabilní."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Chceme propojit wallbox s fotovoltaikou?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pokud má škola nebo obec vlastní fotovoltaickou elektrárnu (FVE) nebo ji plánuje, vyplatí se investovat do chytrého wallboxu, který dokáže efektivně využívat přebytky solární energie pro nabíjení elektromobilů, čímž se sníží provozní náklady."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Plánujeme v budoucnu rozšíření elektromobility?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pokud škola nebo obec plánuje v budoucnu pořídit další elektromobily, je vhodné zvolit duální wallbox nebo model, který umožňuje snadné rozšíření systému. To zajistí, že bude infrastruktura připravena na rostoucí potřeby."
+      }
+    }
+  ]
+}

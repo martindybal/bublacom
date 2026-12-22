@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/it-sluzby-firmy#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jak ochránit firemní data před kybernetickými útoky?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Silné heslo, vícefaktorová autentizace a šifrování dat jsou základem. Firewall, antivir a pravidelné aktualizace minimalizují riziko napadení."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou nejlepší způsoby zálohování dat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kombinace lokálních a cloudových záloh je nejbezpečnější. Automatické denní zálohy s pravidelným testováním obnovitelnosti dat zajistí jejich dostupnost."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak minimalizovat výpadky IT služeb a zvýšit produktivitu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pravidelný monitoring, rychlý servis a cloudové technologie snižují riziko neplánovaných odstávek. Outsourcing IT podpory zajišťuje okamžitá řešení problémů."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Má smysl mít interní IT oddělení, nebo je lepší outsourcing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Menším firmám se vyplatí outsourcing, který pokryje správu IT za zlomek nákladů. Větší firmy mohou kombinovat interní tým s externí podporou."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké IT služby jsou klíčové pro malé a střední podniky?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bezpečnostní řešení, cloudové služby, správa sítí a firemních zařízení. Důležitá je i pravidelná údržba systémů a rychlá technická podpora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké moderní technologie pomáhají firmám růst?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Automatizace, cloud computing, AI a integrace ERP/CRM systémů zvyšují efektivitu a snižují náklady na provoz."
+      }
+    }
+  ]
+}

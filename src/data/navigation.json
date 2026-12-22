@@ -1,0 +1,234 @@
+{
+  "groups": [
+    {
+      "id": "5",
+      "name": "Firmy",
+      "href": "/firmy/",
+      "title": "Služby pro firmy a podnikatele",
+      "items": [
+        {
+          "name": "Bezobslužné rezervační systémy",
+          "href": "/firmy/rezervacni-system-firmy/"
+        },
+        {
+          "name": "Elektronické zabezpečovací systémy",
+          "href": "/elektronicke-zabezpecovaci-systemy-firmy/"
+        },
+        {
+          "name": "IP Kamerové systémy",
+          "href": "/kamerove-systemy-firmy/"
+        },
+        {
+          "name": "IP Videotelefony",
+          "href": "/videotelefony-firmy/"
+        },
+        {
+          "name": "LAN, Wi-Fi a optika",
+          "href": "/lan-wi-fi-optika-firmy/"
+        },
+        {
+          "name": "TV a satelitní rozvody",
+          "href": "/tv-satelitni-rozvody-firmy/"
+        },
+        {
+          "name": "IT služby",
+          "href": "/it-sluzby-firmy/"
+        },
+        {
+          "name": "Elektrická požární signalizace",
+          "href": "/elektricka-pozarni-signalizace-firmy/"
+        },
+        {
+          "name": "Elektroinstalace",
+          "href": "/elektroinstalace-firmy/"
+        },
+        {
+          "name": "Chytré řízení budov",
+          "href": "/smarthome-firmy/"
+        },
+        {
+          "name": "Hromosvody",
+          "href": "/hromosvody-firmy/"
+        },
+        {
+          "name": "Fotovoltaika a nabíjecí stanice",
+          "href": "/fotovoltaika-wallbox-firmy/"
+        }
+      ],
+      "photo": {
+        "src": "/img/sluzby-uvod/firmy-348x232.webp",
+        "retina": "/img/sluzby-uvod/firmy-696x464.webp",
+        "width": "348",
+        "height": "232"
+      }
+    },
+    {
+      "id": "6",
+      "name": "Obce a školy",
+      "href": "/obce-a-mesta/",
+      "title": "Služby pro města, obce a školy",
+      "items": [
+        {
+          "name": "Bezobslužný rezervační systém",
+          "href": "/obce-a-mesta/rezervacni-system-obce-mesta/"
+        },
+        {
+          "name": "Elektronické zabezpečovací systémy",
+          "href": "/elektronicke-zabezpecovaci-systemy-obce-mesta/"
+        },
+        {
+          "name": "IP Kamerové systémy",
+          "href": "/kamerove-systemy-obce-mesta/"
+        },
+        {
+          "name": "IP Videotelefony",
+          "href": "/videotelefony-mesta/"
+        },
+        {
+          "name": "LAN, Wi-Fi a optika",
+          "href": "/lan-wi-fi-optika-obce-mesta/"
+        },
+        {
+          "name": "IT služby",
+          "href": "/IT-sluby-obce-a-mesta/"
+        },
+        {
+          "name": "Elektrická požární signalizace",
+          "href": "/elektricka-porani-signalizace-obce-mesta/"
+        },
+        {
+          "name": "Elektroinstalace",
+          "href": "/elektroinstalace-obce-mesta/"
+        },
+        {
+          "name": "Fotovoltaika a nabíjecí stanice",
+          "href": "/fotovoltaika-wallbox-obce-mesta/"
+        }
+      ],
+      "photo": {
+        "src": "/img/sluzby-uvod/mesto-1500-1000-348x238.webp",
+        "retina": "/img/sluzby-uvod/mesto-1500-1000-696x477.webp",
+        "width": "348",
+        "height": "239"
+      }
+    },
+    {
+      "id": "7",
+      "name": "SVJ a development",
+      "href": "/svj-a-development/",
+      "title": "Služby pro bytové domy a development",
+      "items": [
+        {
+          "name": "Elektronické zabezpečovací systémy",
+          "href": "/elektronicke-zabezpecovaci-systemy-svj-druzstva/"
+        },
+        {
+          "name": "IP Kamerové systémy",
+          "href": "/kamerove-systemy-svj-druzstva/"
+        },
+        {
+          "name": "IP Videotelefony",
+          "href": "/videotelefony-svj-druzstva/"
+        },
+        {
+          "name": "LAN, Wi-Fi a optika",
+          "href": "/lan-wi-fi-optika-svj-druzstva/"
+        },
+        {
+          "name": "TV a satelitní rozvody",
+          "href": "/tv-satelitni-rozvody-svj-druzstva/"
+        },
+        {
+          "name": "Elektroinstalace",
+          "href": "/elektroinstalace-svj-druzstva/"
+        },
+        {
+          "name": "Hromosvody",
+          "href": "/hromosvody-svj-druzstva/"
+        },
+        {
+          "name": "Fotovoltaika a nabíjecí stanice",
+          "href": "/fotovoltaika-wallbox-svj-druzstva/"
+        },
+        {
+          "name": "Elektrická požární signalizace",
+          "href": "/elektricka-pozarni-signalizace-svj-druzstva/"
+        }
+      ],
+      "photo": {
+        "src": "/img/sluzby-uvod/svj-348x217.webp",
+        "retina": "/img/sluzby-uvod/svj-696x435.webp",
+        "width": "348",
+        "height": "218"
+      }
+    },
+    {
+      "id": "1",
+      "name": "Domácnosti",
+      "href": "/domy-a-domacnosti/",
+      "title": "Služby pro domy a domácnosti",
+      "items": [
+        {
+          "name": "Elektronické zabezpečovací systémy",
+          "href": "/elektronicke-zabezpecovaci-systemy-domacnosti/"
+        },
+        {
+          "name": "IP Kamerové systémy",
+          "href": "/kamerove-systemy-domacnosti/"
+        },
+        {
+          "name": "IP Videotelefony",
+          "href": "/videotelefony-domacnosti/"
+        },
+        {
+          "name": "LAN, Wi-Fi a optika",
+          "href": "/lan-wi-fi-optika-domacnosti/"
+        },
+        {
+          "name": "TV a SAT rozvody",
+          "href": "/tv-satelitni-rozvody-domacnosti/"
+        },
+        {
+          "name": "Elektroinstalace",
+          "href": "/elektroinstalace-pro-domy-a-domacnosti/"
+        },
+        {
+          "name": "Chytrý dům",
+          "href": "/smart-home-domy-a-domacnosti/"
+        },
+        {
+          "name": "Hromosvody",
+          "href": "/hromosvody-domy-domacnosti/"
+        },
+        {
+          "name": "Fotovoltaika a nabíjecí stanice",
+          "href": "/fotovoltaika-wallbox-domacnosti/"
+        }
+      ],
+      "photo": {
+        "src": "/img/sluzby-uvod/domy-348x198.webp",
+        "retina": "/img/sluzby-uvod/domy-696x397.webp",
+        "width": "348",
+        "height": "199"
+      }
+    }
+  ],
+  "links": [
+    {
+      "name": "O společnosti",
+      "href": "/o-spolecnosti/"
+    },
+    {
+      "name": "Reference",
+      "href": "/reference/"
+    },
+    {
+      "name": "Kariéra",
+      "href": "/kariera/"
+    },
+    {
+      "name": "Kontakt",
+      "href": "/kontakt/"
+    }
+  ]
+}

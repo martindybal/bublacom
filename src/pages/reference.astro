@@ -1,0 +1,1015 @@
+---
+import ContactForm from '@/components/ContactForm.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import CustomerReviews from '@/components/CustomerReviews.astro';
+import Icon from '@/components/Icon.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Site from '@/layouts/Site.astro';
+import Stars from '@/components/Stars.astro';
+import { url } from '@/lib/url';
+---
+
+<Site
+  title="Reference a realizace — Bublacom"
+  description="Prohlédněte si vybrané realizace elektroinstalací, zabezpečení, kamerových systémů, sítí a dalších projektů. Reference naší práce."
+>
+  <section class="container">
+    <div class="teaser com teaser__reviews">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Zákazníci jsou s&nbsp;námi spokojení</strong>&nbsp;a rádi s&nbsp;námi spolupracují
+            </h1>
+            <p>
+              Zpětná vazba zákazníků je&nbsp;pro nás velmi důležitá, i&nbsp;ta&nbsp;„špatná“ - z&nbsp;té se&nbsp;vždy
+              snažíme poučit.
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#hodnoceni" href="#hodnoceni">
+              {' '}
+              Přidat hodnocení{' '}
+            </a>
+          </div>
+          <div class="review-boxes com type2">
+            <div class="review-box">
+              <div class="review-box__review">
+                <Photo
+                  src="/img/hodnoceni/bublacom-google-hvezdy-kopie-4x-2-120x120.webp"
+                  retina="/img/hodnoceni/bublacom-google-hvezdy-kopie-4x-2-240x240.webp"
+                  width="120"
+                  height="120"
+                  eager
+                />
+              </div>
+              <div class="review-box__text">
+                <strong>5 z 5 hvězd na Google</strong>
+              </div>
+            </div>
+            <div class="review-box">
+              <div class="review-box__review">
+                <Photo
+                  src="/img/hodnoceni/bublacom-firmy-cz-4x-1-120x119.webp"
+                  retina="/img/hodnoceni/bublacom-firmy-cz-4x-1-240x239.webp"
+                  width="120"
+                  height="120"
+                  eager
+                />
+              </div>
+              <div class="review-box__text">
+                <strong>5 z 5 hodnocení na firmy.cz</strong>
+              </div>
+            </div>
+            <div class="review-box">
+              <div class="review-box__review">
+                <Photo
+                  src="/img/hodnoceni/bublacom-procenta-ctverec-4x-1-120x120.webp"
+                  retina="/img/hodnoceni/bublacom-procenta-ctverec-4x-1-240x240.webp"
+                  width="120"
+                  height="120"
+                  eager
+                />
+              </div>
+              <div class="review-box__text">
+                <strong>Zákazníků nás doporučuje</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <CustomerReviews />
+  <div class="mt--120"></div>
+  <section class="overflow-hidden">
+    <div class="container">
+      <h6 class="subtitle color--primary text-center">Firmy</h6>
+      <h2 class="h2 f--48 mt--0 mb--40 text-center">Firemní hodnocení</h2>
+      <div class="swiper-cards com swiper-cards--testimonials swiper-outer-paging">
+        <div class="swiper-outer-box">
+          <div class="swiper js-swiper-cards" data-outer-paging=".swiper-outer-paging">
+            <ul class="swiper-wrapper mb--0">
+              <li class="swiper-slide align-items-stretch">
+                <div class="testimonial-card com type2">
+                  <div class="card-body">
+                    <div class="card-body-top">
+                      <Stars rating={5} />
+                      <p>
+                        Hodnocení dodavatele je výborné se zařazením do skupiny A. Stanovené termíny plnění jsou bez
+                        výhrad dodržovány, dodávky jsou vždy kompletní v souladu se smluvními požadavky. Dodavatel
+                        reaguje na vzniklé změny pružně, komunikac je na výborné úrovni. Vzájemnou spolupráci hodnotím
+                        jako vysoce profesionální.
+                      </p>
+                    </div>
+                    <div class="card-body-bottom">
+                      <div class="testimonial-author">
+                        <div class="image">
+                          <Photo
+                            src="/img/loga/cz-logo-black-110x43.webp"
+                            retina="/img/loga/cz-logo-black-220x87.webp"
+                            width="110"
+                            height="44"
+                          />
+                        </div>
+                        <div class="text-inner">
+                          <h6>Martin Omelka</h6>
+                          <p>Vedoucí oddělení Správa areálu - Česká zbrojovka, a.s.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="testimonial-card com type2">
+                  <div class="card-body">
+                    <div class="card-body-top">
+                      <Stars rating={5} />
+                      <p>
+                        Na konci roku 2024 jsme dostali od investora nelehký úkol stavbu „GO kabelového vedení mezi B86
+                        a B17 teplárna Zlín“. Z nedostatku kapacit jsme oslovily spol. BUBLACOM s.r.o., kteří nám vyšli
+                        vstříc. Za týden byla akce provedena v super kvalitě a předána investorovi.
+                        <br />
+                        Pánové klobouk dolů, těším se na další spolupráci, díky.
+                      </p>
+                    </div>
+                    <div class="card-body-bottom">
+                      <div class="testimonial-author">
+                        <div class="image">
+                          <Photo
+                            src="/img/loga/vegacom-logo-png-110x26.webp"
+                            retina="/img/loga/vegacom-logo-png-220x52.webp"
+                            width="110"
+                            height="26"
+                          />
+                        </div>
+                        <div class="text-inner">
+                          <h6>Popelka Václav</h6>
+                          <p>Vedoucí pro výstavbu optických sítí - Vegacom a.s.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="testimonial-card com type2">
+                  <div class="card-body">
+                    <div class="card-body-top">
+                      <Stars rating={5} />
+                      <p>
+                        Na firmě Bublacom oceňujeme zejména rychlost a preciznost provedeného řešení, jejich zaměstnanci
+                        byli fungovali bez výhrad jako skuteční profesionálové a vždy beze zbytku provedli vše, na čem
+                        jsme se domluvili.&nbsp;Musíme také ocenit rychlost reakce servisu v případě technických
+                        problémů, který vznikl na našem zařízení.<span class="-wm-Apple-converted-space">&nbsp;</span>
+                      </p>
+                    </div>
+                    <div class="card-body-bottom">
+                      <div class="testimonial-author">
+                        <div class="image">
+                          <Photo
+                            src="/img/loga/logo-bez-pozadia-42x48.webp"
+                            retina="/img/loga/logo-bez-pozadia-84x96.webp"
+                            width="42"
+                            height="48"
+                          />
+                        </div>
+                        <div class="text-inner">
+                          <h6>Vít Blaha</h6>
+                          <p>ředitel - Sady Starý Lískovec</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="testimonial-card com type2">
+                  <div class="card-body">
+                    <div class="card-body-top">
+                      <Stars rating={5} />
+                      <p>
+                        Perfektní služby za super cenu! Spolupráce s týmem Bublacom s.r.o. byla skvělá. Vše proběhlo dle
+                        našich představ a s maximální profesionalitou. Rozhodně doporučujeme.
+                      </p>
+                    </div>
+                    <div class="card-body-bottom">
+                      <div class="testimonial-author">
+                        <div class="image">
+                          <Photo
+                            src="/img/loga/worker01-23-logo-20web-896-1-36x48.webp"
+                            retina="/img/loga/worker01-23-logo-20web-896-1-72x96.webp"
+                            width="36"
+                            height="48"
+                          />
+                        </div>
+                        <div class="text-inner">
+                          <h6>Hotel La Fresca</h6>
+                          <p>recenze z Google</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="testimonial-card com type2">
+                  <div class="card-body">
+                    <div class="card-body-top">
+                      <Stars rating={5} />
+                      <p>„Rychlá a profesionálně odvedená práce, výborná komunikace.“</p>
+                    </div>
+                    <div class="card-body-bottom">
+                      <div class="testimonial-author">
+                        <div class="image">
+                          <Photo
+                            src="/img/loga/ebz-logo-158x230-32x48.webp"
+                            retina="/img/loga/ebz-logo-158x230-47x69.webp"
+                            width="33"
+                            height="48"
+                          />
+                        </div>
+                        <div class="text-inner">
+                          <h6>Ing. Michal Ovesný</h6>
+                          <p>Vedoucí IT - EBZ</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="testimonial-card com type2">
+                  <div class="card-body">
+                    <div class="card-body-top">
+                      <Stars rating={5} />
+                      <p>
+                        Naše obec Vlčnov s firmou Bublacom spolupracuje už dlouhodobě, kdy nám zařizuje kompletní
+                        dodávku a servis kamerového a bezpečnostního systému.
+                        <br />
+                        Komunikace a celkový přístup k zakázkám je perfektní.&nbsp;
+                      </p>
+                    </div>
+                    <div class="card-body-bottom">
+                      <div class="testimonial-author">
+                        <div class="image">
+                          <Photo
+                            src="/img/loga/logo-vlcnov-110x28.webp"
+                            retina="/img/loga/logo-vlcnov-220x57.webp"
+                            width="110"
+                            height="29"
+                          />
+                        </div>
+                        <div class="text-inner">
+                          <h6>Starosta obce Vlčnov</h6>
+                          <p>Obec Vlčnov</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="testimonial-card com type2">
+                  <div class="card-body">
+                    <div class="card-body-top">
+                      <Stars rating={5} />
+                      <p>
+                        Společnost Bublacom s.r.o. nám již řadu let zajišťuje servis a poradenství k zabezpečovacímu a
+                        kamerovému systému. Za celou dobu naší spolupráce si nejvíce ceníme profesionálního a velmi
+                        zkušeného přístupu techniků. V případě, že nastane nějaký problém, tak je vždy vyřešen rychle a
+                        efektivně. Velmi rádi tuto společnost doporučujeme.
+                      </p>
+                    </div>
+                    <div class="card-body-bottom">
+                      <div class="testimonial-author">
+                        <div class="image">
+                          <Photo
+                            src="/img/loga/regaz-110x30.webp"
+                            retina="/img/loga/regaz-220x60.webp"
+                            width="110"
+                            height="30"
+                          />
+                        </div>
+                        <div class="text-inner">
+                          <h6>Martin Šmíd - jednatel společnosti</h6>
+                          <p>REGAZ s.r.o.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="testimonial-card com type2">
+                  <div class="card-body">
+                    <div class="card-body-top">
+                      <Stars rating={5} />
+                      <p>
+                        Spolupráce s firmou Bublacom byla vždy na vysoce profesionální úrovni a z naší strany k naprosté
+                        spokojenosti, ať už se to týkalo instalace a nastavení kamer, anténního systému nebo
+                        optimalizace internetové sítě. Vstřícnost a snaha najít optimální řešení v kombinaci s
+                        profesionálními a kvalitními službami – palec nahoru, jen tak dál!“
+                      </p>
+                    </div>
+                    <div class="card-body-bottom">
+                      <div class="testimonial-author">
+                        <div class="image">
+                          <Photo
+                            src="/img/loga/uh-lopenik-vlajka-e1478952909881-72x48.webp"
+                            retina="/img/loga/uh-lopenik-vlajka-e1478952909881-144x96.webp"
+                            width="72"
+                            height="48"
+                          />
+                        </div>
+                        <div class="text-inner">
+                          <h6>Roman Buček - starosta obce Lopeník</h6>
+                          <p>obec Lopeník</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="testimonial-card com type2">
+                  <div class="card-body">
+                    <div class="card-body-top">
+                      <Stars rating={5} />
+                      <p>
+                        Vstřícně, rychle a profesionálně plněné požadavky i naše „výmysly“, to jsou synonyma kolegů ze
+                        společnosti Bublacom s.r.o., kteří vždy ochotně naplňují naše potřeby v oblasti IT. Děkujeme za
+                        dosavadní, ale i budoucí spolupráci.&nbsp;
+                      </p>
+                    </div>
+                    <div class="card-body-bottom">
+                      <div class="testimonial-author">
+                        <div class="image">
+                          <Photo
+                            src="/img/loga/kzk-logo-2015-1-1-60x48.webp"
+                            retina="/img/loga/kzk-logo-2015-1-1-121x96.webp"
+                            width="61"
+                            height="48"
+                          />
+                        </div>
+                        <div class="text-inner">
+                          <h6>Libor Skoupý - ředitel vstřikovny plastů</h6>
+                          <p>K Z K Bojkovice s.r.o.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="testimonial-card com type2">
+                  <div class="card-body">
+                    <div class="card-body-top">
+                      <Stars rating={5} />
+                      <p>
+                        Jsem velice spokojený se službami poskytnuté firmou Bublacom, kteří reagují i na náročné
+                        požadavky pro bezpečnost. Můžu jedině doporučit.
+                      </p>
+                    </div>
+                    <div class="card-body-bottom">
+                      <div class="testimonial-author">
+                        <div class="image">
+                          <Photo
+                            src="/img/loga/shapelogo-sm-e1448039733764-101x48.webp"
+                            retina="/img/loga/shapelogo-sm-e1448039733764-139x66.webp"
+                            width="101"
+                            height="48"
+                          />
+                        </div>
+                        <div class="text-inner">
+                          <h6>Michal Žák - IT Help Desk Analyst</h6>
+                          <p>Shape Corp Czech Republic s.r.o.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="swiper-slide align-items-stretch">
+                <div class="testimonial-card com type2">
+                  <div class="card-body">
+                    <div class="card-body-top">
+                      <Stars rating={5} />
+                      <p>
+                        S firmou Bublacom spolupracujeme již více než 10 let. Od první instalace kamer se pro nás stal
+                        Bublacom jistotou. Jejich rychlost, znalost branže, pohotovost a věčný úsměv na rtech v nás
+                        vyvolávají pocit klidu a bezpečí, který od zabezpečovací agentury prostě chcete.
+                      </p>
+                    </div>
+                    <div class="card-body-bottom">
+                      <div class="testimonial-author">
+                        <div class="image">
+                          <Photo
+                            src="/img/loga/logo-2022-nove-110x22.webp"
+                            retina="/img/loga/logo-2022-nove-220x44.webp"
+                            width="110"
+                            height="22"
+                          />
+                        </div>
+                        <div class="text-inner">
+                          <h6>Antonín Popelka - majitel</h6>
+                          <p>VASTAP s.r.o.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <div class="swiper-nav d-none">
+              <div class="swiper-scrollbar"></div>
+            </div>
+            <div class="swiper-arrows d-none"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container" id="hodnoceni">
+    <div class="contact com">
+      <div class="contact__bg-logo">
+        <Photo src="/img/samples/logo-bg.png" width="700" height="auto" />
+      </div>
+      <div class="contact-inner">
+        <div class="contact-wrap">
+          <div class="contact-left">
+            <h2>
+              <b>Ohodnoťte spolupráci s námi</b>, oceňujeme váš názor.
+            </h2>
+            <div class="contact-review">
+              <div class="review-item">
+                <div class="review-item__img">
+                  <Photo
+                    src="/img/hodnoceni/qr-firmy-cz-1-154x187.webp"
+                    retina="/img/hodnoceni/qr-firmy-cz-1-308x374.webp"
+                    width="154"
+                    height="187"
+                  />
+                </div>
+                <a
+                  href="https://www.firmy.cz/detail/13322048-bublacom-s-r-o-bystrice-pod-lopenikem.html"
+                  rel="noopener"
+                  target="_blank"
+                >
+                  <p>firmy.cz</p>
+                </a>
+              </div>
+              <div class="review-item">
+                <div class="review-item__img">
+                  <Photo
+                    src="/img/hodnoceni/qr-google-1-154x187.webp"
+                    retina="/img/hodnoceni/qr-google-1-308x374.webp"
+                    width="154"
+                    height="187"
+                  />
+                </div>
+                <a
+                  href="https://www.google.com/search?hl=cs-CZ&amp;gl=cz&amp;q=Bublacom+s.r.o.,+Byst%C5%99ice+pod+Lopen%C3%ADkem+45,+687+55+Byst%C5%99ice+pod+Lopen%C3%ADkem&amp;ludocid=17611336458587763686&amp;lsig=AB86z5UWJTZSIRDm0SnKHdU7DL6A&amp;source=g.page.m._&amp;laa=merchant-review-solicitation#lrd=0x4713678e71ca28e9:0xf4680933420273e6,3"
+                  rel="noopener"
+                  target="_blank"
+                >
+                  <p>googlemaps.com</p>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-right">
+            <div class="contact-box">
+              <ContactForm review />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-yellow h-auto">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-briefcase-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Firmy podniky <br />a podnikatelé&nbsp;
+            </h3>
+            <div class="service-box__list">
+              <ul>
+                <li>
+                  <a class="service-box__link" href={url('/firmy/rezervacni-system-firmy/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Bezobslužné rezervační systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/smarthome-firmy/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Chytré budovy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/kamerove-systemy-firmy/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Kamerové systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+              </ul>
+              <div class="collapse" id="collapse1913196240" style="">
+                <div class="spacer"></div>
+                <ul>
+                  <li>
+                    <a class="service-box__link" href={url('/elektronicke-zabezpecovaci-systemy-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektronické zabezpečovací systémy&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/videotelefony-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Videotelefony&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/lan-wi-fi-optika-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        LAN, Wi-Fi, optika&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/tv-satelitni-rozvody-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        TV a satelitní rozvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/it-sluzby-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        IT služby&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektricka-pozarni-signalizace-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektrická požární signalizace&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektroinstalace-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektroinstalace&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/hromosvody-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Hromosvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/fotovoltaika-wallbox-firmy/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Fotovoltaika a wallbox&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mt--48"></div>
+              <a
+                aria-controls="collapse1913196240"
+                aria-expanded="false"
+                class="btn btn-outline-dark service-box__collapse-link collapsed"
+                data-bs-toggle="collapse"
+                href="#collapse1913196240"
+                role="button"
+              >
+                <span class="down">Zobrazit více</span>
+                <span class="up">Skrýt</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-light-green h-auto">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-bank-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Obce, města,
+              <br /> školy a školky
+            </h3>
+            <div class="service-box__list">
+              <ul>
+                <li>
+                  <a class="service-box__link" href={url('/obce-a-mesta/rezervacni-system-obce-mesta/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Bezobslužné rezervační systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/elektroinstalace-obce-mesta/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Elektroinstalace&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/kamerove-systemy-obce-mesta/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Kamerové systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+              </ul>
+              <div class="collapse" id="collapse1966614591" style="">
+                <div class="spacer"></div>
+                <ul>
+                  <li>
+                    <a class="service-box__link" href={url('/elektronicke-zabezpecovaci-systemy-obce-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektronické zabezpečovací systémy&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/videotelefony-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Videotelefony&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/lan-wi-fi-optika-obce-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        LAN, Wi-Fi, optika&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/IT-sluby-obce-a-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        IT služby&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektricka-porani-signalizace-obce-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektrická požární signalizace&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/fotovoltaika-wallbox-obce-mesta/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Fotovoltaika a wallbox&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mt--48"></div>
+              <a
+                aria-controls="collapse1966614591"
+                aria-expanded="false"
+                class="btn btn-outline-dark service-box__collapse-link collapsed"
+                data-bs-toggle="collapse"
+                href="#collapse1966614591"
+                role="button"
+              >
+                <span class="down">Zobrazit více</span>
+                <span class="up">Skrýt</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-dark-green h-auto">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-apartment-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Bytové domy
+              <br /> a developeři
+            </h3>
+            <div class="service-box__list">
+              <ul>
+                <li>
+                  <a class="service-box__link" href={url('/elektronicke-zabezpecovaci-systemy-svj-druzstva/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Elektronické zabezpečovací systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/kamerove-systemy-svj-druzstva/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Kamerové systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/videotelefony-svj-druzstva/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Videotelefony&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+              </ul>
+              <div class="collapse" id="collapse1274790566" style="">
+                <div class="spacer"></div>
+                <ul>
+                  <li>
+                    <a class="service-box__link" href={url('/lan-wi-fi-optika-svj-druzstva/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        LAN, Wi-Fi, optika&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/tv-satelitni-rozvody-svj-druzstva/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        TV a satelitní rozvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektroinstalace-svj-druzstva/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektroinstalace&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/hromosvody-svj-druzstva/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Hromosvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/fotovoltaika-wallbox-svj-druzstva/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Fotovoltaika a wallbox&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mt--48"></div>
+              <a
+                aria-controls="collapse1274790566"
+                aria-expanded="false"
+                class="btn btn-outline-dark service-box__collapse-link collapsed"
+                data-bs-toggle="collapse"
+                href="#collapse1274790566"
+                role="button"
+              >
+                <span class="down">Zobrazit více</span>
+                <span class="up">Skrýt</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com h-auto">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-smarthome-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Domácnosti
+              <br />a domy
+            </h3>
+            <div class="service-box__list">
+              <ul>
+                <li>
+                  <a class="service-box__link" href={url('/smart-home-domy-a-domacnosti/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Chytrý dům&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/kamerove-systemy-domacnosti/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Kamerové systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="service-box__link" href={url('/elektronicke-zabezpecovaci-systemy-domacnosti/')}>
+                    <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                    <span class="service-box__link-inner">
+                      {' '}
+                      Elektronické zabezpečovací systémy&nbsp;
+                      <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                    </span>
+                  </a>
+                </li>
+              </ul>
+              <div class="collapse" id="collapse1395189064" style="">
+                <div class="spacer"></div>
+                <ul>
+                  <li>
+                    <a class="service-box__link" href={url('/videotelefony-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Videotelefony&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/lan-wi-fi-optika-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        LAN, Wi-Fi, optika&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/tv-satelitni-rozvody-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        TV a satelitní rozvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/elektroinstalace-pro-domy-a-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Elektroinstalace&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/hromosvody-domy-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Hromosvody&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="service-box__link" href={url('/fotovoltaika-wallbox-domacnosti/')}>
+                      <Icon name="arrow-rounded" class="svg-icon rounded-arrow" />
+                      <span class="service-box__link-inner">
+                        {' '}
+                        Fotovoltaika a wallbox&nbsp;&nbsp;
+                        <Icon name="arrow-sm" class="svg-icon link-arrow" />
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="mt--48"></div>
+              <a
+                aria-controls="collapse1395189064"
+                aria-expanded="false"
+                class="btn btn-outline-dark service-box__collapse-link collapsed"
+                data-bs-toggle="collapse"
+                href="#collapse1395189064"
+                role="button"
+              >
+                <span class="down">Zobrazit více</span>
+                <span class="up">Skrýt</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--40"></div>
+  <ContactSection rounded />
+  <ServiceLinks />
+</Site>

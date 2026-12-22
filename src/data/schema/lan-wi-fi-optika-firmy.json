@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/lan-wi-fi-optika-firmy#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaké prvky by měla obsahovat serverovna?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Klimatizaci, UPS, přístupový systém, monitoring prostředí a přehlednou strukturovanou kabeláž v RACKu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zajistit budoucí rozšíření firemní sítě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Plánujte dostatečnou kapacitu switchů a routerů, ponechte rezervy v RACKu a kabelových trasách, využívejte modulární komponenty."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou hlavní výhody optických sítí?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vyšší rychlost, nižší latence, odolnost proti rušení a možnost delšího přenosu bez ztráty signálu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké jsou hlavní výhody strukturované kabeláže ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zajišťuje přehlednost, spolehlivost a snadnou správu s možností budoucího rozšíření."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Zvládnete i restrukturalizace RACKů a serveroven ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, mám plno zkušeností s úpravou racků a síťových prvků i za provozu. Učesat RACKy je pro nás hračka!"
+      }
+    }
+  ]
+}

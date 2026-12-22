@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/elektronicke-zabezpecovaci-systemy-firmy#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Je lepší drátový nebo bezdrátový alarm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Drátový systém je stabilnější, odolnější proti rušení a vhodnější pro větší firmy. Bezdrátový systém je flexibilnější, snadněji se instaluje a je ideální pro menší firmy nebo objekty, kde nelze vést kabeláž."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze kombinovat drátová a bezdrátová čidla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, hybridní řešení umožňuje propojit drátové i bezdrátové prvky a přizpůsobit systém konkrétním podmínkám a požadavkům objektu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kdo by měl být odpovědný za správu systému?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Doporučujeme určit odpovědné osoby, které budou mít přístup k ovládání alarmu, spravovat přístupy a koordinovat případné zásahy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze propojit systém s policií nebo bezpečnostní službou?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, alarm může být napojen na městskou policii nebo bezpečnostní agenturu, což zajistí rychlou reakci při narušení objektu."
+      }
+    }
+  ]
+}

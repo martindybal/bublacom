@@ -1,0 +1,244 @@
+---
+import ContactSection from '@/components/ContactSection.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import { url } from '@/lib/url';
+---
+
+<Site
+  title="Elektroinstalace na klíč — Zlínský a Jihomoravský kraj"
+  description="Elektroinstalace pro domácnosti, firmy i veřejné budovy. Návrh, realizace, revize a servis silnoproudých i slaboproudých systémů na klíč."
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>Elektroinstalace</strong>
+              <br />
+              od Bublacom
+            </h1>
+            <p>
+              Rozsvítíme váš svět – moderní elektroinstalace pro domácnosti, firmy i&nbsp;komerční objekty. Bezpečnost,
+              spolehlivost a&nbsp;inovace v&nbsp;každém detailu! S&nbsp;láskou k&nbsp;řemeslu elektro.&nbsp;
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/elektroinstalace-03-343x371.webp"
+              retina="/img/erby/elektroinstalace-03-682x738.webp"
+              width="343"
+              height="371"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/ostatni/teaser-sample-3-430x417.webp"
+            retina="/img/ostatni/teaser-sample-3-860x834.webp"
+            width="430"
+            height="417"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--56"></div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-yellow type3">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-briefcase-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Firmy, podniky <br /> a podnikatelé
+            </h3>
+            <div class="service-box__list"></div>
+            <a class="btn btn-outline-dark" href={url('/elektroinstalace-firmy/')}>
+              Více zde
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-light-green type3">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-bank-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Obce, města,
+              <br /> školy a školky
+            </h3>
+            <div class="service-box__list"></div>
+            <a class="btn btn-outline-dark" href={url('/elektroinstalace-obce-mesta/')}>
+              Více zde
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com bg-dark-green type3">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-apartment-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Bytové domy
+              <br />a developeři
+            </h3>
+            <div class="service-box__list"></div>
+            <a class="btn btn-outline-dark" href={url('/elektroinstalace-svj-druzstva/')}>
+              Více zde
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="service-box com type3">
+          <div class="service-box__body">
+            <div class="service-box__icon">
+              <Photo src="/img/ikony/icon-smarthome-56x56.webp" width="56" height="56" />
+            </div>
+            <h3 class="h3">
+              Domácnosti
+              <br />a domy
+            </h3>
+            <div class="service-box__list"></div>
+            <a class="btn btn-outline-dark" href={url('/elektroinstalace-pro-domy-a-domacnosti/')}>
+              Více zde
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <h6 class="subtitle color--primary">Benefity</h6>
+    <div class="title-icon com mb--20">
+      <h2 class="h3 m--0">Proč si vybrat Bublacom</h2>
+      <div class="title-icon__icon" style="background-color: #E3C6DA;">
+        <Photo src="/img/ikony/icon-love.svg" width="20" height="20" />
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-calendar2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme flexibilní a dodržujeme termíny</h6>
+            <p class="">
+              Vyžaduje váš plán stavby přizpůsobení z&nbsp;naší strany? Není problém. Jsme mladá firma, takže jsme
+              pracovití, ochotní a&nbsp;flexibilní. Dodržujeme dohody a&nbsp;termíny.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-team2.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Pomůžeme navazujícím řemeslům</h6>
+            <p class="">
+              Víme, jak důležitá je&nbsp;pro vás součinnost navazujících řemesel. Rádi uděláme kus práce navíc, abychom
+              zachovali hladký průběh stavby. Rozumíme tomu, co&nbsp;potřebují ostatní řemeslníci.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="text-box com type4">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-optimization.svg" width="40" height="40" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Zakládáme si na precizním servisu</h6>
+            <p class="">
+              Kvalitní a&nbsp;rychlý servis je&nbsp;základ! Pokud nemá daný systém servis, je&nbsp;to&nbsp;chyba. Proto,
+              jak precizně instalujeme, stejně poctivě servisujeme. Vše s&nbsp;garancí dle servisní smlouvy.&nbsp;&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0008-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0008-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0029-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0029-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0055-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0055-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/bubla0065-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/bubla0065-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/plosina-svetla-zoomout-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/plosina-svetla-zoomout-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/rozvadec-popisky1-1920x960.jpg"
+      src="/img/realizace/elektroinstalace/rozvadec-popisky1-1139x640.webp"
+      width="569"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/elektro-porada-4-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/elektro-porada-4-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/rozvadec-rd-big-960x800.jpg"
+      src="/img/realizace/elektroinstalace/rozvadec-rd-big-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/elektroinstalace/plosina-zoom-in-1200x800.jpg"
+      src="/img/realizace/elektroinstalace/plosina-zoom-in-958x640.webp"
+      width="479"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

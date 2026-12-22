@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/hromosvody-domy-domacnosti#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Je hromosvod povinný pro můj dům?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pro novostavby ano, pro starší domy se doporučuje dle rizika lokality."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kolik stojí instalace hromosvodu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cena se liší podle velikosti domu, typu střechy a nutných uzemnění. V našich případových studiích si můžete prohlédnout základní konfigurace a udělat si tak představu o ceně."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak často je nutná revize hromosvodu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Běžná revize je doporučena každé 4 roky, po bouřkách i častěji."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak poznám, že je můj hromosvod funkční?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Doporučuje se provádět pravidelné revize každé 4 roky, při viditelném poškození ihned."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Může hromosvod přitahovat blesky?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne, hromosvod pouze bezpečně svede blesk do země, pokud by na objekt udeřil."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je nutné hromosvod po zásahu bleskem kontrolovat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, i když není viditelné poškození, může dojít k narušení jeho funkčnosti."
+      }
+    }
+  ]
+}

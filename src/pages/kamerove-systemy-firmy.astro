@@ -1,0 +1,840 @@
+---
+import ContactModal from '@/components/ContactModal.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Offer from '@/components/Offer.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import schema from '@/data/schema/kamerove-systemy-firmy.json';
+---
+
+<Site
+  title="Kamerové systémy pro firmy — Záznam a dohled"
+  description="Venkovní i vnitřní kamerové systémy se záznamem pro ochranu majetku, zaměstnanců a provozu. Profesionální návrh, montáž a správa kamer."
+  schema={schema}
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">Kamerové systémy pro firmy a&nbsp;podnikatele</h1>
+            <p>
+              Profesionální IP kamerové systémy vám poskytnou klid, kontrolu a&nbsp;přehled o&nbsp;tom,
+              co&nbsp;se&nbsp;děje ve&nbsp;vaší firmě – kdykoliv a&nbsp;odkudkoliv. Ostrý obraz, noční barevné vidění
+              a&nbsp;mobilní přístup vám zajistí maximální ochranu vašeho majetku.
+            </p>
+            <p>Buďte o&nbsp;krok napřed – zajistěte si přehled a&nbsp;bezpečí!</p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/cctv-343x371.webp"
+              retina="/img/erby/cctv-682x738.webp"
+              width="343"
+              height="371"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/firmy-430x286.webp"
+            retina="/img/sluzby-uvod/firmy-816x544.webp"
+            width="430"
+            height="287"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ocekavejte-2/ocekavejte-cctv-2-1-440x439.webp"
+                retina="/img/ocekavejte-2/ocekavejte-cctv-2-1-880x879.webp"
+                width="440"
+                height="440"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/text-block-sample-2-359x480.webp"
+                retina="/img/ocekavejte-1/text-block-sample-2-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/cctv.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Kompletní řešení na&nbsp;klíč od&nbsp;návrhu až po&nbsp;finální montáž</li>
+                <li>Spolehlivost a&nbsp;odbornost – dlouhodobě chráníme firmy a&nbsp;podnikatele</li>
+                <li>Profesionální montáž a&nbsp;úklid včetně proškolení obsluhy</li>
+                <li>Prémiový servis – rychlá reakce a&nbsp;nadstandardní podpora</li>
+                <li>Maximální flexibilitu – časovou i&nbsp;technologickou</li>
+                <li>Až 3letou záruku a&nbsp;okamžitou výměnu kus za&nbsp;kus</li>
+                <li>&nbsp;</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p>Profesionální instalace světově uznávaných značek Avigilon, Bosch, Dahua, Hikvision a&nbsp;ERBU.</p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/aviligion-162x41.webp"
+                retina="/img/znacky/aviligion-324x83.webp"
+                width="162"
+                height="42"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/bosh-bily-162x54.webp"
+                retina="/img/znacky/bosh-bily-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo src="/img/znacky/dahua-bile-159x50.webp" width="159" height="50" />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/hikvision-162x54.webp"
+                retina="/img/znacky/hikvision-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/erbu-162x54.webp"
+                retina="/img/znacky/erbu-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce IP kamerového systému</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Základní komponenty CCTV</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Záznamové zařízení NVR, které&nbsp;ukládá záznam na&nbsp;disk(y). PoE switch na&nbsp;propojení systému
+                a&nbsp;napájení kamer, IP kamery s&nbsp;řadou funkcí, RACKový rozvaděč a&nbsp;záložní UPS pro případ
+                výpadku proudu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Statické IP kamery&nbsp;</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Kompaktní (válcovitý tvar) a&nbsp;Dome (kopulovitý tvar) kamery pro monitoring konkrétního místa
+                s&nbsp;možností zoomu. Speciální termo, časosběrné nebo skryté kamery. ITC kamery pro snímání SPZ.&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Panoramatické a PTZ kamery</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Speciální kamery s&nbsp;úhlem záběru 180° až 360°. Otočné PTZ kamery se&nbsp;zoomem. Multihead
+                se&nbsp;soustavou pevných objektivů doplněných o&nbsp;otočnou kameru se&nbsp;zoomem.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Typy detekce</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Detekce pohybu osob, aut, zvířat, zvuku, požáru. Perimetrická a&nbsp;zónová ochrana proti neoprávněnému
+                vstupu. Novinka – detekce výstřelu!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Noční vidění i barevně</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Systém Starlight zesiluje slabé světlo a&nbsp;umožňuje barevný noční záznam. WizColor nebo LightCatcher
+                zajistí živé barvy a&nbsp;ostré detaily i&nbsp;v&nbsp;noci.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">AI funkce</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Rozpoznávání obličejů, počítání osob, rozpoznávání SPZ, detekce anomálií, analýza pohybu, predikce
+                událostí, Accupick.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Mobilní i PC aplikace</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Živý náhled, přehrávání záznamů, chytré notifikace nebo obousměrné audio u&nbsp;podporujících kamer. Vše
+                z&nbsp;mobilu, PC nebo tabletu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Integrace s EZS a EVS</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Propojení kamer, alarmu a&nbsp;přístupového systému zajistí maximální ochranu. Automatická reakce
+                na&nbsp;pohyb osob v&nbsp;objektu, potvrzování alarmů a&nbsp;další integrační funkce.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme šetrní k zásahu do nemovitostí</h6>
+            <p>
+              Důkladná příprava tras. Každý kabel a&nbsp;prvek pečlivě rozmístíme s&nbsp;ohledem na&nbsp;funkčnost
+              a&nbsp;design prostoru. Minimalistická a&nbsp;estetická instalace je&nbsp;standard. Zásah do&nbsp;vaší
+              budovy bude co&nbsp;nejmenší.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Každý systém je unikátní a na míru</h6>
+            <p class="">
+              Každá firma má specifické potřeby, proto navrhujeme kamerové systémy s&nbsp;ohledem na&nbsp;bezpečnost,
+              provoz a&nbsp;efektivitu. Nabízíme unikátní řešení, které&nbsp;zajistí maximální kontrolu a&nbsp;ochranu
+              vašeho podnikání.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>S námi od Alarmu po Žárovku</h6>
+            <p class="">
+              Víme, jak náročné je&nbsp;řídit svůj byznys – proto nabízíme dlouhodobou spolupráci nejen v&nbsp;oblasti
+              zabezpečení objektů. S&nbsp;námi máte silnoproud, slaboproud a&nbsp;IT pod&nbsp;jednou střechou. Šetříte
+              váš čas i&nbsp;prostředky.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Už žádné složité návody&nbsp;</h6>
+            <p>
+              Vaše pohodlí a&nbsp;znalost systému jsou pro nás klíčové. Proto vás i&nbsp;váš tým detailně zaškolíme,
+              abyste využili systém na&nbsp;100 %. Instalace do&nbsp;mobilů a&nbsp;PC je&nbsp;samozřejmostí. Pokud si
+              nebudete vědět rady – stačí nám zavolat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Showcase offers>
+    <Offer duration="1 den" offer="53">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/mini-firma2-431x238.webp"
+        retina="/img/typove-realizace/mini-firma2-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Malá firma (provozovna)</h3>
+        <p>Cena: od 37 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>4x Full HD kamery s barevným nočním viděním</li>
+        <li>Záznamové zařízení pro celkem 8 kamer s úložištěm 1&nbsp;TB</li>
+        <li>1x PoE switch pro napájení až 8 kamer</li>
+        <li>UPS (záložní zdroj 230&nbsp;V)</li>
+        <li>RACKová skříň 19"</li>
+        <li>Kabeláže</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy a instalace do mobilu (tablet, PC)</li>
+        <li>nálepky Objekt střežen CCTV</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>kontrola hotovostních transakcí</li>
+        <li>prevence krádeží zboží</li>
+        <li>vandalismus před prodejnou</li>
+        <li>
+          kontrola skladových zásob a pohyb zaměstnanců&nbsp;
+          <br />
+          <br />
+        </li>
+      </Fragment>
+      <p>
+        <strong>Monitoring prostor:</strong> Pokladna, prodejní prostor a regály nebo parkoviště
+      </p>
+    </Offer>
+    <Offer duration="1 den" offer="110">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/mala-firma-431x238.webp"
+        retina="/img/typove-realizace/mala-firma-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Malá firma se skladem</h3>
+        <p>Cena: od 49 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>6x Full HD kamery s IR přísvitem 30&nbsp;m</li>
+        <li>1x Záznamové zařízení pro celkem 8 kamer s úložištěm 3&nbsp;TB</li>
+        <li>1x PoE switch pro napájení až 8 kamer</li>
+        <li>UPS (záložní zdroj 230&nbsp;V)</li>
+        <li>RACKová skříň 19"</li>
+        <li>Kabeláže</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy a instalace do mobilu (tablet, PC)</li>
+        <li>nálepky Objekt střežen CCTV</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>bezpečnost budovy a provozu</li>
+        <li>prevence vandalismu a ochrana majetku</li>
+        <li>
+          <strong>Monitoring prostor:</strong> před budovou, na parkovišti či skladovací ploše&nbsp;
+        </li>
+      </Fragment>
+    </Offer>
+    <Offer duration="2–3 dny" offer="54">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/stredni-firma-431x238.webp"
+        retina="/img/typove-realizace/stredni-firma-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Střední firma se skladem</h3>
+        <p>Cena: od 98 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>8x Kamery 4K s IR přísvitem 60&nbsp;m nebo FullColor</li>
+        <li>záznamové zařízení s úložištěm</li>
+        <li>1x PoE switch pro napájení 8 kamer</li>
+        <li>UPS (záložní zdroj 230&nbsp;V)</li>
+        <li>RACKová skříň 19"</li>
+        <li>Kabeláže</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>montáž s úklidem</li>
+        <li>zaškolení obsluhy a instalace do mobilu (tablet, PC)</li>
+        <li>servisní smlouva</li>
+        <li>nálepky Objekt střežen CCTV</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>kontrola výrobních procesů</li>
+        <li>bezpečnost zaměstnanců</li>
+        <li>prevence krádeží</li>
+        <li>
+          kontrola expedovaného zboží a balíků&nbsp;
+          <br />
+          <br />
+        </li>
+      </Fragment>
+      <p>
+        <strong>Monitoring prostor:</strong> sklad, výroba, expedice, venkovní prostory
+      </p>
+    </Offer>
+    <Offer duration="3–4 dny" offer="55">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/velka-firma-431x238.webp"
+        retina="/img/typove-realizace/velka-firma-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Velká firma</h3>
+        <p>Cena: od 175 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>6x Kamery ve 4K s přísvitem 80&nbsp;m</li>
+        <li>4x Kamery ve Full HD a IR přísvitem 30&nbsp;m</li>
+        <li>1x Záznamové zařízení s úložištěm 6&nbsp;TB&nbsp;</li>
+        <li>1x PoE switch pro napájení 16 kamer</li>
+        <li>UPS (záložní zdroj 230&nbsp;V)</li>
+        <li>RACKová skříň 19"</li>
+        <li>Kabeláž a infrastruktura</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>poradenství a&nbsp;návrh řešení</li>
+        <li>profesionální montáž s úklidem</li>
+        <li>zaškolení personálu a zaměstnanců</li>
+        <li>instalace softwaru kompetentním osobám</li>
+        <li>servisní smlouva</li>
+        <li>nálepky Objekt střežen CCTV</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>hlídání perimetru</li>
+        <li>kontrola výrobních procesů</li>
+        <li>bezpečnost zaměstnanců</li>
+        <li>prevence krádeží</li>
+        <li>kontrola expedovaného zboží a balíků</li>
+        <li>přehled nad parkovištěm firmy</li>
+        <li>
+          monitorování vjezdů do areálu a pohyb osob
+          <br />
+          <br />
+        </li>
+      </Fragment>
+      <p>
+        <strong>Monitoring prostor:&nbsp;</strong>Okolí výrobní a skladovací haly, vnitřní prostory haly,
+        administrativní budova
+      </p>
+    </Offer>
+    <Offer duration="2–3 dny" offer="56">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/stedni-firma2-431x238.webp"
+        retina="/img/typove-realizace/stedni-firma2-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Střední firma (od Avigilon)</h3>
+        <p>Cena: od 198 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>
+          8x <strong>Avigilon</strong>&nbsp;Kamery 4K s IR přísvitem 60&nbsp;m&nbsp;
+        </li>
+        <li>Avigilon software licence</li>
+        <li>Server s úložištěm 4&nbsp;TB Avigilon</li>
+        <li>1x 16portový switch pro rozšíření sítě</li>
+        <li>UPS (záložní zdroj 230&nbsp;V)&nbsp;</li>
+        <li>RACKové skříně</li>
+        <li>Kabeláže a infrastruktura&nbsp;</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>poradenství a návrh řešení</li>
+        <li>profesionální montáž s úklidem</li>
+        <li>
+          instalace softwaru <strong>Avigilon</strong> kompetentním osobám
+        </li>
+        <li>zaškolení personálu a zaměstnanců</li>
+        <li>servisní smlouva</li>
+        <li>nálepky Objekt střežen CCTV</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>hlídání perimetru</li>
+        <li>kontrola výrobních procesů</li>
+        <li>bezpečnost zaměstnanců</li>
+        <li>prevence krádeží</li>
+        <li>kontrola expedovaného zboží a balíků</li>
+        <li>přehled nad parkovištěm firmy</li>
+        <li>monitorování vjezdů do areálu a pohyb osob</li>
+        <li>
+          rychlé hledání a inteligentní funkce systému
+          <br />
+          <br />
+        </li>
+      </Fragment>
+      <p>
+        <strong>Monitoring prostor:</strong> Okolí výrobní a skladovací haly, vnitřní prostory haly, administrativní
+        budova a kanceláře
+      </p>
+    </Offer>
+  </Showcase>
+  <ContactModal offer />
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli mít připraveno před realizací + FAQ</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question="Postup návrhu a účel kamerového systému" open>
+              <p>
+                ✅ <strong>Půdorys objektu</strong> – jasný plán rozmístění kamer u&nbsp;vstupů, skladů
+                a&nbsp;parkoviště.
+              </p>
+              <p>
+                ✅ <strong>Bezpečnostní rizika</strong> – analyzujte slabá místa (zadní vstupy, noční provoz, kanceláře,
+                chodby).
+              </p>
+              <p>
+                ✅ <strong>Kabeláže a&nbsp;napájení</strong> – PoE kamery mají jeden kabel UTP na&nbsp;vše (obraz
+                i&nbsp;napájení).
+              </p>
+              <p>
+                ✅ <strong>Přístupová práva</strong> – kdo může sledovat kamery a&nbsp;spravovat záznamy?
+              </p>
+              <p>
+                ✅ <strong>Integrace s&nbsp;dalšími systémy</strong> – zabezpečovací systém nebo přístupový systém
+                do&nbsp;budov.
+              </p>
+              <p>
+                ✅ <strong>Délka archivace záznamů</strong> – jak dlouho potřebujete archivaci záznamů?
+              </p>
+              <p>
+                ✅ <strong>Ochrana GDPR</strong> – umístění informačních cedulí o&nbsp;monitorování, vytvoření
+                jednoduché směrnice GDPR.
+              </p>
+            </FaqItem>
+            <FaqItem number="2" question={"Majitelé firem a podnikatelé se často ptají\u00a0"}>
+              <p>
+                ✅ <strong>Jaká místa ve&nbsp;firmě by&nbsp;měla být monitorována?</strong>
+                <br />
+                Důležité jsou vstupy, skladové prostory, parkoviště a&nbsp;místa s&nbsp;cenným vybavením či&nbsp;daty.
+              </p>
+              <p>
+                ✅ <strong>Jaký typ kamer je&nbsp;vhodný pro kanceláře a&nbsp;provozovny?</strong>
+                <br />
+                Doporučujeme kamery s&nbsp;vysokým rozlišením, širokým zorným polem a&nbsp;možností nočního vidění (nově
+                i&nbsp;barevného). Pro interiéry jsou vhodné diskrétní modely.
+              </p>
+              <p>
+                ✅ <strong>Jak zajistit bezpečné ukládání záznamů?</strong>
+                <br />
+                Pro firmy doporučíme záznamové zařízení NVR, případně server s&nbsp;šifrováním. Další možnost
+                je&nbsp;záloha na&nbsp;cloud – data tak budou chráněna i&nbsp;při&nbsp;fyzickém napadení objektu.
+              </p>
+              <p>
+                ✅ <strong>Jaké připojení je&nbsp;potřeba pro stabilní provoz kamer?</strong>
+                <br />
+                Doporučuje se&nbsp;pevné síťové připojení (LAN), které&nbsp;je&nbsp;spolehlivější než Wi-Fi. Zajistěte
+                dostatečnou kapacitu internetu pro vzdálený přístup.
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question={"Další často kladené otázky od firem a podniků\u00a0"}>
+              <p>
+                ✅ <strong>Může kamerový systém pomoci se&nbsp;sledováním přístupu zaměstnanců?</strong>
+                <br />
+                Ano, lze jej integrovat s&nbsp;přístupovými systémy a&nbsp;zaznamenávat pohyb osob ve&nbsp;firmě.
+                <br />✅ <strong>Jaké jsou právní podmínky pro kamerový systém ve&nbsp;firmě?</strong>
+                <br />
+                Musíte informovat zaměstnance i&nbsp;návštěvníky o&nbsp;monitorování a&nbsp;zajistit soulad s&nbsp;GDPR.
+                <br />✅ <strong>Jak často je&nbsp;nutná údržba kamerového systému?</strong>
+                <br />
+                Pravidelná kontrola jednou za&nbsp;6 měsíců zajistí optimální funkčnost a&nbsp;minimalizuje riziko
+                výpadků.
+                <br />✅ <strong>Lze napojit kamerový systém na&nbsp;chytrou automatizaci budovy?</strong>
+                <br />
+                Ano, lze propojit se&nbsp;zabezpečením a&nbsp;chytrým řízením objektu.
+              </p>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              1 % z ceny <br /> majetku
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">Doporučujeme investovat do&nbsp;zabezpečení alespoň 1 % z&nbsp;hodnoty vašeho majetku.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>Bezpečnější o 67 %</h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              Firmy, které&nbsp;nainstalovaly kamerový systém, zaznamenaly snížení krádeží a&nbsp;vandalismu o&nbsp;67
+              %.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Ušetříte na <br /> pojištění
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              Instalací kamerového systému získáte výhodnější cenu pojištění nemovitosti u&nbsp;většiny pojišťoven.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váš systém budeme servisně pečovat</li>
+                    <li>Garance výjezdní doby dle sjednané servisní smlouvy</li>
+                    <li>Pravidelnými kontrolami odhalíme a&nbsp;vyřešíme případné potíže včas</li>
+                    <li>Nabízíme i&nbsp;službu okamžité „výměny kus za&nbsp;kus“ = žádné čekání 30 dní.</li>
+                    <li>Servisujeme širokou škálu značek kamer dostupných na&nbsp;trhu</li>
+                    <li>Jsme vždy k&nbsp;dispozici na&nbsp;telefonu 24/7</li>
+                    <li>&nbsp;</li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/kamerove-systemy-cctv/jara-kontrola-kabelu-1200x800.jpg"
+      src="/img/realizace/kamerove-systemy-cctv/jara-kontrola-kabelu-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/kamerove-systemy-cctv/na-plosine-1200x800.jpg"
+      src="/img/realizace/kamerove-systemy-cctv/na-plosine-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/kamerove-systemy-cctv/avigilon-3200x1600.jpg"
+      src="/img/realizace/kamerove-systemy-cctv/avigilon-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/kamerove-systemy-cctv/wizcolor-dahua-1477x800.jpg"
+      src="/img/realizace/kamerove-systemy-cctv/wizcolor-dahua-1013x640.webp"
+      width="506"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/kamerove-systemy-cctv/kamera-tot-517x640.jpg"
+      src="/img/realizace/kamerove-systemy-cctv/kamera-tot-517x640.webp"
+      width="258"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/kamerove-systemy-cctv/rack-15-960x800.jpg"
+      src="/img/realizace/kamerove-systemy-cctv/rack-15-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/kamerove-systemy-cctv/kamery-teaser-1200x800.jpg"
+      src="/img/realizace/kamerove-systemy-cctv/kamery-teaser-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/kamerove-systemy-cctv/avigilon-new-1200x800.jpg"
+      src="/img/realizace/kamerove-systemy-cctv/avigilon-new-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/sluzby/cctv-kamery/cctv-plosina-2-1200x800.jpg"
+      src="/img/sluzby/cctv-kamery/cctv-plosina-2-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/sluzby/cctv-kamery/340ea903-a0e0-4235-9993-de672d813653-1-105-c-1024x768.jpg"
+      src="/img/sluzby/cctv-kamery/340ea903-a0e0-4235-9993-de672d813653-1-105-c-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/sluzby/cctv-kamery/cctv-dahua-1600x736.jpg"
+      src="/img/sluzby/cctv-kamery/cctv-dahua-1391x640.webp"
+      width="695"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

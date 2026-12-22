@@ -1,0 +1,25 @@
+<svg width="284" height="412" viewBox="0 0 284 412" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_452_16327)">
+<g filter="url(#filter0_f_452_16327)">
+<circle cx="-13.5" cy="441.532" r="161.5" fill="#291927"/>
+</g>
+<g filter="url(#filter1_f_452_16327)">
+<circle cx="266" cy="512.032" r="200" fill="#3D1F39"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_452_16327" x="-291" y="164.032" width="555" height="555" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="58" result="effect1_foregroundBlur_452_16327"/>
+</filter>
+<filter id="filter1_f_452_16327" x="-50" y="196.032" width="632" height="632" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="58" result="effect1_foregroundBlur_452_16327"/>
+</filter>
+<clipPath id="clip0_452_16327">
+<rect width="284" height="412" fill="white"/>
+</clipPath>
+</defs>
+</svg>

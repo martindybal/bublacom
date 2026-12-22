@@ -1,0 +1,75 @@
+/* Bootstrap 5.3 adds showing/hiding during the original theme's transitions. */
+.offcanvas:is(.show, .showing, .hiding) {
+  visibility: visible;
+}
+.offcanvas.offcanvas-menu.showing,
+.offcanvas.offcanvas-mega-menu.showing {
+  opacity: 1;
+  pointer-events: auto;
+}
+.offcanvas.offcanvas-menu.hiding,
+.offcanvas.offcanvas-mega-menu.hiding {
+  opacity: 0;
+  pointer-events: none;
+}
+.offcanvas-tab-wrapper .offcanvas-tab.showing {
+  transform: translateX(0);
+}
+.offcanvas-tab-wrapper .offcanvas-tab.hiding {
+  transform: translateX(100%);
+}
+
+.swiper.swiper-horizontal {
+  touch-action: pan-y;
+}
+
+/* Preserve the review text if scripting is disabled or fails. */
+.masonry-grid.com:not(.positioned) .masonry-item .testimonial-card.com {
+  opacity: 1;
+}
+.masonry-grid.com.positioned .masonry-item {
+  position: absolute;
+}
+
+/* Native modal, with the original site's gallery controls. */
+dialog.lg-container {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  background: transparent;
+  padding: 0;
+  border: none;
+}
+dialog.lg-container::backdrop {
+  background: transparent;
+}
+dialog.lg-container .lg-thumb-outer {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+dialog.lg-container .lg-thumb-item {
+  margin-right: 4px;
+  padding: 0;
+  background: transparent;
+}
+dialog.lg-container .lg-img-wrap {
+  display: grid;
+  place-items: center;
+  grid-template: 100% / 100%;
+  touch-action: none;
+}
+dialog.lg-container .lg-img-wrap::before,
+dialog.lg-container .lg-img-wrap::after {
+  content: none;
+}
+dialog.lg-container .lg-image {
+  transition: transform 0.3s;
+}
+dialog.lg-container .lg-image:active {
+  transition: none;
+}
+dialog.lg-container button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: -2px;
+}

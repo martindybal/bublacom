@@ -1,0 +1,28 @@
+---
+import { url } from '@/lib/url';
+interface Props {
+  src: string;
+  retina?: string;
+  width: string;
+  height: string;
+  alt?: string;
+  class?: string;
+  eager?: boolean;
+  priority?: boolean;
+}
+const { src, retina, width, height, alt = '', class: className = 'img-fluid', eager, priority } = Astro.props;
+---
+
+<picture>
+  <img
+    class={className}
+    src={url(src)}
+    srcset={retina ? `${url(src)} 1x, ${url(retina)} 2x` : undefined}
+    width={width}
+    height={height}
+    alt={alt}
+    loading={priority || eager ? 'eager' : 'lazy'}
+    fetchpriority={priority ? 'high' : undefined}
+    decoding="async"
+  />
+</picture>

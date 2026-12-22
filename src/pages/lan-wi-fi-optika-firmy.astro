@@ -1,0 +1,750 @@
+---
+import ContactModal from '@/components/ContactModal.astro';
+import ContactSection from '@/components/ContactSection.astro';
+import Cooperation from '@/components/Cooperation.astro';
+import FaqItem from '@/components/FaqItem.astro';
+import GalleryItem from '@/components/GalleryItem.astro';
+import Icon from '@/components/Icon.astro';
+import Offer from '@/components/Offer.astro';
+import Photo from '@/components/Photo.astro';
+import ServiceLinks from '@/components/ServiceLinks.astro';
+import Showcase from '@/components/Showcase.astro';
+import Site from '@/layouts/Site.astro';
+import Testimonials from '@/components/Testimonials.astro';
+import schema from '@/data/schema/lan-wi-fi-optika-firmy.json';
+---
+
+<Site
+  title="LAN, Wi-Fi a optika pro firmy — Datové sítě"
+  description="Spolehlivé firemní datové sítě, Wi-Fi infrastruktura a optické propojení kanceláří i provozů. Návrh, realizace a správa počítačových sítí."
+  schema={schema}
+>
+  <section class="container">
+    <div class="teaser com">
+      <div class="teaser__inner">
+        <div class="teaser__text-wrap">
+          <div>
+            <h1 class="h2">
+              <strong>LAN, Wi-Fi, optika </strong>pro firmy a&nbsp;podnikatele
+            </h1>
+            <p>
+              Rychlá a&nbsp;stabilní síť je&nbsp;základem každého úspěšného podnikání. Postaráme
+              se&nbsp;o&nbsp;profesionální strukturovanou kabeláž, spolehlivé Wi-Fi pokrytí i&nbsp;optické trasy - vše
+              na&nbsp;míru. Připojte se&nbsp;k&nbsp;budoucnosti bez výpadků. <br />
+              Kvalitní řešení od&nbsp;Bublacomu je&nbsp;připraveno!
+            </p>
+            <a class="btn btn-secondary" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+          <div class="teaser__product-image">
+            <Photo
+              src="/img/erby/wifi-343x358.webp"
+              retina="/img/erby/wifi-682x712.webp"
+              width="343"
+              height="358"
+              eager
+            />
+          </div>
+        </div>
+        <div class="teaser__image-wrap">
+          <Photo
+            src="/img/sluzby-uvod/firmy-430x286.webp"
+            retina="/img/sluzby-uvod/firmy-816x544.webp"
+            width="430"
+            height="287"
+            priority
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com">
+      <div class="row gy--48 flex-column-reverse flex-md-row">
+        <div class="col-md-6">
+          <div class="text-block__images">
+            <div class="text-block__image image-first">
+              <Photo
+                src="/img/ocekavejte-2/ocekavejte-lan-2-1-440x435.webp"
+                retina="/img/ocekavejte-2/ocekavejte-lan-2-1-775x767.webp"
+                width="440"
+                height="436"
+              />
+            </div>
+            <div class="text-block__image image-second">
+              <Photo
+                src="/img/ocekavejte-1/bubla1-359x480.webp"
+                retina="/img/ocekavejte-1/bubla1-706x945.webp"
+                width="359"
+                height="480"
+              />
+              <div class="text-block__icon">
+                <Photo src="/img/ikony-sluzby/lan-wifi.svg" width="64" height="64" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="text-block__inner">
+            <h6 class="subtitle">Jako náš zákazník</h6>
+            <h2 class="h2">Očekávejte</h2>
+            <div class="wysiwyg check-list text--medium">
+              <ul>
+                <li>Řešení na&nbsp;klíč od&nbsp;návrhu až po&nbsp;kompletní montáž</li>
+                <li>Úklid po&nbsp;montáži a&nbsp;zaškolení obsluhy</li>
+                <li>Spolehlivost a&nbsp;stabilitu, kterou firemním zákazníkům dodáváme již řadu let</li>
+                <li>Prémiový záruční i&nbsp;pozáruční servis</li>
+                <li>Servisní smlouvu a&nbsp;pravidelné kontroly&nbsp;</li>
+                <li>Záruku až 30 let na&nbsp;certifikovanou kabeláž</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary mt--48" data-offsetpx="-60" data-scrollto="#kontakt-form" href="#kontakt-form">
+              {' '}
+              Mám zájem{' '}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="certification-box com">
+      <div class="certification-box__left">
+        <h2 class="h1">
+          Instalujeme
+          <br />
+          <span class="icon" style="background-color: #E2B01A;">
+            <Photo src="/img/ostatni/recommendation.svg" width="40" height="40" />
+          </span>{' '}
+          ty nejlepší <br />
+          značky
+        </h2>
+      </div>
+      <div class="certification-box__right">
+        <p class="">
+          Instalujeme a&nbsp;konfigurujeme špičkové síťové prvky Ubiquiti,&nbsp;HP, Cisco, Dahua, MikroTik
+          a&nbsp;TP-Link s&nbsp;důrazem na&nbsp;výkon a&nbsp;spolehlivost.
+          <br />
+          <br />
+          Dodáváme instalační materiál od&nbsp;výrobců Solarix a&nbsp;Siemon.
+        </p>
+        <div class="certification-box__logos-wrap">
+          <div class="certification-box__logos">
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/ubiquoti-162x54.webp"
+                retina="/img/znacky/ubiquoti-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo src="/img/znacky/hp-67x64.webp" retina="/img/znacky/hp-135x128.webp" width="68" height="64" />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/cisco-162x54.webp"
+                retina="/img/znacky/cisco-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo src="/img/znacky/dahua-bile-159x50.webp" width="159" height="50" />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/solarix-162x54.webp"
+                retina="/img/znacky/solarix-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+            <div class="certification-box__logo">
+              <Photo
+                src="/img/znacky/tp-link-162x54.webp"
+                retina="/img/znacky/tp-link-324x108.webp"
+                width="162"
+                height="54"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Funkce datové a&nbsp;Wi-Fi sítě</h2>
+    <div class="mt--16"></div>
+  </div>
+  <section class="container">
+    <div class="row g--16">
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Datový rozvaděč – RACK</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Celou firemní PC síť standardně zakončujeme do&nbsp;tzv. RACKu. Zde jsou umístěny patch
+                a&nbsp;vyvazovací panely, UPS, NVR pro kamery, switche a&nbsp;routery. Vše přehledně popsané
+                a&nbsp;uspořádané.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Router, firewall, modem</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Důležité prvky PC sítě uloženy v&nbsp;RACKu zajišťují bezpečný a&nbsp;stabilní chod vaší sítě. Přehled
+                a&nbsp;správu máte jednoduše ve&nbsp;webové či&nbsp;mobilní aplikaci.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Switche – síťové přepínače</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Tento prvek je&nbsp;klíčový pro firemní síť – rozvádí internet do&nbsp;datových zásuvek a&nbsp;propojuje
+                Wi-Fi, servery, kamery, videotelefony a&nbsp;další zařízení pro plynulý provoz.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Wi-Fi Mesh síť všude</h3>
+              <div class="service-box__list"></div>
+              <p>
+                Wi-Fi Mesh zajistí spolehlivé a&nbsp;nepřerušované připojení v&nbsp;celé kanceláři či&nbsp;provozovně.
+                Rychlý internet bez výpadků pro práci, videohovory i&nbsp;firemní systémy.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Datové zásuvky&nbsp;</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Spolehlivá síť pro kanceláře i&nbsp;provozy – připojte počítače, tiskárny, servery i&nbsp;Wi-Fi Mesh
+                a&nbsp;mějte rychlé a&nbsp;stabilní připojení pomocí kabelových tras.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Optické sítě a propojení budov</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Rychlá a&nbsp;stabilní datová infrastruktura pro firmy. Zajišťuje spolehlivý přenos dat, propojení
+                kanceláří a&nbsp;bezproblémový chod firemních systémů.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">&nbsp;Záložní zdroj UPS</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                UPS udrží v&nbsp;provozu firemní systémy, servery i&nbsp;kancelářskou techniku. Zabrání ztrátě dat
+                a&nbsp;výpadkům, které&nbsp;by&nbsp;mohly narušit chod firmy. Je&nbsp;skvělý doplněk PC sítě.&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="service-box com type2 type2b">
+          <div class="service-box__body">
+            <div>
+              <h3 class="h3">Kabeláž pro PC a IoT</h3>
+              <div class="service-box__list"></div>
+              <p class="">
+                Správně navržená síťová infrastruktura umožní bezproblémový chod firemních systémů. Rychlé
+                a&nbsp;spolehlivé připojení pro kanceláře, provozy i&nbsp;chytré technologie. Kabeláže se&nbsp;zárukou
+                30let.&nbsp;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <div class="container">
+    <h2>Proč s&nbsp;námi spolupracovat</h2>
+    <div class="mt--8"></div>
+  </div>
+  <section class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Jsme šetrní k zásahu do nemovitostí</h6>
+            <p class="">
+              Důkladná příprava tras. Kabely a&nbsp;jednotlivé komponenty pečlivě rozmístíme s&nbsp;ohledem
+              na&nbsp;funkčnost a&nbsp;design prostoru. Minimalistická a&nbsp;estetická instalace je&nbsp;standard.
+              Zásah do&nbsp;vaší budovy bude co&nbsp;nejmenší.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Každý systém je unikátní a šitý na míru</h6>
+            <p class="">
+              Každá firma má specifické potřeby, proto navrhujeme veškeré sítě s&nbsp;ohledem na&nbsp;bezpečnost, provoz
+              a&nbsp;efektivitu. Nabízíme unikátní řešení, které&nbsp;zajistí maximální kontrolu a&nbsp;ochranu vašeho
+              podnikání.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>S námi od Alarmu po Žárovku</h6>
+            <p class="">
+              Víme, jak náročné je&nbsp;řídit svůj byznys – proto nabízíme dlouhodobou spolupráci nejen v&nbsp;oblasti
+              zabezpečení objektů. S&nbsp;námi máte silnoproud, slaboproud a&nbsp;IT pod&nbsp;jednou střechou. Šetříte
+              váš čas i&nbsp;prostředky.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="text-box com">
+          <div class="text-box__logo">
+            <Photo src="/img/ikony/icon-sample-1.svg" width="36" height="36" />
+          </div>
+          <div class="text-box__wrap">
+            <h6>Už žádné složité návody</h6>
+            <p class="">
+              Vaše pohodlí a&nbsp;znalost systému jsou pro nás klíčové. Proto vás i&nbsp;tým detailně zaškolíme, abyste
+              využili systém na&nbsp;100&nbsp;%. Instalace do&nbsp;mobilů a&nbsp;PC je&nbsp;samozřejmostí. A&nbsp;pokud
+              si nebudete vědět rady – stačí nám zavolat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <Showcase offers>
+    <Offer duration="2 dny" offer="133">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/velka-firma-431x238.webp"
+        retina="/img/typove-realizace/velka-firma-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Optika</h3>
+        <p>Cena: od 40 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>2x SFP modul</li>
+        <li>2x optický převodník</li>
+        <li>2x Optická vana s uložením svárů</li>
+        <li>Optický kabel</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>montáž s úklidem</li>
+        <li>konfigurace</li>
+        <li>zaškolení</li>
+        <li>servisní smlouva</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>Kde metalické kabely nestačí, nastupujeme s optikou.</li>
+        <li>Optické propoje v rámci budov i areálů včetně aktivních prvků – od 100&nbsp;m do 10&nbsp;km.</li>
+        <li>Možnost použití samonosného venkovního kabelu s délkou jednotlivých převěsů až 150&nbsp;m.</li>
+        <li>Kabel je dielektrický, nedochází tedy ke galvanickému propojení koncových bodů.</li>
+      </Fragment>
+    </Offer>
+    <Offer duration="2 dny" offer="131">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/mala-firma-431x238.webp"
+        retina="/img/typove-realizace/mala-firma-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Standard LAN a Wi-Fi</h3>
+        <p>Cena: od 78 000,- bez DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>Firewall Ubiquiti</li>
+        <li>PoE Switch Ubiquiti</li>
+        <li>3× Wi-Fi AP Ubiquiti</li>
+        <li>vybavená racková skříň</li>
+        <li>8× Datová zásuvka</li>
+        <li>UPS – záložní zdroj 230&nbsp;V</li>
+        <li>Kabeláž&nbsp;</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>montáž s úklidem</li>
+        <li>konfigurace</li>
+        <li>zaškolení</li>
+        <li>uživatelská správa sítě přes aplikaci UniFi</li>
+        <li>servisní smlouva</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>
+          <p>propojení zařízení ve firmě s možností přehledů a správy uživatelů</p>
+        </li>
+        <li>
+          <p>rychlá a stabilní komunikace všech síťových prvků a přístup k internetu</p>
+        </li>
+        <li>propojení všech síťových zařízení v jednoduché Mesh síti, základní propojení PC, tiskárny a NAS</li>
+      </Fragment>
+    </Offer>
+    <Offer duration="3 dny" offer="132">
+      <Photo
+        slot="image"
+        src="/img/typove-realizace/stredni-firma-431x238.webp"
+        retina="/img/typove-realizace/stredni-firma-862x476.webp"
+        width="431"
+        height="238"
+      />
+      <Fragment slot="title">
+        <h3 class="h4">Premium LAN a Wi-Fi</h3>
+        <p>Cena: od 115 000,- včetně 12% DPH</p>
+      </Fragment>
+      <Fragment slot="installation">
+        <li>Firewall Ubiquiti</li>
+        <li>PoE Switch Ubiquiti</li>
+        <li>6× Wi-Fi AP Ubiquiti</li>
+        <li>Vybavená racková skříň</li>
+        <li>UPS – záložní zdroj 230&nbsp;V</li>
+        <li>20× Datová zásuvka</li>
+        <li>Kabeláž&nbsp;</li>
+      </Fragment>
+      <Fragment slot="services">
+        <li>návrh systému</li>
+        <li>montáž s úklidem</li>
+        <li>konfigurace</li>
+        <li>zaškolení</li>
+        <li>uživatelská správa sítě přes aplikaci UniFi</li>
+        <li>servisní smlouva</li>
+      </Fragment>
+      <Fragment slot="purpose">
+        <li>
+          <p>propojení zařízení ve firmě s možností přehledů a správy uživatelů</p>
+        </li>
+        <li>
+          <p>rychlá a stabilní komunikace všech síťových prvků a přístup k internetu</p>
+        </li>
+        <li>propojení všech síťových zařízení v jednoduché Mesh síti, základní propojení PC, tiskárny a NAS</li>
+      </Fragment>
+    </Offer>
+  </Showcase>
+  <ContactModal offer />
+  <Cooperation />
+  <div class="mt--120"></div>
+  <section class="bg-color--white py--120">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 col-md-5 col-lg-4">
+          <div class="pe--24">
+            <h2 class="h2">Co byste měli mít připraveno před realizací + FAQ</h2>
+            <a class="btn btn-outline-black" href="#kontakt-form">
+              Mám zájem
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7 col-lg-7 offset-lg-1">
+          <div class="accordion">
+            <FaqItem number="1" question={"Promyslete si, co vaše firemní síť bude potřebovat\u00a0"} open>
+              <p class="">
+                <strong>✅ Požadavky na&nbsp;síť</strong> – Počet zařízení, typy připojení (LAN/Wi-Fi), rychlost
+                internetu, bezpečnostní požadavky.
+                <br />
+                <strong>✅ Plán kabeláže</strong> – Strukturovaná kabeláž, umístění rackových skříní, připojení
+                kanceláří, výrobních hal, skladů.
+                <br />
+                <strong>✅ Technické specifikace</strong> – Požadované síťové prvky (switche, routery, AP), výrobci
+                a&nbsp;další preference (Ubiquiti, Cisco,&nbsp;HP, TP-Link).
+                <br />
+                <strong>✅ Napájení a&nbsp;zálohování</strong> – UPS, PoE pro IP telefony a&nbsp;kamery, možnost
+                redundantního napájení.
+                <br />
+                <strong>✅ Bezpečnostní řešení</strong> – jaký firewall, segmentace sítě (VLAN), antivirová ochrana,
+                přístupové politiky.
+                <br />
+                <strong>✅ Možnost rozšíření</strong> – plán do&nbsp;budoucna, škálovatelnost sítě, připravenost
+                na&nbsp;optické propojení.
+              </p>
+            </FaqItem>
+            <FaqItem number="2" question="Další postupné kroky a body k promyšlení">
+              <p class="">
+                <strong>✅ Plán, nejlépe projekt</strong> – lépe uchopíte náklady na&nbsp;kabeláže, hardware, instalaci,
+                správu, pravidelnou údržbu.
+                <br />
+                <strong>✅ Rozpočet</strong> – u&nbsp;větších rozsahů je&nbsp;nutné mít položkový rozpočet,
+                u&nbsp;menších vám pomůžeme s&nbsp;nabídkou my.
+                <br />
+                <strong>✅ Prostor pro serverovnu</strong> – umístění RACKů, klimatizace, zabezpečení, dostatečná
+                kapacita pro další rozvoj.
+                <br />
+                <strong>✅ Internetové připojení</strong> – jakou rychlost potřebujete a&nbsp;jaké připojení nabízí
+                poskytovatel? Zvažte i&nbsp;záložní připojení přes LTE.
+                <br />
+                <strong>✅ Správa a&nbsp;monitoring</strong> – budete požadovat naši IT podporu, vzdálený dohled
+                a&nbsp;pravidelnou údržbu?
+                <br />✅ <strong>Serverovna</strong> – síťové prvky umístěte do&nbsp;racků s&nbsp;chlazením
+                a&nbsp;ochranou proti prachu. Ideální je&nbsp;uzamykatelná, klimatizovaná místnost.
+              </p>
+            </FaqItem>
+            <FaqItem number="3" question={"Majitelé firem a IT oddělení nejčastěji zajímá\u00a0"}>
+              <p>
+                ✅ <strong>Jaké prvky by&nbsp;měla obsahovat serverovna?</strong>
+                <br />
+                Klimatizaci, UPS, přístupový systém, monitoring prostředí a&nbsp;přehlednou strukturovanou kabeláž
+                v&nbsp;RACKu.
+                <br />✅ <strong>Jak zajistit budoucí rozšíření firemní sítě?</strong>
+                <br />
+                Plánujte dostatečnou kapacitu switchů a&nbsp;routerů, ponechte rezervy v&nbsp;RACKu a&nbsp;kabelových
+                trasách, využívejte modulární komponenty.
+                <br />
+                <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                  ✅{' '}
+                </span>
+                <strong>
+                  Jaké jsou hlavní výhody optických sítí?
+                  <br />
+                </strong>
+                <span style="background-color: rgba(0, 0, 0, 0); letter-spacing: 0px; text-align: var(--bs-body-text-align);">
+                  Vyšší rychlost, nižší latence, odolnost proti rušení a&nbsp;možnost delšího přenosu bez ztráty
+                  signálu.
+                  <br />
+                </span>
+                ✅ <strong>Jaké jsou hlavní výhody strukturované kabeláže?</strong>
+                <br />
+                Zajišťuje přehlednost, spolehlivost a&nbsp;snadnou správu s&nbsp;možností budoucího rozšíření.
+                <br />✅ <strong>Zvládnete i&nbsp;restrukturalizace RACKů a&nbsp;serveroven?</strong>
+                <br />
+                Ano, máme řadu zkušeností s&nbsp;úpravou racků a&nbsp;síťových prvků i&nbsp;za&nbsp;provozu. Učesat
+                RACKy je&nbsp;pro nás hračka!
+              </p>
+            </FaqItem>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--120"></div>
+  <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Až 96 % velkých <br />
+              firem
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-graph-1-53x56.webp" width="53" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              …používá ke&nbsp;své komunikaci online nástroje. A&nbsp;více než 53 % firem umožní vzdálený přístup
+              k&nbsp;firmě.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              100% Wi-Fi
+              <br /> Mesh síť
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-shield-56x53.webp" width="56" height="53" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p>
+              Užijte si <strong>nepřerušované připojení</strong> při&nbsp;pohybu po&nbsp;celém objektu či&nbsp;areálu
+              firmy.&nbsp;
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4 col-lg-4">
+        <div class="text-box com type3">
+          <div class="text-box__top">
+            <h3>
+              Ušetříte čas <br /> i ropu
+            </h3>
+            <div class="text-box__logo">
+              <Photo src="/img/ikony/icon-pig-1-56x56.webp" width="56" height="56" />
+            </div>
+          </div>
+          <div class="text-box__wrap">
+            <p class="">
+              Využití moderních komunikačních nástrojů a&nbsp;platforem pro online schůzky může snížit potřebu
+              služebních cest.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="mt--80"></div>
+  <section class="container">
+    <div class="text-block com type2">
+      <div class="row gy--48 flex-column-reverse flex-md-row flex-md-row">
+        <div class="col-md-4">
+          <div class="text-block__images-inner">
+            <div class="text-block__images">
+              <div class="text-block__image image-first">
+                <div class="text-block__image image-first">
+                  <Photo src="/img/ostatni/text-block-sample2-716x986.webp" width="358" height="493" />
+                </div>
+                <div class="text-block__icon">
+                  <Photo src="/img/ikony/icon-repair.svg" width="64" height="64" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="text-block__inner">
+            <h2 class="h2">Záruční a pozáruční servis</h2>
+            <div class="wysiwyg check-list text--medium">
+              <div class="row gy--16 gx--32">
+                <div class="col-lg-6">
+                  <ul>
+                    <li>O váš systém budeme servisně pečovat</li>
+                    <li>
+                      Garance výjezdní doby dle sjednané servisní smlouvy.
+                      <br />
+                      Pravidelnými kontrolami odhalíme a&nbsp;vyřešíme případné potíže včas&nbsp;
+                    </li>
+                    <li>
+                      Nabízíme i&nbsp;službu okamžité „výměny kus za&nbsp;kus“.
+                      <br />
+                      Jsme vždy k&nbsp;dispozici na&nbsp;telefonu
+                    </li>
+                  </ul>
+                </div>
+                <div class="col-lg-6"></div>
+              </div>
+            </div>
+            <a class="btn btn-dark btn-icon px--20 mt--40" href="#kontakt-form">
+              {' '}
+              Mám zájem <Icon name="arrow-right" class="svg-icon arrow" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Showcase>
+    <GalleryItem
+      full="/img/realizace/lan-wi-fi-optika/optika-vana-1024x768.jpg"
+      src="/img/realizace/lan-wi-fi-optika/optika-vana-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/lan-wi-fi-optika/optika-ftth-768x800.jpg"
+      src="/img/realizace/lan-wi-fi-optika/optika-ftth-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/lan-wi-fi-optika/vyvazany-rack-768x800.jpg"
+      src="/img/realizace/lan-wi-fi-optika/vyvazany-rack-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/lan-wi-fi-optika/rack-a-lsoh6-1024x768.jpg"
+      src="/img/realizace/lan-wi-fi-optika/rack-a-lsoh6-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/lan-wi-fi-optika/rack-pred-dokoncenim-768x800.jpg"
+      src="/img/realizace/lan-wi-fi-optika/rack-pred-dokoncenim-480x640.webp"
+      width="240"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/lan-wi-fi-optika/svarovani-1500x800.jpg"
+      src="/img/realizace/lan-wi-fi-optika/svarovani-853x640.webp"
+      width="426"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/lan-wi-fi-optika/evs-a-lan-dav-1200x800.jpg"
+      src="/img/realizace/lan-wi-fi-optika/evs-a-lan-dav-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/lan-wi-fi-optika/ruce-detail-lan-1200x800.jpg"
+      src="/img/realizace/lan-wi-fi-optika/ruce-detail-lan-958x640.webp"
+      width="479"
+      height="320"
+    />
+    <GalleryItem
+      full="/img/realizace/kamerove-systemy-cctv/jara-kontrola-kabelu-1200x800.jpg"
+      src="/img/realizace/kamerove-systemy-cctv/jara-kontrola-kabelu-958x640.webp"
+      width="479"
+      height="320"
+    />
+  </Showcase>
+  <Testimonials />
+  <section id="kontakt-form"></section>
+  <ContactSection />
+  <ServiceLinks />
+</Site>

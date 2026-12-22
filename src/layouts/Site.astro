@@ -1,0 +1,63 @@
+---
+import Navigation from '@/components/Navigation.astro';
+import QuickContact from '@/components/QuickContact.astro';
+import ContactModal from '@/components/ContactModal.astro';
+import Footer from '@/components/Footer.astro';
+import organization from '@/data/schema/organization.json';
+import { url } from '@/lib/url';
+import '../scripts/site.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  schema?: object;
+}
+
+const { title, description, schema = organization } = Astro.props;
+const path = Astro.url.pathname.slice(import.meta.env.BASE_URL.length).replace(/\/$/, '');
+const canonical = new URL('/' + path, 'https://www.bublacom.cz');
+---
+
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>{title} | Bublacom</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:type" content="article" />
+    <meta property="og:image" content={new URL(url('/BUBLACOM_OG.jpg'), Astro.site)} />
+    {title !== '404' && <link rel="canonical" href={canonical} />}
+    <!-- Keep this public preview out of search until the domain is switched. -->
+    <meta name="robots" content="noindex,follow" />
+    <link rel="icon" sizes="96x96" href={url('/favicon/favicon-96x96.png')} />
+    <link rel="icon" href={url('/favicon/favicon.ico')} />
+    <link rel="apple-touch-icon" sizes="180x180" href={url('/favicon/apple-touch-icon.png')} />
+    <link rel="preload" href={url('/fonts/inter/Inter24pt-Regular.woff2')} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={url('/fonts/poppins/Poppins-SemiBold.woff2')} as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" media="screen" href={url('/css/cookieconsent.css')} />
+    <link rel="stylesheet" media="screen" href={url('/css/theme.min.css')} />
+    <link rel="stylesheet" media="screen" href={url('/css/swiper-bundle.min.css')} />
+    <style is:inline>
+      html:not([style*='--']) #mobileMenu,
+      html:not([style*='--']) #megamenus {
+        display: none;
+      }
+    </style>
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />
+  </head>
+  <body>
+    <Navigation />
+    <QuickContact />
+    <div class="content com mt--24" role="main">
+      <slot />
+    </div>
+    <ContactModal />
+    <Footer />
+    <script>
+      import '../scripts/site.js';
+    </script>
+  </body>
+</html>

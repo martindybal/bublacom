@@ -1,0 +1,438 @@
+---
+import Photo from '@/components/Photo.astro';
+import Stars from '@/components/Stars.astro';
+---
+
+<section class="position-relative bg-color--dark-purple overflow-hidden pt--144 pb--80">
+  <div class="gallery-image com bg-logo">
+    <Photo src="/img/samples/logo-bg-dark.png" width="936" height="auto" />
+  </div>
+  <div class="container">
+    <h6 class="subtitle color--primary">Reference</h6>
+    <h2 class="h1 color--white font-weight-600 mt--0 mb--20">Zákazníci jsou s námi spokojení</h2>
+    <div class="review-boxes com">
+      <div class="review-box">
+        <div class="review-box__review static">
+          <span>99 %</span>
+        </div>
+        <div class="review-box__text">
+          <strong>Zákazníků nás doporučuje</strong>
+        </div>
+      </div>
+      <div class="review-box">
+        <div class="review-box__review">
+          <Photo
+            src="/img/hodnoceni/bublacom-firmy-cz-4x-1-64x63.webp"
+            retina="/img/hodnoceni/bublacom-firmy-cz-4x-1-128x127.webp"
+            width="64"
+            height="64"
+          />
+        </div>
+        <div class="review-box__text">
+          <strong>Hodnocení od zákazníků na Firmy.cz</strong>
+        </div>
+      </div>
+      <div class="review-box">
+        <div class="review-box__review">
+          <Photo
+            src="/img/hodnoceni/bublacom-google-hvezdy-4x-1-64x64.webp"
+            retina="/img/hodnoceni/bublacom-google-hvezdy-4x-1-128x128.webp"
+            width="64"
+            height="64"
+          />
+        </div>
+        <div class="review-box__text">
+          <strong>Hodnocení od zákazníků na Google.com</strong>
+        </div>
+      </div>
+    </div>
+    <div class="mt--80"></div>
+    <div class="swiper-cards com swiper-cards--testimonials swiper-outer-paging">
+      <div class="swiper-title">
+        <div class="swiper-arrows">
+          <div class="swiper-arrows-inner">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-outer-box">
+        <div class="swiper js-swiper-cards" data-outer-paging=".swiper-outer-paging">
+          <ul class="swiper-wrapper mb--0">
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Doporučujeme firmu Bublacom. Vše od nabídky po realizaci proběhlo bez problémů. Milý a osobní
+                      přístup ke klientovi řadí tuto firmu dnes již velmi vzácně jako k top firmám, které mám na domě
+                      pracovali.&nbsp;
+                      <br />
+                      Díky moc a přejeme hodně klientů. Kuchařovi, Zlín
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Zuzana Janků</h6>
+                        <p>recenze z Firmy.cz</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Proveden rozvod internetové sítě v celém domě, likvidace starých rozvodů, za provozu a v "horších"
+                      pracovních podmínkách. Naprosto perfektní spolupráce. Práce a komunikace s pracovníky výborná.
+                      Vřele doporučuji tuto firmu.
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Barbora Vrágová</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Jsem velmi spokojen rychlou a bezproblémovou, profesionální montáži.&nbsp;Systém funguje bezvadně.
+                      Komunikace stoprocentní.&nbsp;Mohu opravdu vřele doporučit.
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Bojan Brtko</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Firmu Bublacom s.r.o. můžu jen doporučit. Byl jsem velmi spokojený,ve všem hodně poradili a na čem
+                      jsme se domluvili,bylo realizováno. Za mě super práce, komunikace a přístup.
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>David Vystrčil</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Super přístup, profesionální a vstřícné jednání, rychlá reakce, vhodny návrh a doporučení pro
+                      řešení konkrétní situace zabezpečení domu... Je na ně spolehnutí, muzu jen doporucit 👍
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Filip Juračka</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Vaši pracovníci jsou odbornici na svém místě, komunikace bez výhrad. Jsem spokojená ,děkuji Vám.
+                      Celé vaší společnosti děkuji za přístup a kvalitně odvedenou práci, taky Vám všem přeji klidné a
+                      spokojené Vánoční svátky v Novém roce pevné zdraví a dobrou spolupráci i nadále.
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Hana Velflova</h6>
+                        <p>recenze z Firmy.cz</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Oceňuji u této firmy komplexni služby, které nabízeji tj. od odborného návrhu řešení až po
+                      kvalitní montáž. Základem každé dobré firmy jsou její zaměstnanci a s provedením prací od
+                      Bublacomu jsem byl spokojen
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Igor Sabrsula</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Profesionální přístup, samotná realizace i následný servis je na velmi vysoké úrovni! Firmu
+                      Bublacom s.r.o. vřele doporučuji!
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Jakub Cenek</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Profesionální přístup, výborná domluva, tým s perfektními znalostmi v oboru.&nbsp;Tuto firmu
+                      rozhodně doporučuji.
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Jaromír Matějka</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Profesionální přístup, vstřícné jednání, ochota, spolehlivost. Moderní společnost fungující
+                      technicky, administrativně, lidsky. Děkujeme za spolupráci!
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Jiří Hofman</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Perfektní služby za super cenu! Spolupráce s týmem Bublacom s.r.o. byla skvělá. Vše proběhlo dle
+                      našich představ a s maximální profesionalitou. Rozhodně doporučujeme.
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Josef Orlovský</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Vše bez problémů, otevřená a férová komunikace, rychlá realizace, maximální spokojenost,
+                      doporučuji!
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Kamil Barta</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Výborná &nbsp;komunikace a přístup.Skvěle &nbsp;odvedená &nbsp;práce,zatím &nbsp;naprostá
+                      &nbsp;spokojenost.Firmu &nbsp;vřele &nbsp;doporučuji.
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Miroslav Smělík</h6>
+                        <p>recenze z Firmy.cz</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Na firmě se mě líbí její dochvilnost, kvalita a rychlost práce. Vždy byl dodržen termín zakázky.
+                      Rychlá reakce na poptávku. Velká ochota při řešení problémů vzniklých při realizaci. Určitě bych
+                      spolupráci doporučil firmám i jednotlivcům (např. při realizaci zabezpečení domů, elektrických
+                      rozvodů,...)
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Petr Mahdal</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Vědí jak na to, kamerové a bezpečnostní systémy šlapou roky bez vážných problémů. Dobrá domluva a
+                      komunikace. Ochota pořešit věci dle potřeb.
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Petr Matyas</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      Líbilo se mi zejména přátelské vystupování a to nejen majitele, ale celého teamu. Nicméně důležitá
+                      pro mě byla nadstandartní komunikace při tvorbě cenové nabídky, zaškolení a realizaci instalace
+                      bezpečnostního systému. Vyzdvihnout také musím rychlost a ochotu pomoci i mimo pracovní dobu!
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Petr Zbožínek</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="swiper-slide align-items-stretch">
+              <div class="testimonial-card com">
+                <div class="card-body">
+                  <div class="card-body-top">
+                    <Stars rating={5} />
+                    <p>
+                      S firmou Bublacom s.r.o jsme velice spokojeni! Vedoucí firmy velmi příjemný, ochotný a vstřícný,
+                      vše vysvětlí, poradí a navrhne do posledního detailu. Kluci při realizaci montáže moc šikovní,
+                      pečliví profesionálové s příjemným vystupováním. Všem vřele doporučujeme využítí jejich
+                      služeb!&nbsp;
+                    </p>
+                  </div>
+                  <div class="card-body-bottom">
+                    <div class="testimonial-author">
+                      <div class="text-inner">
+                        <h6>Zdeněk Nevařil</h6>
+                        <p>recenze z Google</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+          <div class="swiper-nav d-none">
+            <div class="swiper-scrollbar"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

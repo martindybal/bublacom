@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://www.bublacom.cz/kontakt#localbusiness",
+  "name": "Bublacom s.r.o.",
+  "description": "Navrhneme a zrealizujeme řešení na míru – elektroinstalace, elektronické zabezpečovací systémy, kamerové systémy, videotelefony, počítačové sítě LAN/Wi-Fi/optika, IT služby, chytré řízení budov, fotovoltaika a nabíjecí stanice, hromosvody a elektrická požární signalizace.",
+  "url": "https://www.bublacom.cz/kontakt",
+  "telephone": "+420608708387",
+  "email": "info@bublacom.cz",
+  "image": "https://www.bublacom.cz/BUBLACOM_OG.jpg",
+  "logo": "https://www.bublacom.cz/build/img/logo.svg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Bystřice pod Lopeníkem 45",
+    "addressLocality": "Bystřice pod Lopeníkem",
+    "addressRegion": "Zlínský kraj",
+    "postalCode": "687 55",
+    "addressCountry": "CZ"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.976363,
+    "longitude": 17.762884
+  },
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJ6SjKcY5nE0cR5nMCQjMJaPQ",
+  "openingHours": "Mo-Fr 07:00-16:00",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "07:00",
+      "closes": "16:00"
+    }
+  ],
+  "priceRange": "$$",
+  "paymentAccepted": "Bankovní převod, Hotovost",
+  "currenciesAccepted": "CZK",
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "okres Zlín"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "okres Uherské Hradiště"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "okres Kroměříž"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "okres Vsetín"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "okres Hodonín"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "okres Břeclav"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/bublacom"
+  ],
+  "parentOrganization": {
+    "@type": "Organization",
+    "@id": "https://www.bublacom.cz/#organization",
+    "name": "Bublacom s.r.o.",
+    "url": "https://www.bublacom.cz/",
+    "logo": "https://www.bublacom.cz/build/img/logo.svg",
+    "vatID": "CZ07944829",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "IČ",
+      "value": "07944829"
+    }
+  }
+}

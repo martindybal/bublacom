@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.bublacom.cz/kamerove-systemy-obce-mesta#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kde je nejdůležitější umístit kamery v městských či školních areálech?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na vstupy, hlavní chodby, parkoviště, dětská hřiště a problémové lokality s vyšším rizikem vandalismu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zajistit ochranu osobních údajů při monitorování veřejného prostoru?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je nutné dodržet legislativu a zajistit, aby záznamy byly chráněny proti zneužití. Informace o monitorování musí být veřejně dostupné."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaký kamerový systém je vhodný pro školy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Odolné kamery s vysokým rozlišením a funkcí detekce pohybu, které lze napojit na školní bezpečnostní systém."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak lze zajistit, aby kamery fungovaly i během výpadku proudu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Doporučujeme záložní bateriové zdroje (UPS). Ty ke kamerovému systému dodáváme jako základ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak často je nutná revize systému v obcích a školách?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Minimálně jednou ročně, aby se předešlo výpadkům a zajistila se maximální funkčnost."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaké výhody má inteligentní kamerový systém pro obce a školy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Moderní systémy umí rozpoznat podezřelou aktivitu, automaticky upozornit správce objektu a integrovat se s nouzovými hlášeními či alarmy, čímž zvyšují bezpečnost. Umíme i detekci zbraní nebo výstřelu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mohou kamery pomoci s prevencí kriminality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, přítomnost kamer snižuje kriminalitu a pomáhá při vyšetřování incidentů."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaký typ záznamového úložiště je nejlepší pro veřejné instituce?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bezpečné servery s dostatečnou kapacitou a šifrováním, které splňují normy pro ochranu dat."
+      }
+    }
+  ]
+}
