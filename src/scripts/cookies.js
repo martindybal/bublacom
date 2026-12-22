@@ -1,6 +1,7 @@
 import { run } from 'vanilla-cookieconsent';
 
 run({
+  root: '#consent',
   revision: 1,
   cookie: { name: 'bublacom_consent', path: import.meta.env.BASE_URL },
   guiOptions: {

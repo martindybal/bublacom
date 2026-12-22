@@ -13,17 +13,19 @@ import schema from '@/data/schema/kontakt.json';
 >
   <section class="container">
     <div class="py--40 text-center">
-      <h2 class="h2 color--purple">Kontaktní údaje</h2>
+      <h1 class="h2 color--purple">Kontaktní údaje</h1>
     </div>
     <div class="row g--20">
       <div class="col-md-7">
         <div class="full-page-image com no-opacity fill-height rounded--16">
           <Photo
             src="/img/kontakt/mapa-green-1-1-1332x632.webp"
+            alt="Bublacom sídlí v Bystřici pod Lopeníkem, jihovýchodně od Uherského Brodu."
             retina="/img/kontakt/mapa-green-1-1-2216x1051.webp"
             width="1332"
             height="632"
-            eager
+            sizes="(max-width: 575px) calc(100vw - 24px), 1332px"
+            priority
           />
         </div>
       </div>
@@ -72,7 +74,6 @@ import schema from '@/data/schema/kontakt.json';
               retina="/img/tym/bublik-pic-4x-325x456.webp"
               width="163"
               height="228"
-              eager
             />
           </div>
         </div>
@@ -84,7 +85,6 @@ import schema from '@/data/schema/kontakt.json';
             retina="/img/tym/kontakt-teaser-800x1080.webp"
             width="400"
             height="540"
-            eager
           />
         </div>
       </div>
@@ -115,7 +115,6 @@ import schema from '@/data/schema/kontakt.json';
               retina="/img/tym/machala-pic-kopie-4x-329x456.webp"
               width="165"
               height="228"
-              eager
             />
           </div>
         </div>

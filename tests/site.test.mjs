@@ -30,7 +30,7 @@ for (const file of files) {
     if (href && el.tagName !== 'link') links.push(href);
     if (el.tagName === 'link' && attrs.rel !== 'canonical') links.push(href);
     if (src) links.push(src);
-    if (srcset) links.push(...srcset.split(',').map(s => s.trim().split(/\s+/)[0]));
+    if (srcset && !srcset.startsWith('data:')) links.push(...srcset.split(',').map(s => s.trim().split(/\s+/)[0]));
     if (attrs['data-bs-target']) links.push(attrs['data-bs-target']);
     if (attrs['data-scrollto']) links.push(attrs['data-scrollto']);
     if (el.tagName === 'form') assert.equal(attrs.method, 'dialog', path + ' unexpected form submission');
@@ -48,6 +48,15 @@ test('published pages include all migrated routes and the custom 404', () => {
   for (const source of sources) {
     const route = source === '404.astro' ? '404.html' : source.replaceAll('\\', '/').replace(/(index)?\.astro$/, '');
     assert(pages.has(config.base + route + (route && route !== '404.html' ? '/' : '')), source);
+  }
+});
+
+test('every page has one primary heading and every dialog or panel has a valid label', () => {
+  for (const [path, { html, ids }] of pages) {
+    if (!path.endsWith('/404.html')) assert.equal(html.match(/<h1\b/g)?.length, 1, path);
+    for (const [, labels] of html.matchAll(/aria-labelledby="([^"]+)"/g)) {
+      for (const label of labels.split(/\s+/)) assert(ids.has(label), path + ' → ' + label);
+    }
   }
 });
 

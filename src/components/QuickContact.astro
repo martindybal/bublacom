@@ -26,12 +26,15 @@ import Photo from '@/components/Photo.astro';
       <div class="offcanvas-body">
         <div class="person-wrap">
           <div class="person-img">
-            <Photo
-              src="/img/tym/contact-block-person-1-130x190.webp"
-              retina="/img/tym/contact-block-person-1-261x380.webp"
-              width="131"
-              height="190"
-            />
+            <template data-panel-photo>
+              <Photo
+                src="/img/tym/contact-block-person-1-130x190.webp"
+                retina="/img/tym/contact-block-person-1-261x380.webp"
+                width="131"
+                height="190"
+                eager
+              />
+            </template>
           </div>
           <h5>Jaroslav Bublík</h5>
           <div class="d-flex flex-column">

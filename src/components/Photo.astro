@@ -9,20 +9,39 @@ interface Props {
   class?: string;
   eager?: boolean;
   priority?: boolean;
+  defer?: boolean;
+  sizes?: string;
 }
-const { src, retina, width, height, alt = '', class: className = 'img-fluid', eager, priority } = Astro.props;
+const { src, retina, width, height, alt = '', class: className = 'img-fluid', eager, priority, defer, sizes } =
+  Astro.props;
+const dimensions = (path?: string) => path?.match(/-(\d+)x(\d+)\.\w+$/);
+const original = dimensions(src);
+const highRes = dimensions(retina);
+const srcset = retina && (
+  sizes && original && highRes
+    ? `${url(src)} ${original[1]}w, ${url(retina)} ${highRes[1]}w`
+    : `${url(src)} 1x, ${url(retina)} 2x`
+);
+// Preserve intrinsic ratios in auto-width sliders even before the image is fetched.
+const spacer = defer && !priority && !eager
+  ? 'data:image/svg+xml,' + encodeURIComponent(
+      `<svg xmlns="http://www.w3.org/2000/svg" width="${original?.[1] ?? width}" height="${original?.[2] ?? height}"/>`,
+    )
+  : undefined;
 ---
 
 <picture>
+  {spacer && <source media="(scripting: enabled)" srcset={spacer} data-deferred-photo />}
   <img
     class={className}
     src={url(src)}
-    srcset={retina ? `${url(src)} 1x, ${url(retina)} 2x` : undefined}
+    srcset={srcset}
+    sizes={original && highRes ? sizes : undefined}
     width={width}
     height={height}
     alt={alt}
     loading={priority || eager ? 'eager' : 'lazy'}
     fetchpriority={priority ? 'high' : undefined}
-    decoding="async"
+    decoding={priority || eager ? 'sync' : 'async'}
   />
 </picture>

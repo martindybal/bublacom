@@ -56,6 +56,14 @@ Formuláře se dají vyplnit a ověřují vstupy. Při pokusu o odeslání zobra
 - [#3 Nové hodnocení zákazníka](https://github.com/martindybal/bublacom/issues/3)
 - [#4 Externí chat Smartsupp](https://github.com/martindybal/bublacom/issues/4)
 
+## Rychlost a přechody
+
+Astro ClientRouter při interním přechodu ponechá na obrazovce původní stránku, zatímco se připravuje nová. Na hlavní obrázky čeká nejvýše 350 ms po načtení HTML. Skripty v `src/scripts/site.js` po výměně obsahu znovu zapnou galerie, menu a formuláře. Při přidání nového ovládacího prvku ošetřete i úklid při odchodu ze stránky.
+
+V komponentě `Photo` použijte `priority` pro hlavní fotografii a `eager` pro další nezbytné obrázky v prvním pohledu. Vzdálené sekce s atributem `defer` začnou načítat fotografie 640 px před vstupem do obrazovky. Ostatní fotky používají nativní odložené načítání. Pro nové jazyky mimo latinku zkontrolujte znaky v písmech podle [návodu ve skriptu](scripts/subset-fonts.py).
+
+Na náhledové doméně zajišťuje [úprava výsledného HTML](scripts/pages-html.mjs), že se při navigaci nepřepisují moduly a veřejné e-mailové odkazy. Platí jen pro tento projekt.
+
 Náhled má `noindex` a kanonické odkazy míří na originál. Nespouští produkční měření Google Tag Manageru, chat ani Turnstile. Při budoucí změně domény upravte `site` a `base` v [astro.config.mjs](astro.config.mjs), prověřte integrace, adresy v metadatech a nastavení indexace v [Site.astro](src/layouts/Site.astro).
 
 Design, texty a média původního webu jsou převzaty se svolením provozovatele pro Bublacom. Licence písem je v [public/fonts/OFL.txt](public/fonts/OFL.txt).

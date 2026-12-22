@@ -18,10 +18,12 @@ const { full, ...thumbnail } = Astro.props;
     <a
       class="gallery-image com lightbox"
       data-gallery="realizace"
+      data-astro-reload
+      data-astro-prefetch="false"
       href={url(full)}
       aria-label={thumbnail.alt || 'Zvětšit fotografii'}
     >
-      <Photo {...thumbnail} />
+      <Photo {...thumbnail} defer />
     </a>
   </div>
 </li>

@@ -6,6 +6,29 @@ html:root {
   --bs-headerHeight: max(72px + 6 * var(--nav-step), 60px + 28 * var(--nav-step));
 }
 
+/* Keep the current screen in place until the next one is ready.
+   The native cross-fade would blend two different sets of headings. */
+::view-transition-group(root),
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+}
+::view-transition-old(root) {
+  display: none;
+}
+::view-transition-new(root) {
+  mix-blend-mode: normal;
+}
+html body .offcanvas-tabs {
+  opacity: 1;
+  top: calc(var(--bs-headerHeight) + 20px);
+}
+@media (min-width: 992px) {
+  html body .offcanvas-tabs {
+    top: calc(var(--bs-headerHeight) + 80px);
+  }
+}
+
 /* Bootstrap 5.3 adds showing/hiding during the original theme's transitions. */
 .offcanvas:is(.show, .showing, .hiding) {
   visibility: visible;
@@ -25,6 +48,11 @@ html:root {
 }
 .offcanvas-tab-wrapper .offcanvas-tab.hiding {
   transform: translateX(100%);
+}
+/* Keep the original shadow height while the portrait is still in a template. */
+.offcanvas-tab .person-img:has(template) {
+  width: clamp(112px, 2.5641025641vw + 97.2307692308px, 132px);
+  aspect-ratio: 130 / 190;
 }
 
 .swiper.swiper-horizontal {

@@ -70,3 +70,33 @@ test('preview never submits contact details', async ({ page }) => {
   await expect(modal.locator('input[type=email]')).toHaveAttribute('aria-invalid', 'true');
   expect(requests).toEqual([]);
 });
+
+test('internal links keep the document, contacts and controls usable on return', async ({ page }) => {
+  const start = await page.evaluate(() => performance.timeOrigin);
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  const footer = page.locator('footer');
+  await footer.locator('a[href$="/kontakt/"]').click();
+  await expect(page.locator('.full-page-image img').first()).toBeVisible();
+  await expect(page.locator('h1')).toHaveText('Kontaktní údaje');
+  await expect(page.locator('.contact-block a[href^="mailto:"]')).toHaveAttribute('href', 'mailto:jarda@bublacom.cz');
+  await footer.locator('a[href$="/reference/"]').click();
+  await expect(page.locator('#reviews .masonry-item')).toHaveCount(9);
+  await page.getByRole('button', { name: 'Načíst další hodnocení' }).click();
+  await expect(page.locator('#reviews .masonry-item')).toHaveCount(reviews.length);
+  await page.goBack();
+  await expect(page.locator('h1')).toHaveText('Kontaktní údaje');
+  await page.goForward();
+  await expect(page.locator('#reviews .masonry-item')).toHaveCount(reviews.length);
+  await page.locator('.js-review-stars [data-value="3"]').click();
+  await expect(page.locator('#rating')).toHaveValue('3');
+  expect(await page.evaluate(() => performance.timeOrigin)).toBe(start);
+  expect(errors).toEqual([]);
+});
+
+test('hidden galleries wait until the visitor approaches', async ({ page }) => {
+  const preview = page.locator('a.lightbox img').first();
+  await expect.poll(() => preview.evaluate(img => img.currentSrc.startsWith('data:') || !img.currentSrc)).toBe(true);
+  await preview.scrollIntoViewIfNeeded();
+  await expect.poll(() => preview.evaluate(img => img.complete && img.naturalWidth > 0 && img.currentSrc.startsWith('http'))).toBe(true);
+});

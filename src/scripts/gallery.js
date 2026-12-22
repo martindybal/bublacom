@@ -49,7 +49,7 @@ export function openGallery(link) {
     thumb.className = 'lg-thumb-item';
     thumb.setAttribute('aria-label', 'Fotografie ' + (i + 1));
     const img = new Image();
-    img.src = preview.currentSrc || preview.src;
+    img.src = preview.currentSrc.startsWith('data:') ? preview.src : preview.currentSrc || preview.src;
     img.alt = '';
     thumb.append(img);
     thumb.addEventListener('click', () => show(i));

@@ -147,7 +147,9 @@ const active = (href: string) => Astro.url.pathname === url(href);
               </ul>
             </div>
             <div class="mm-img-box-wrapper">
-              <Photo {...photo} />
+              <template data-panel-photo>
+                <Photo {...photo} eager />
+              </template>
             </div>
           </div>
         </div>
