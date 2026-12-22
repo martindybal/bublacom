@@ -79,6 +79,7 @@ test('internal links keep the document, contacts and controls usable on return',
   await footer.locator('a[href$="/kontakt/"]').click();
   await expect(page.locator('.full-page-image img').first()).toBeVisible();
   await expect(page.locator('h1')).toHaveText('Kontaktní údaje');
+  await expect(page.locator('a[href="tel:+420608709380"]')).toHaveText('+420 608 709 380');
   await expect(page.locator('.contact-block a[href^="mailto:"]')).toHaveAttribute('href', 'mailto:jarda@bublacom.cz');
   await footer.locator('a[href$="/reference/"]').click();
   await expect(page.locator('#reviews .masonry-item')).toHaveCount(9);
@@ -117,4 +118,13 @@ test('only new page content moves and reduced motion is respected', async ({ pag
   await page.locator('footer a[href$="/reference/"]').click();
   await expect(page.locator('.content.page-enter')).toHaveCSS('animation-name', 'none');
   expect(await page.evaluate(() => window.entries)).toEqual(['main']);
+});
+
+test('only the hovered menu destination prepares its photos', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'Requires a mouse');
+  const photos = () => page.evaluate(() => performance.getEntriesByType('resource').map(e => e.name));
+  expect((await photos()).some(url => url.includes('/mapa-green-'))).toBe(false);
+  await page.locator('#navbar-container a[href$="/kontakt/"]').hover();
+  await expect.poll(async () => (await photos()).some(url => url.includes('/mapa-green-'))).toBe(true);
+  expect((await photos()).some(url => url.includes('/kariera/bublacom-nahled-'))).toBe(false);
 });

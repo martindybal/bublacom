@@ -8,6 +8,25 @@ function preparePhoto(img) {
   return photo.decode();
 }
 
+// Prepare just the hovered destination alongside Astro's HTML prefetch.
+// Do not download pictures for a passing pointer or on a metered connection.
+const hints = JSON.parse(document.getElementById('menu-images')?.textContent || '{}');
+const warmed = new Set();
+let hoverTimer;
+document.addEventListener('pointerover', (event) => {
+  if (event.pointerType !== 'mouse') return;
+  const a = event.target.closest('#navbar-container a[href]');
+  if (!a || !hints[a.pathname] || a.pathname === location.pathname || warmed.has(a.pathname)) return;
+  const connection = navigator.connection;
+  if (connection?.saveData || /2g/.test(connection?.effectiveType)) return;
+  clearTimeout(hoverTimer);
+  hoverTimer = setTimeout(() => {
+    if (!a.matches(':hover')) return;
+    warmed.add(a.pathname);
+    Promise.allSettled(hints[a.pathname].map(preparePhoto));
+  }, 100);
+});
+
 document.addEventListener('astro:before-preparation', (event) => {
   const load = event.loader;
   event.loader = async () => {

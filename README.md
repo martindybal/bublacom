@@ -60,6 +60,8 @@ Formuláře se dají vyplnit a ověřují vstupy. Při pokusu o odeslání zobra
 
 Astro ClientRouter při interním přechodu ponechá na obrazovce původní stránku, zatímco se připravuje nová. Na hlavní obrázky čeká nejvýše 350 ms po načtení HTML. Skripty v `src/scripts/site.js` po výměně obsahu znovu zapnou galerie, menu a formuláře. Při přidání nového ovládacího prvku ošetřete i úklid při odchodu ze stránky.
 
+Na počítači se po 100 ms nad přímým odkazem horního menu začnou připravovat také úvodní obrázky cíle. Seznam generuje sestavení z `navigation.json` a hotových stránek. Při zjištěném úsporném režimu nebo síti 2G se toto přednačtení vynechá.
+
 Nový obsah při přechodu na jinou stránku plynule vystoupá o 10 px za 180 ms. Hlavička zůstane na místě. Přechod se vynechá u kotev, historie i při systémové předvolbě omezeného pohybu. Parametry jsou v [site.css](src/scripts/site.css).
 
 V komponentě `Photo` použijte `priority` pro hlavní fotografii a `eager` pro další nezbytné obrázky v prvním pohledu. Vzdálené sekce s atributem `defer` začnou načítat fotografie 640 px před vstupem do obrazovky. Ostatní fotky používají nativní odložené načítání. Pro nové jazyky mimo latinku zkontrolujte znaky v písmech podle [návodu ve skriptu](scripts/subset-fonts.py).

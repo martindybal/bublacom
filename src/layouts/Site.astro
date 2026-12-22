@@ -29,6 +29,8 @@ const canonical = new URL('/' + path, 'https://www.bublacom.cz');
     <title>{title} | Bublacom</title>
     <meta name="description" content={description} />
     <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
     <meta property="og:type" content="article" />
     <meta property="og:image" content={new URL(url('/BUBLACOM_OG.jpg'), Astro.site)} />
     {title !== '404' && <link rel="canonical" href={canonical} />}
@@ -39,7 +41,6 @@ const canonical = new URL('/' + path, 'https://www.bublacom.cz');
     <link rel="apple-touch-icon" sizes="180x180" href={url('/favicon/apple-touch-icon.png')} />
     <link rel="preload" href={url('/fonts/inter/Inter24pt-Regular.woff2')} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={url('/fonts/poppins/Poppins-SemiBold.woff2')} as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href={url('/img/svg/teaser-logo-bg.svg')} as="image" />
     <link rel="stylesheet" media="screen" href={url('/css/cookieconsent.css')} />
     <link rel="stylesheet" media="screen" href={url('/css/theme.min.css')} />
     <link rel="stylesheet" media="screen" href={url('/css/swiper-bundle.min.css')} />
