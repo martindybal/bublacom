@@ -25,6 +25,11 @@ html:root {
 body.mobile-nav-open {
   height: auto;
 }
+/* The quick-contact tab at 1045 would cover the submenu arrows on tablets. */
+body.mobile-nav-open .header.com,
+.header.com:has(#mobileMenu.hiding) {
+  z-index: 1046;
+}
 #mobileMenu a[aria-busy="true"] {
   opacity: 0.6;
 }

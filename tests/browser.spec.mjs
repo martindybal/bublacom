@@ -167,6 +167,9 @@ test('mobile menu reveals the new page once, even on a quick tap', async ({ page
 
 test('mobile menu keeps the reading position on close and Back', async ({ page, isMobile }) => {
   test.skip(!isMobile, 'Requires the mobile menu');
+  // Here the quick-contact tab and the first submenu arrow share the same area.
+  await page.setViewportSize({ width: 768, height: 844 });
+  await page.goto('sluzby/elektroinstalace/');
   const trigger = page.locator('.js-mobileMenu');
   const menu = page.locator('#mobileMenu');
   const position = () => page.evaluate(() => window.scrollY);
@@ -174,7 +177,7 @@ test('mobile menu keeps the reading position on close and Back', async ({ page, 
   await page.evaluate(() => window.scrollTo({ top: 1300, behavior: 'instant' }));
   await expect(page.locator('body')).toHaveClass(/scroll-down/);
   await page.evaluate(() => window.scrollTo({ top: 1100, behavior: 'instant' }));
-  await expect(trigger).toBeInViewport();
+  await expect(trigger).toBeInViewport({ ratio: 1 });
   await trigger.tap();
   await expect(menu).toHaveClass(/\bshow\b/);
   expect(await position()).toBe(1100);
@@ -182,6 +185,8 @@ test('mobile menu keeps the reading position on close and Back', async ({ page, 
   await expect(menu).toBeHidden();
   expect(await position()).toBe(1100);
   await trigger.tap();
+  await menu.locator('[aria-controls="mobile-menu-5"]').tap();
+  await expect(menu.locator('#mobile-menu-5')).toHaveClass(/\bshow\b/);
   await menu.locator('a[href$="/kariera/"]').tap();
   await expect(page).toHaveURL(/\/kariera\/$/);
   await expect.poll(position).toBe(0);
