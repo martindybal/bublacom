@@ -128,3 +128,64 @@ test('only the hovered menu destination prepares its photos', async ({ page, isM
   await expect.poll(async () => (await photos()).some(url => url.includes('/mapa-green-'))).toBe(true);
   expect((await photos()).some(url => url.includes('/kariera/bublacom-nahled-'))).toBe(false);
 });
+
+test('mobile menu reveals the new page once, even on a quick tap', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'Requires the mobile menu');
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  const start = await page.evaluate(() => {
+    window.menuAnimations = [];
+    document.addEventListener('animationstart', event => {
+      if (['menu-close', 'page-enter'].includes(event.animationName)) window.menuAnimations.push(event.animationName);
+    });
+    return performance.timeOrigin;
+  });
+  const trigger = page.locator('.js-mobileMenu');
+  const menu = page.locator('#mobileMenu');
+  await trigger.tap();
+  await expect(trigger).toHaveAttribute('aria-expanded', 'true');
+  await menu.locator('a[href$="/kontakt/"]').tap();
+  await expect(page.locator('h1')).toHaveText('Kontaktní údaje');
+  await expect.poll(() => page.evaluate(() => window.menuAnimations)).toEqual(['menu-close']);
+  await expect(menu).toBeHidden();
+  await expect(trigger).toHaveAttribute('aria-expanded', 'false');
+  await expect(page.locator('body')).not.toHaveCSS('overflow-y', 'hidden');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await trigger.tap();
+  await expect(menu).toHaveCSS('transition-duration', '0s');
+  await menu.locator('a[href$="/reference/"]').tap();
+  await expect(page).toHaveURL(/\/reference\/$/);
+  await expect(menu).toBeHidden();
+  await trigger.tap();
+  await expect(menu).toBeVisible();
+  await trigger.tap();
+  await expect(menu).toBeHidden();
+  expect(await page.evaluate(() => window.menuAnimations)).toEqual(['menu-close']);
+  expect(await page.evaluate(() => performance.timeOrigin)).toBe(start);
+  expect(errors).toEqual([]);
+});
+
+test('mobile menu keeps the reading position on close and Back', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'Requires the mobile menu');
+  const trigger = page.locator('.js-mobileMenu');
+  const menu = page.locator('#mobileMenu');
+  const position = () => page.evaluate(() => window.scrollY);
+  await page.evaluate(() => document.fonts.ready);
+  await page.evaluate(() => window.scrollTo({ top: 1300, behavior: 'instant' }));
+  await expect(page.locator('body')).toHaveClass(/scroll-down/);
+  await page.evaluate(() => window.scrollTo({ top: 1100, behavior: 'instant' }));
+  await expect(trigger).toBeInViewport();
+  await trigger.tap();
+  await expect(menu).toHaveClass(/\bshow\b/);
+  expect(await position()).toBe(1100);
+  await trigger.tap();
+  await expect(menu).toBeHidden();
+  expect(await position()).toBe(1100);
+  await trigger.tap();
+  await menu.locator('a[href$="/kariera/"]').tap();
+  await expect(page).toHaveURL(/\/kariera\/$/);
+  await expect.poll(position).toBe(0);
+  await page.goBack();
+  await expect.poll(position).toBe(1100);
+  await expect(menu).toBeHidden();
+});

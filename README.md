@@ -64,6 +64,8 @@ Na počítači se po 100 ms nad přímým odkazem horního menu začnou připrav
 
 Nový obsah při přechodu na jinou stránku plynule vystoupá o 10 px za 180 ms. Hlavička zůstane na místě. Přechod se vynechá u kotev, historie i při systémové předvolbě omezeného pohybu. Parametry jsou v [site.css](src/scripts/site.css).
 
+Při volbě v mobilním menu se obsah nové stránky nepohybuje. Po přípravě cíle se během 210 ms zasune pouze nabídka pod hlavičku. V prohlížečích bez View Transitions se výměna provede přímo. Výšku stránky při otevření menu ponechte beze změny, aby se při zavření a při návratu historií zachovala pozice čtenáře.
+
 V komponentě `Photo` použijte `priority` pro hlavní fotografii a `eager` pro další nezbytné obrázky v prvním pohledu. Vzdálené sekce s atributem `defer` začnou načítat fotografie 640 px před vstupem do obrazovky. Ostatní fotky používají nativní odložené načítání. Pro nové jazyky mimo latinku zkontrolujte znaky v písmech podle [návodu ve skriptu](scripts/subset-fonts.py).
 
 Na náhledové doméně zajišťuje [úprava výsledného HTML](scripts/pages-html.mjs), že se při navigaci nepřepisují moduly a veřejné e-mailové odkazy. Platí jen pro tento projekt.

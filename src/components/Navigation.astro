@@ -98,6 +98,8 @@ const active = (href: string) => Astro.url.pathname === url(href);
         </a>
         <button
           aria-label="Menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
           class="navbar-item navbar-toggler js-mobileMenu"
           data-bs-target="#mobileMenu"
           data-bs-toggle="offcanvas"

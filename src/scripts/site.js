@@ -112,6 +112,11 @@ function mountPage() {
     'astro:before-swap',
     () => {
       controller.abort();
+      // A quick tap can navigate while Bootstrap is still opening a panel.
+      // Finish its queued transition callbacks before dispose clears the instance.
+      for (const el of document.querySelectorAll('.offcanvas.showing, .offcanvas.hiding, .collapsing')) {
+        el.dispatchEvent(new Event('transitionend'));
+      }
       for (const el of document.querySelectorAll('.offcanvas')) Offcanvas.getInstance(el)?.dispose();
       for (const el of document.querySelectorAll('.modal')) Modal.getInstance(el)?.dispose();
       for (const el of document.querySelectorAll('.collapse')) Collapse.getInstance(el)?.dispose();

@@ -4,6 +4,8 @@
 html:root {
   --nav-step: clamp(0px, (100vw - 576px) / 780, 1px);
   --bs-headerHeight: max(72px + 6 * var(--nav-step), 60px + 28 * var(--nav-step));
+  --menu-motion: 210ms cubic-bezier(0.42, 0, 0.2, 1);
+  --menu-closed: inset(0 0 100% 0 round 0 0 14px 14px);
 }
 
 /* Keep the current screen in place until the next one is ready.
@@ -19,7 +21,68 @@ html:root {
 ::view-transition-new(root) {
   mix-blend-mode: normal;
 }
+/* Bootstrap locks overflow. The old 100vh body also discarded scrollY. */
+body.mobile-nav-open {
+  height: auto;
+}
+#mobileMenu a[aria-busy="true"] {
+  opacity: 0.6;
+}
+@media (hover: none) {
+  /* A touch browser can keep the old :hover colour after the button changes. */
+  #navbar-container :where(.js-mobileMenu:not(.active)) .icon-line {
+    background-color: #151e12;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #mobileMenu,
+  #mobileMenu .collapsing,
+  #navbar-container .js-mobileMenu .icon-line {
+    transition: none;
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
+  /* Close with the same motion for the X and a page selection. Keep the
+     panel opaque so the links never blend with the destination text. */
+  #mobileMenu {
+    opacity: 1;
+    clip-path: var(--menu-closed);
+    transition: clip-path var(--menu-motion);
+  }
+  #mobileMenu:is(.show, .showing):not(.hiding) {
+    clip-path: inset(0);
+  }
+  #mobileMenu:is(.show, .showing):not(.hiding) .offcanvas-body {
+    view-transition-name: mobile-menu;
+  }
+  ::view-transition-group(mobile-menu) {
+    animation: none;
+    overflow: clip;
+    filter: drop-shadow(0 6px 12px rgb(61 31 57 / 12%));
+  }
+  ::view-transition-old(mobile-menu) {
+    animation: menu-close var(--menu-motion) both;
+  }
+  @keyframes menu-close {
+    from { clip-path: inset(0); }
+    to {
+      clip-path: var(--menu-closed);
+      transform: translateY(-20px);
+    }
+  }
+  /* Start the replacement button in the same position as the old close icon. */
+  @starting-style {
+    #navbar-container .menu-return .icon-line-T,
+    #navbar-container .menu-return .icon-line-B {
+      background-color: transparent;
+    }
+    #navbar-container .menu-return .icon-line-C1 {
+      transform: translate(-50%, 0%) rotate(-45deg);
+    }
+    #navbar-container .menu-return .icon-line-C2 {
+      transform: translate(-50%, 0%) rotate(45deg);
+    }
+  }
   .content.com.page-enter {
     animation: page-enter 180ms cubic-bezier(0.22, 0.75, 0.32, 1);
   }

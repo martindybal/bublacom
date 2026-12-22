@@ -28,6 +28,11 @@ document.addEventListener('pointerover', (event) => {
 });
 
 document.addEventListener('astro:before-preparation', (event) => {
+  const choice = event.sourceElement?.closest('#mobileMenu a[href]');
+  if (choice) {
+    choice.setAttribute('aria-busy', 'true');
+    event.signal.addEventListener('abort', () => choice.removeAttribute('aria-busy'), { once: true });
+  }
   const load = event.loader;
   event.loader = async () => {
     await load();
@@ -44,6 +49,12 @@ document.addEventListener('astro:before-preparation', (event) => {
 // Only animate a new destination. Keep the header, anchored links and the
 // restored scroll position on Back/Forward completely still.
 document.addEventListener('astro:before-swap', (event) => {
+  // The menu itself is the outgoing layer. Reveal a stationary destination
+  // beneath it, including when a submenu is expanded or scrolled.
+  if (document.querySelector('#mobileMenu:is(.show, .showing):not(.hiding)')) {
+    event.newDocument.querySelector('.js-mobileMenu')?.classList.add('menu-return');
+    return;
+  }
   if (event.navigationType !== 'push' || event.to.hash || event.to.pathname === event.from.pathname) return;
   event.newDocument.querySelector('.content.com')?.classList.add('page-enter');
 });
