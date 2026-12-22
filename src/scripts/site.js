@@ -25,6 +25,8 @@ function measure() {
 }
 
 measure();
+// The navbar padding continues to animate after the last resize event.
+if (header) new ResizeObserver(measure).observe(header);
 window.addEventListener('resize', measure);
 document.fonts.ready.then(measure);
 

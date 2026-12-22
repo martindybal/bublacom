@@ -47,6 +47,8 @@ Kontroly procházejí odkazy včetně kotev, lokální soubory a formuláře. Ch
 
 K 22. 12. 2026 bylo v [mapě původního webu](https://www.bublacom.cz/sitemaps/sitemap.default.xml) 67 adres. Funkčních bylo 66, všechny jsou v projektu. Odkazy na stránkách byly zkontrolovány i mimo mapu. Adresa [Břeclavi](https://www.bublacom.cz/zabezpecovaci-systemy-breclav) vracela 404. Vlastní chybová stránka je v [404.astro](src/pages/404.astro).
 
+[Protokol vizuálního porovnání](docs/porovnani.md) shrnuje měření při převodu. V obsahu zůstaly dvě původní odlišnosti, které stojí za ověření u firmy. V patičce vede text `fakturace@bublacom.cz` na `info@bublacom.cz`. Stránka GDPR používá adresu `jarda@bublacom.com`, ostatní kontakty používají doménu `.cz`.
+
 Formuláře se dají vyplnit a ověřují vstupy. Při pokusu o odeslání zobrazí upozornění s přímým kontaktem. Údaje ani soubory nikam neodesílají. O zpracování se rozhodne zvlášť.
 
 - [#1 Kontaktní formulář](https://github.com/martindybal/bublacom/issues/1)

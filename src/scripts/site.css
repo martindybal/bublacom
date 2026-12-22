@@ -1,3 +1,11 @@
+/* Reserve space for the fixed header before the scripts run, including
+   when following a fragment. The navbar scales between 576 and 1356 px.
+   The taller of its button and logo determines the total height. */
+html:root {
+  --nav-step: clamp(0px, (100vw - 576px) / 780, 1px);
+  --bs-headerHeight: max(72px + 6 * var(--nav-step), 60px + 28 * var(--nav-step));
+}
+
 /* Bootstrap 5.3 adds showing/hiding during the original theme's transitions. */
 .offcanvas:is(.show, .showing, .hiding) {
   visibility: visible;

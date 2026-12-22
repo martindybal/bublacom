@@ -26,6 +26,9 @@ test('more reviews appear in place without navigating', async ({ page }) => {
   await page.goto('reference/?loadRest=1#hodnoceni-zakazniku');
   await expect(cards).toHaveCount(reviews.length);
   await expect(button).toHaveCount(0);
+  await page.evaluate(() => document.fonts.ready);
+  const top = await page.locator('#hodnoceni-zakazniku').evaluate(el => el.getBoundingClientRect().top);
+  expect(Math.abs(top)).toBeLessThanOrEqual(1);
 });
 
 test('service navigation, FAQ, offer context and gallery', async ({ page, isMobile }) => {
