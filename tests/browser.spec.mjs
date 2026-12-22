@@ -100,3 +100,21 @@ test('hidden galleries wait until the visitor approaches', async ({ page }) => {
   await preview.scrollIntoViewIfNeeded();
   await expect.poll(() => preview.evaluate(img => img.complete && img.naturalWidth > 0 && img.currentSrc.startsWith('http'))).toBe(true);
 });
+
+test('only new page content moves and reduced motion is respected', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.evaluate(() => {
+    window.entries = [];
+    document.addEventListener('animationstart', e => {
+      if (e.animationName === 'page-enter') window.entries.push(e.target.getAttribute('role'));
+    });
+  });
+  await page.locator('footer a[href$="/kontakt/"]').click();
+  await expect.poll(() => page.evaluate(() => window.entries)).toEqual(['main']);
+  await page.goBack();
+  await expect(page.locator('.content.page-enter')).toHaveCount(0);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.locator('footer a[href$="/reference/"]').click();
+  await expect(page.locator('.content.page-enter')).toHaveCSS('animation-name', 'none');
+  expect(await page.evaluate(() => window.entries)).toEqual(['main']);
+});

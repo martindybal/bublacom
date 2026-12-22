@@ -21,3 +21,10 @@ document.addEventListener('astro:before-preparation', (event) => {
     await Promise.race([decoded, new Promise((resolve) => setTimeout(resolve, 350))]);
   };
 });
+
+// Only animate a new destination. Keep the header, anchored links and the
+// restored scroll position on Back/Forward completely still.
+document.addEventListener('astro:before-swap', (event) => {
+  if (event.navigationType !== 'push' || event.to.hash || event.to.pathname === event.from.pathname) return;
+  event.newDocument.querySelector('.content.com')?.classList.add('page-enter');
+});
